@@ -1,0 +1,155 @@
+{
+  "lastUpdated": "2026-12-21",
+  "region": "IN",
+  "currency": "INR",
+  "disclaimer": "All streaming, rental, and ticket prices are indicative India plans (2025–2026) and may vary by city, telecom bundle, or promotional offer. Confirm final pricing on the official platform.",
+  "platforms": [
+    {
+      "id": "netflix",
+      "name": "Netflix India",
+      "category": "Subscription OTT",
+      "accent": "#e50914",
+      "officialUrl": "https://www.netflix.com/in/",
+      "startingPrice": "₹149/mo",
+      "plans": [
+        { "tier": "Mobile", "price": "₹149 / month", "details": "1 phone/tablet, 720p" },
+        { "tier": "Basic", "price": "₹199 / month", "details": "1 screen (TV/Web), 720p" },
+        { "tier": "Standard", "price": "₹499 / month", "details": "2 screens, 1080p Full HD" },
+        { "tier": "Premium", "price": "₹649 / month", "details": "4 screens, 4K UHD + HDR" }
+      ],
+      "rentBuy": "Not available (subscription only)",
+      "languages": ["Hindi", "Gujarati", "Telugu", "Tamil", "Malayalam", "Kannada"]
+    },
+    {
+      "id": "jiohotstar",
+      "name": "JioHotstar",
+      "category": "Subscription OTT + TVoD",
+      "accent": "#1e88e5",
+      "officialUrl": "https://www.hotstar.com/in",
+      "startingPrice": "₹79/mo or ₹499/yr",
+      "plans": [
+        { "tier": "Mobile", "price": "₹79/mo · ₹499/yr", "details": "1 mobile device, ad-supported" },
+        { "tier": "Super", "price": "₹149/mo · ₹349/qtr · ₹1,099/yr", "details": "2 devices, 1080p, ad-supported" },
+        { "tier": "Premium", "price": "₹299/mo · ₹699/qtr · ₹2,199/yr", "details": "4 devices, 4K UHD + Dolby Vision" }
+      ],
+      "rentBuy": "Select theatrical premieres offer pay-per-view (TVoD) rental.",
+      "languages": ["Hindi", "Gujarati", "Telugu", "Tamil", "Malayalam", "Kannada"]
+    },
+    {
+      "id": "primevideo",
+      "name": "Amazon Prime Video",
+      "category": "Subscription OTT + Rent/Buy Store",
+      "accent": "#00a8e1",
+      "officialUrl": "https://www.primevideo.com/",
+      "startingPrice": "₹1,499/yr (~₹125/mo)",
+      "plans": [
+        { "tier": "Prime Annual", "price": "₹1,499 / year", "details": "Full Prime benefits + streaming" },
+        { "tier": "Prime Monthly", "price": "₹299 / month", "details": "Flexible monthly billing" },
+        { "tier": "Rent / Buy Store", "price": "₹79–₹199 rent · ₹150–₹699 buy", "details": "No full Prime required for rentals" }
+      ],
+      "rentBuy": "Individual movie rentals ₹79–₹199+; digital buy ₹150–₹699.",
+      "languages": ["Hindi", "Gujarati", "Telugu", "Tamil", "Malayalam", "Kannada"]
+    },
+    {
+      "id": "shemaroome",
+      "name": "ShemarooMe",
+      "category": "Regional / Gujarati Hub",
+      "accent": "#f59e0b",
+      "officialUrl": "https://www.shemaroome.com/",
+      "startingPrice": "₹699/yr",
+      "plans": [
+        { "tier": "Quarterly", "price": "₹449 / 3 months", "details": "Gujarati movies, nataks & Bollywood classics" },
+        { "tier": "Annual", "price": "₹699 / year", "details": "Best value for Gujarati cinema" },
+        { "tier": "2-Year", "price": "₹999 / 2 years", "details": "Long-term regional pack" }
+      ],
+      "rentBuy": "Subscription & telecom bundle offers (e.g. Vi).",
+      "languages": ["Gujarati", "Hindi"]
+    },
+    {
+      "id": "sonyliv",
+      "name": "SonyLIV",
+      "category": "Subscription OTT",
+      "accent": "#7c3aed",
+      "officialUrl": "https://www.sonyliv.com/",
+      "startingPrice": "₹599/yr (Mobile)",
+      "plans": [
+        { "tier": "Mobile Only", "price": "₹599–₹699 / year", "details": "1 mobile screen" },
+        { "tier": "LIV Premium", "price": "₹299/mo · ₹999–₹1,499/yr", "details": "Multi-device + sports & originals" }
+      ],
+      "rentBuy": "Not available",
+      "languages": ["Hindi", "Gujarati", "Telugu", "Tamil", "Malayalam"]
+    },
+    {
+      "id": "sunnxt",
+      "name": "Sun NXT",
+      "category": "South Indian OTT",
+      "accent": "#f97316",
+      "officialUrl": "https://www.sunnxt.com/",
+      "startingPrice": "₹579/yr",
+      "plans": [
+        { "tier": "Basic / Mobile", "price": "₹579–₹699 / year", "details": "1 mobile device, ad-supported" },
+        { "tier": "Premium / Platinum", "price": "₹899+ / year", "details": "Up to 4 screens, HD/4K ad-free" }
+      ],
+      "rentBuy": "Not available",
+      "languages": ["Tamil", "Telugu", "Malayalam", "Kannada"]
+    },
+    {
+      "id": "zee5",
+      "name": "ZEE5",
+      "category": "Subscription OTT",
+      "accent": "#a855f7",
+      "officialUrl": "https://www.zee5.com/",
+      "startingPrice": "₹99–₹299/mo · ₹699/yr",
+      "plans": [
+        { "tier": "Monthly", "price": "₹99–₹299 / month", "details": "Varies by regional pack" },
+        { "tier": "Annual", "price": "₹699–₹999 / year", "details": "Often discounted via bundles" }
+      ],
+      "rentBuy": "Select pay-per-view releases available",
+      "languages": ["Hindi", "Gujarati", "Telugu", "Tamil", "Kannada"]
+    },
+    {
+      "id": "aha",
+      "name": "Aha",
+      "category": "Telugu & Tamil OTT",
+      "accent": "#ff5722",
+      "officialUrl": "https://www.aha.video/",
+      "startingPrice": "₹199–₹399/qtr · ₹399+/yr",
+      "plans": [
+        { "tier": "Quarterly", "price": "₹199–₹399 / 3 months", "details": "Telugu or Tamil pack" },
+        { "tier": "Annual / Aha Gold", "price": "₹399–₹699+ / year", "details": "4K + Dolby audio on Gold" }
+      ],
+      "rentBuy": "Not available",
+      "languages": ["Telugu", "Tamil"]
+    },
+    {
+      "id": "appletv",
+      "name": "Apple TV+",
+      "category": "Subscription OTT + Rent/Buy Store",
+      "accent": "#94a3b8",
+      "officialUrl": "https://tv.apple.com/in",
+      "startingPrice": "₹75/mo (via iCloud+)",
+      "plans": [
+        { "tier": "iCloud+ 50GB Bundle", "price": "₹75 / month", "details": "Includes Apple TV+ & Apple Arcade in India" },
+        { "tier": "iCloud+ 200GB Bundle", "price": "₹219 / month", "details": "Extra storage + Apple TV+" },
+        { "tier": "Store Rent / Buy", "price": "₹79–₹499+ (per title)", "details": "Hollywood 4K Dolby Vision rentals" }
+      ],
+      "rentBuy": "Individual Hollywood digital rentals & purchases available.",
+      "languages": ["English", "Hindi"]
+    },
+    {
+      "id": "bookmyshow",
+      "name": "BookMyShow (Theatres)",
+      "category": "Theatrical Ticketing",
+      "accent": "#dc2626",
+      "officialUrl": "https://in.bookmyshow.com/",
+      "startingPrice": "₹100–₹350 avg ticket",
+      "plans": [
+        { "tier": "Single Screen / Tier-2", "price": "₹100–₹200 / seat", "details": "+ ₹25–₹50 convenience fee" },
+        { "tier": "Multiplex Standard", "price": "₹150–₹350 / seat", "details": "Varies by city & day" },
+        { "tier": "IMAX / Recliner / Metro", "price": "₹400–₹800+ / seat", "details": "Weekend & premium formats" }
+      ],
+      "rentBuy": "Per-ticket booking",
+      "languages": ["Hindi", "Gujarati", "Telugu", "Tamil", "Malayalam", "Kannada"]
+    }
+  ]
+}

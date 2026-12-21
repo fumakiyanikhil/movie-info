@@ -1,0 +1,1991 @@
+{
+  "lastUpdated": "2026-12-21",
+  "dataSources": [
+    "Sacnilk Box Office Tracker",
+    "Bollywood Hungama",
+    "Wikipedia / Official Press Releases",
+    "IMDb / Platform Listings (Netflix, JioHotstar, Prime Video, ShemarooMe, SonyLIV, Sun NXT)"
+  ],
+  "movies": [
+    {
+      "id": "ramayana-part-1-2026",
+      "title": "Ramayana: Part One",
+      "language": "Hindi",
+      "subLanguage": "Hindi (Pan-India)",
+      "year": 2026,
+      "releaseDate": "2026-11-05",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Mythology",
+        "Epic",
+        "Action",
+        "Drama"
+      ],
+      "runtime": "3h 15m",
+      "director": "Nitesh Tiwari",
+      "cast": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Ravi Dubey",
+        "Sunny Deol",
+        "Lara Dutta"
+      ],
+      "synopsis": "Nitesh Tiwari's monumental theatrical adaptation of the Ramayana epic featuring a pan-India ensemble cast and massive festive Diwali run before arriving on JioHotstar.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "High Buzz (Pending Final Index)",
+        "verdict": "Blockbuster"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 48%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "PAN-INDIA EPIC · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg",
+      "boxOffice": {
+        "indiaNetCr": 1100.03,
+        "hindiNetCr": 823.65,
+        "worldwideGrossCr": 1953.97,
+        "verdict": "Blockbuster / Mega-Grosser",
+        "source": "Sacnilk Trade Tracking",
+        "dayWiseNote": "Days 1–7 India Net verified from Sacnilk tracking (Diwali Day 5 surge).",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Day 1 (Thu)",
+            "indiaNetCr": 64.85,
+            "note": "Opening Day"
+          },
+          {
+            "day": 2,
+            "label": "Day 2 (Fri)",
+            "indiaNetCr": 48.05,
+            "note": "Pre-Diwali dip"
+          },
+          {
+            "day": 3,
+            "label": "Day 3 (Sat)",
+            "indiaNetCr": 69.8,
+            "note": "Weekend jump"
+          },
+          {
+            "day": 4,
+            "label": "Day 4 (Sun)",
+            "indiaNetCr": 56.15,
+            "note": "Diwali Eve"
+          },
+          {
+            "day": 5,
+            "label": "Day 5 (Mon)",
+            "indiaNetCr": 107.5,
+            "note": "Massive Diwali Holiday spike"
+          },
+          {
+            "day": 6,
+            "label": "Day 6 (Tue)",
+            "indiaNetCr": 94.1,
+            "note": "Holiday hold"
+          },
+          {
+            "day": 7,
+            "label": "Day 7 (Wed)",
+            "indiaNetCr": 70.65,
+            "note": "Week 1 Total: ₹511.10 Cr"
+          }
+        ],
+        "budget": "₹2,000–2,191 Cr (Part 1)"
+      },
+      "platforms": [
+        {
+          "name": "JioHotstar (TVoD)",
+          "type": "TVoD / Rent",
+          "cost": "Pay-per-view extended cut · Base plans ₹79/mo+",
+          "availableFrom": "2026-12-17",
+          "url": "https://www.hotstar.com/in/explore?search_query=Ramayana"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Ramayana+2026+official+trailer+Nitesh+Tiwari"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Ramayana+2026+Nitesh+Tiwari"
+        },
+        {
+          "name": "Sacnilk Box Office",
+          "type": "Box Office",
+          "cost": "Free",
+          "url": "https://www.sacnilk.com/news/Ramayana_2026_Box_Office_Collection_Day_Wise"
+        }
+      ]
+    },
+    {
+      "id": "dhurandhar-2-2026",
+      "title": "Dhurandhar 2: The Revenge",
+      "language": "Hindi",
+      "subLanguage": "Hindi (All-Languages)",
+      "year": 2026,
+      "releaseDate": "2026-03-19",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Action",
+        "Spy Thriller",
+        "Drama"
+      ],
+      "runtime": "3h 52m",
+      "director": "Aditya Dhar",
+      "cast": [
+        "Ranveer Singh",
+        "Sanjay Dutt",
+        "R. Madhavan",
+        "Arjun Rampal",
+        "Yami Gautam",
+        "Sara Arjun"
+      ],
+      "synopsis": "High-octane espionage sequel directed by Aditya Dhar that shattered opening-week records with paid previews and crossed ₹1,800 Cr worldwide.",
+      "rating": {
+        "imdb": 8.2,
+        "imdbLabel": "8.2 / 10 (IMDb / JioHotstar listing)",
+        "verdict": "All-Time Blockbuster"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #111827 0%, #450a0a 52%, #b91c1c 100%)",
+        "accent": "#f87171",
+        "symbol": "⚔",
+        "tagline": "ALL-TIME BLOCKBUSTER · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/c/c8/Dhurandhar-_The_Revenge_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 1149.3,
+        "hindiNetCr": 1080.76,
+        "worldwideGrossCr": 1813.39,
+        "verdict": "All-Time Blockbuster",
+        "source": "Sacnilk Trade Tracking",
+        "dayWiseNote": "Paid preview ₹43.00 Cr + Days 1–3 & Day 7 verified; Week 1 Total ₹581.47 Cr (All-lang) / ₹636.04 Cr Hindi net incl. previews.",
+        "dayWise": [
+          {
+            "day": 0,
+            "label": "Paid Previews",
+            "indiaNetCr": 43,
+            "note": "Day 0 Previews"
+          },
+          {
+            "day": 1,
+            "label": "Day 1",
+            "indiaNetCr": 102.55,
+            "note": "Record Opening Day"
+          },
+          {
+            "day": 2,
+            "label": "Day 2",
+            "indiaNetCr": 80.72,
+            "note": "Strong Friday hold"
+          },
+          {
+            "day": 3,
+            "label": "Day 3",
+            "indiaNetCr": 113,
+            "note": "Weekend Total (D1-3): ₹296.27 Cr"
+          },
+          {
+            "day": 7,
+            "label": "Day 7",
+            "indiaNetCr": 48.75,
+            "note": "Week 1 close"
+          }
+        ],
+        "budget": "₹225–255 Cr"
+      },
+      "platforms": [
+        {
+          "name": "JioHotstar (India)",
+          "type": "OTT",
+          "cost": "₹79/mo Mobile · ₹149/mo Super · ₹299/mo Premium",
+          "url": "https://www.hotstar.com/in/explore?search_query=Dhurandhar"
+        },
+        {
+          "name": "Netflix (Intl / Uncut)",
+          "type": "OTT",
+          "cost": "₹149/mo Mobile – ₹649/mo 4K",
+          "url": "https://www.netflix.com/search?q=Dhurandhar"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Dhurandhar+2+The+Revenge+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Dhurandhar+2+The+Revenge"
+        }
+      ]
+    },
+    {
+      "id": "drishyam-3-hindi-2026",
+      "title": "Drishyam 3: The Conclusion",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-10-02",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Crime",
+        "Thriller",
+        "Mystery",
+        "Drama"
+      ],
+      "runtime": "2h 30m",
+      "director": "Abhishek Pathak",
+      "cast": [
+        "Ajay Devgn",
+        "Tabu",
+        "Shriya Saran",
+        "Jaideep Ahlawat",
+        "Akshaye Khanna",
+        "Prakash Raj"
+      ],
+      "synopsis": "The final chapter of the suspense franchise tests Vijay Salgaonkar's wits one last time as new investigators close in on the truth.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "High Franchise Rating (Verify on IMDb)",
+        "verdict": "Blockbuster"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0f172a 0%, #1e3a5f 55%, #0284c7 100%)",
+        "accent": "#38bdf8",
+        "symbol": "◈",
+        "tagline": "CRIME THRILLER FINALE"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/d9/Drishyam-_The_Conclusion_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 381.32,
+        "hindiNetCr": 381.32,
+        "worldwideGrossCr": 589.65,
+        "verdict": "Blockbuster",
+        "source": "Sacnilk Trade Tracking",
+        "dayWiseNote": "Days 1–3 opening weekend ₹176.50 Cr; Week 1 Total ₹245.50 Cr.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Day 1 (Thu/Gandhi Jayanti)",
+            "indiaNetCr": 62,
+            "note": "Opening Day"
+          },
+          {
+            "day": 2,
+            "label": "Day 2",
+            "indiaNetCr": 53.5,
+            "note": "Derived from weekend trajectory"
+          },
+          {
+            "day": 3,
+            "label": "Day 3",
+            "indiaNetCr": 61,
+            "note": "3-Day Weekend: ₹176.50 Cr"
+          },
+          {
+            "day": 7,
+            "label": "Week 1 Total (7 Days)",
+            "indiaNetCr": 245.5,
+            "note": "Cumulative Week 1 (not single day)",
+            "isAggregate": true
+          }
+        ],
+        "budget": "₹110–185 Cr"
+      },
+      "platforms": [
+        {
+          "name": "Netflix (Hindi)",
+          "type": "OTT",
+          "cost": "₹149/mo Mobile – ₹649/mo Premium",
+          "availableFrom": "2026-11-27",
+          "url": "https://www.netflix.com/search?q=Drishyam+3"
+        },
+        {
+          "name": "Prime Video (Malayalam Original)",
+          "type": "OTT",
+          "cost": "₹1,499/yr Prime or ₹299/mo",
+          "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Drishyam+3"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Drishyam+3+The+Conclusion+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Drishyam+3+The+Conclusion+2026"
+        }
+      ]
+    },
+    {
+      "id": "hanuman-ansh-2026",
+      "title": "Hanuman Ansh",
+      "language": "Hindi",
+      "subLanguage": "Hindi (6 Languages on OTT)",
+      "year": 2026,
+      "releaseDate": "2026-08-07",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Biographical",
+        "Devotional",
+        "Drama"
+      ],
+      "runtime": "2h 20m (approx.)",
+      "director": "Vishal Chaturvedi",
+      "cast": [
+        "Shobhinaw Satyaa",
+        "Chandan Anand",
+        "Vihaan Shedge",
+        "Purnima Tiwari",
+        "Anil Rastogi"
+      ],
+      "synopsis": "A biographical devotional drama inspired by the life of Neem Karoli Baba that transformed from a tiny Day 1 opening into a phenomenal word-of-mouth blockbuster.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Trending Top Indian Movie (IMDb)",
+        "verdict": "All-Time Sleeper Blockbuster"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #451a03 0%, #c2410c 55%, #f59e0b 100%)",
+        "accent": "#fcd34d",
+        "symbol": "ॐ",
+        "tagline": "WORD-OF-MOUTH PHENOMENON"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/0e/Official_poster_for_the_Hanuman_Ansh_%282026%29_film.jpg",
+      "boxOffice": {
+        "indiaNetCr": 343.05,
+        "hindiNetCr": 337.14,
+        "worldwideGrossCr": 453.52,
+        "verdict": "Blockbuster",
+        "source": "Sacnilk & Bollywood Hungama",
+        "dayWiseNote": "Opened around ₹0.10 Cr (₹9–12 lakh) on Day 1 and surged dramatically via nationwide word of mouth.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Day 1",
+            "indiaNetCr": 0.1,
+            "note": "Modest ~₹10 Lakh start before viral run"
+          },
+          {
+            "day": 30,
+            "label": "Lifetime India Net",
+            "indiaNetCr": 343.05,
+            "note": "All languages total (₹337.14 Cr Hindi)",
+            "isAggregate": true
+          }
+        ],
+        "budget": "₹2–2.95 Cr"
+      },
+      "platforms": [
+        {
+          "name": "Netflix (6 Languages incl. Gujarati)",
+          "type": "OTT",
+          "cost": "₹149/mo Mobile – ₹649/mo Premium",
+          "availableFrom": "2026-11-27",
+          "url": "https://www.netflix.com/search?q=Hanuman+Ansh"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Hanuman+Ansh+2026+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Hanuman+Ansh+2026"
+        }
+      ]
+    },
+    {
+      "id": "border-2-2026",
+      "title": "Border 2",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-01-23",
+      "status": "Streaming on OTT",
+      "genre": [
+        "War",
+        "Action",
+        "Patriotic",
+        "Drama"
+      ],
+      "runtime": "3h 20m",
+      "director": "Anurag Singh",
+      "cast": [
+        "Sunny Deol",
+        "Varun Dhawan",
+        "Diljit Dosanjh",
+        "Ahan Shetty",
+        "Mona Singh",
+        "Sonam Bajwa"
+      ],
+      "synopsis": "Patriotic war-action sequel releasing for Republic Day weekend, celebrating courage across India's armed forces with blockbuster ensemble firepower.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Audience Positive (Verify on IMDb)",
+        "verdict": "Hit / Major Grosser"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #1a2e05 0%, #3f6212 52%, #a16207 100%)",
+        "accent": "#d9f99d",
+        "symbol": "★",
+        "tagline": "REPUBLIC DAY WAR EPIC"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/26/Border_2_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 329.43,
+        "hindiNetCr": 329.43,
+        "worldwideGrossCr": 450.19,
+        "verdict": "Hit / Major Grosser",
+        "source": "Sacnilk Trade Tracking",
+        "dayWiseNote": "Days 1–3 opening weekend ₹121.00 Cr; Week 1 Hindi Net ₹224.25 Cr.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Day 1 (Fri)",
+            "indiaNetCr": 30,
+            "note": "Opening Day"
+          },
+          {
+            "day": 2,
+            "label": "Day 2 (Sat)",
+            "indiaNetCr": 36.5,
+            "note": "Saturday jump"
+          },
+          {
+            "day": 3,
+            "label": "Day 3 (Sun)",
+            "indiaNetCr": 54.5,
+            "note": "3-Day Weekend: ₹121.00 Cr"
+          },
+          {
+            "day": 7,
+            "label": "Week 1 Total (7 Days)",
+            "indiaNetCr": 224.25,
+            "note": "Cumulative Week 1",
+            "isAggregate": true
+          }
+        ],
+        "budget": "₹275 Cr"
+      },
+      "platforms": [
+        {
+          "name": "Netflix",
+          "type": "OTT",
+          "cost": "₹149/mo Mobile – ₹649/mo Premium",
+          "availableFrom": "2026-03-20",
+          "url": "https://www.netflix.com/search?q=Border+2"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Border+2+2026+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Border+2+2026"
+        }
+      ]
+    },
+    {
+      "id": "king-of-salangpur-2026",
+      "title": "King of Salangpur",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-11-27",
+      "status": "In Theatres",
+      "genre": [
+        "Devotional",
+        "Drama"
+      ],
+      "runtime": "2h 25m (approx.)",
+      "director": "Prashant Deshaval",
+      "cast": [
+        "Gujarati Ensemble Cast"
+      ],
+      "synopsis": "Top-grossing Gujarati theatrical release of 2026 celebrating faith and devotion centered on Salangpur, maintaining strong weekend runs across Gujarat.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Building Ratings (Recent Theatrical)",
+        "verdict": "2026 Top Gujarati Grosser"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 52%, #ea580c 100%)",
+        "accent": "#fdba74",
+        "symbol": "✹",
+        "tagline": "NO. 1 GUJARATI GROSSER 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/9f/King_of_Salangpur.jpg",
+      "boxOffice": {
+        "indiaNetCr": 8.61,
+        "worldwideGrossCr": 10,
+        "verdict": "Hit / 2026 Top Gujarati Film",
+        "source": "Sacnilk & Trade Tracking",
+        "dayWiseNote": "Strong word-of-mouth run continuing into December 2026 across Ahmedabad & Vadodara (~₹8 Cr reported budget).",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Day 1 (Fri)",
+            "indiaNetCr": 0.2,
+            "note": "Opening day (~₹20 Lakh)"
+          },
+          {
+            "day": 3,
+            "label": "Day 3 (Sun)",
+            "indiaNetCr": 1.05,
+            "note": "Sunday jump (₹1 Cr+)"
+          },
+          {
+            "day": 24,
+            "label": "Running Total (Net)",
+            "indiaNetCr": 8.61,
+            "note": "Gujarati Net; ~₹9.43–10.00 Cr Gross",
+            "isAggregate": true
+          }
+        ],
+        "budget": "~₹8 Cr"
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹120–₹280 avg Gujarat ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/explore/movies-ahmedabad"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=King+of+Salangpur+Gujarati+movie+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=King+of+Salangpur"
+        }
+      ]
+    },
+    {
+      "id": "dhabkaaro-2026",
+      "title": "Dhabkaaro",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-05-01",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Drama",
+        "Family",
+        "Emotional"
+      ],
+      "runtime": "2h 18m (approx.)",
+      "director": "Abhishek Shah",
+      "cast": [
+        "Deven Bhojani",
+        "Aarjav Trivedi",
+        "Tejal Panchasara",
+        "Kumud Mishra"
+      ],
+      "synopsis": "Critically acclaimed Gujarati emotional drama backed by Nadiadwala Grandson Entertainment that enjoyed a long theatrical run across Gujarat.",
+      "rating": {
+        "imdb": 7.2,
+        "imdbLabel": "7.2 / 10 (IMDb / Prime Video listing)",
+        "verdict": "Hit & Critically Praised"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #1e1b4b 0%, #4c1d95 52%, #db2777 100%)",
+        "accent": "#f9a8d4",
+        "symbol": "♥",
+        "tagline": "GUJARATI DRAMA · 2026"
+      },
+      "posterUrl": "https://nadiadwalagrandson.com/wp-content/uploads/2026/04/Dhabkaro-Poster-768x1024.jpg",
+      "boxOffice": {
+        "indiaNetCr": 7.65,
+        "worldwideGrossCr": 8.42,
+        "verdict": "Hit (Long Theatrical Run)",
+        "source": "Sacnilk Trade Tracking",
+        "dayWiseNote": "Isolated daily figures limited; overall theatrical totals verified from Sacnilk.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Lifetime Gujarati Net",
+            "indiaNetCr": 7.65,
+            "note": "₹8.42 Cr Gross total",
+            "isAggregate": true
+          }
+        ],
+        "budget": "Not Disclosed"
+      },
+      "platforms": [
+        {
+          "name": "Amazon Prime Video",
+          "type": "OTT",
+          "cost": "₹1,499/yr Prime · ₹299/mo · Rent ₹79–₹199",
+          "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Dhabkaaro"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Dhabkaaro+Gujarati+movie+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Dhabkaaro+2026"
+        }
+      ]
+    },
+    {
+      "id": "laalo-krishna-sada-sahaayate-2025",
+      "title": "Laalo – Krishna Sada Sahaayate",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati + Hindi Dub",
+      "year": 2025,
+      "releaseDate": "2025-10-10",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Devotional",
+        "Drama"
+      ],
+      "runtime": "2h 20m (approx.)",
+      "director": "Ankit Sakhiya",
+      "cast": [
+        "Shruhad Goswami",
+        "Reeva Rachh",
+        "Karan Joshi",
+        "Mishty Kadecha"
+      ],
+      "synopsis": "Historic first Gujarati film to cross ₹100 Cr worldwide! Follows a struggling rickshaw driver who experiences transformative visions of Lord Krishna.",
+      "rating": {
+        "imdb": 8,
+        "imdbLabel": "~8.0 / 10 (Audience Consensus)",
+        "verdict": "All-Time Gujarati Blockbuster"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c4a6e 0%, #0369a1 45%, #f59e0b 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "FIRST ₹100 CR+ GUJARATI FILM"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/29/Laalo_-_Krishna_Sada_Sahaayate_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 98,
+        "worldwideGrossCr": 120,
+        "verdict": "Historic All-Time Blockbuster",
+        "source": "Wikipedia / Sacnilk / Pinkvilla",
+        "dayWiseNote": "Opened around ₹0.02–0.03 Cr (₹2–3 Lakhs) on Day 1 before skyrocketing in later weeks & Hindi dub (Jan 9, 2026).",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Day 1 (Gujarati)",
+            "indiaNetCr": 0.03,
+            "note": "Tiny ₹2–3 Lakh start"
+          },
+          {
+            "day": 90,
+            "label": "Lifetime Worldwide Gross",
+            "indiaNetCr": 120,
+            "note": "First Gujarati film past ₹100 Cr WW",
+            "isAggregate": true
+          }
+        ],
+        "budget": "~₹0.50 Cr (₹50 L)"
+      },
+      "platforms": [
+        {
+          "name": "SonyLIV",
+          "type": "OTT",
+          "cost": "₹599/yr Mobile · ₹299/mo Premium",
+          "url": "https://www.sonyliv.com/search?q=Laalo"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Laalo+Krishna+Sada+Sahaayate+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Laalo+Krishna+Sada+Sahaayate"
+        }
+      ]
+    },
+    {
+      "id": "vash-level-2-2025",
+      "title": "Vash Level 2",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati + Hindi (Vash Vivash Level 2)",
+      "year": 2025,
+      "releaseDate": "2025-08-27",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Horror",
+        "Psychological Thriller",
+        "Supernatural"
+      ],
+      "runtime": "2h 15m (approx.)",
+      "director": "Krishnadev Yagnik",
+      "cast": [
+        "Janki Bodiwala",
+        "Hitu Kanodia",
+        "Hiten Kumar",
+        "Monal Gajjar",
+        "Prem Gadhavi"
+      ],
+      "synopsis": "Chilling sequel to the acclaimed Gujarati thriller Vash (remade in Hindi as Shaitaan), pushing psychological dread and supernatural stakes even higher.",
+      "rating": {
+        "imdb": 7.3,
+        "imdbLabel": "~7.0–7.5 / 10 (Audience Reception)",
+        "verdict": "Super Hit"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #09090b 0%, #3b0764 58%, #9333ea 100%)",
+        "accent": "#d8b4fe",
+        "symbol": "◉",
+        "tagline": "SUPERNATURAL THRILLER"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/2b/Official_Poster_of_Vash_Level_2.jpg",
+      "boxOffice": {
+        "indiaNetCr": 13.5,
+        "worldwideGrossCr": 16,
+        "verdict": "Hit",
+        "source": "Wikipedia / Trade Reports",
+        "dayWiseNote": "Released simultaneously in Gujarati and Hindi; strong OTT traction on Netflix.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Worldwide Gross Total",
+            "indiaNetCr": 16,
+            "note": "Theatrical lifetime gross",
+            "isAggregate": true
+          }
+        ],
+        "budget": "~₹8 Cr"
+      },
+      "platforms": [
+        {
+          "name": "Netflix",
+          "type": "OTT",
+          "cost": "₹149/mo Mobile – ₹649/mo Premium",
+          "url": "https://www.netflix.com/search?q=Vash+Level+2"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Vash+Level+2+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Vash+Level+2"
+        }
+      ]
+    },
+    {
+      "id": "chaniya-toli-2025",
+      "title": "Chaniya Toli",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2025,
+      "releaseDate": "2025-10-21",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Comedy",
+        "Heist",
+        "Drama"
+      ],
+      "runtime": "2h 10m (approx.)",
+      "director": "Jay Bodas & Parth Trivedi",
+      "cast": [
+        "Yash Soni",
+        "Netri Trivedi",
+        "Chetan Daiya",
+        "Heena Varde",
+        "Maulik Nayak",
+        "Ragi Jani"
+      ],
+      "synopsis": "A festive Gujarati heist comedy-drama blending social satire, high-energy ensemble humor, and Navratri vibes.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Favorable Audience Ratings",
+        "verdict": "Super Hit"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #500724 0%, #be123c 50%, #f59e0b 100%)",
+        "accent": "#fde68a",
+        "symbol": "❖",
+        "tagline": "FESTIVE COMEDY HEIST"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/42/Chaniya_Toli_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 19.5,
+        "worldwideGrossCr": 23,
+        "verdict": "Super Hit (Top 2025 Gujarati Grosser)",
+        "source": "Wikipedia Gujarati Cinema 2025",
+        "dayWiseNote": "Overall worldwide gross verified; day-wise archive unavailable.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Worldwide Gross Total",
+            "indiaNetCr": 23,
+            "note": "Theatrical lifetime gross",
+            "isAggregate": true
+          }
+        ],
+        "budget": "Not Disclosed"
+      },
+      "platforms": [
+        {
+          "name": "ShemarooMe",
+          "type": "OTT",
+          "cost": "₹449/3 mo · ₹699/yr · ₹999/2 yr",
+          "url": "https://www.shemaroome.com/search?q=Chaniya+Toli"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Chaniya+Toli+Gujarati+movie+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Chaniya+Toli+2025"
+        }
+      ]
+    },
+    {
+      "id": "umbarro-2025",
+      "title": "Umbarro",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2025,
+      "releaseDate": "2025-01-24",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Family",
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": "2h 15m (approx.)",
+      "director": "Abhishek Shah",
+      "cast": [
+        "Vandana Pathak",
+        "Kaajal Oza Vaidya",
+        "Suchita Trivedi",
+        "Deeksha Joshi",
+        "Tarjanee Bhadla",
+        "Aarjav Trivedi"
+      ],
+      "synopsis": "Warm-hearted family comedy-drama (Gujarati adaptation of Jhimma) following seven women on an unforgettable group trip of self-discovery.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Strong Family-Watch Ratings",
+        "verdict": "Hit"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #064e3b 0%, #0d9488 55%, #f59e0b 100%)",
+        "accent": "#99f6e4",
+        "symbol": "✿",
+        "tagline": "FEEL-GOOD FAMILY JOURNEY"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/e0/Umbarro_official_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 14.2,
+        "worldwideGrossCr": 17,
+        "verdict": "Hit",
+        "source": "Wikipedia Gujarati Cinema 2025",
+        "dayWiseNote": "Overall worldwide gross verified; day-wise archive unavailable.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Worldwide Gross Total",
+            "indiaNetCr": 17,
+            "note": "Theatrical lifetime gross",
+            "isAggregate": true
+          }
+        ],
+        "budget": "Not Disclosed"
+      },
+      "platforms": [
+        {
+          "name": "ShemarooMe / Regional OTT",
+          "type": "OTT",
+          "cost": "₹699/yr (ShemarooMe)",
+          "url": "https://www.shemaroome.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Umbarro+Gujarati+movie+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Umbarro+2025"
+        }
+      ]
+    },
+    {
+      "id": "jailer-2-2026",
+      "title": "Jailer 2",
+      "language": "South",
+      "subLanguage": "Tamil (Pan-India)",
+      "year": 2026,
+      "releaseDate": "2026-10-15",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Action",
+        "Crime",
+        "Mass Entertainer"
+      ],
+      "runtime": "2h 48m (approx.)",
+      "director": "Nelson Dilipkumar",
+      "cast": [
+        "Rajinikanth",
+        "S. J. Suryah",
+        "Mithun Chakraborty",
+        "Ramya Krishnan",
+        "Vidya Balan"
+      ],
+      "synopsis": "Superstar Rajinikanth returns as 'Tiger' Muthuvel Pandian in the highest-grossing Tamil & South Indian film of 2026.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Blockbuster Audience Verdict",
+        "verdict": "All-Time Tamil Blockbuster"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 52%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NO. 1 SOUTH GROSSER · TAMIL"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/dc/Jailer_2_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 475.83,
+        "worldwideGrossCr": 835,
+        "verdict": "All-Time Blockbuster",
+        "source": "Sacnilk & Wikipedia",
+        "dayWiseNote": "Days 1–3 India Net verified via Sacnilk tracking.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Day 1",
+            "indiaNetCr": 59.7,
+            "note": "Massive single-screen opening"
+          },
+          {
+            "day": 2,
+            "label": "Day 2",
+            "indiaNetCr": 37.1,
+            "note": "Strong Day 2"
+          },
+          {
+            "day": 3,
+            "label": "Day 3",
+            "indiaNetCr": 24.34,
+            "note": "Advance/Day 3 tracking"
+          },
+          {
+            "day": 30,
+            "label": "Lifetime India Net",
+            "indiaNetCr": 475.83,
+            "note": "₹835 Cr Worldwide Gross",
+            "isAggregate": true
+          }
+        ],
+        "budget": "₹250–350 Cr"
+      },
+      "platforms": [
+        {
+          "name": "Amazon Prime Video (5 Languages)",
+          "type": "OTT",
+          "cost": "₹1,499/yr Prime · ₹299/mo · Rent ₹79–₹199",
+          "availableFrom": "2026-11-12",
+          "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Jailer+2"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Jailer+2+Rajinikanth+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Jailer+2+Rajinikanth"
+        }
+      ]
+    },
+    {
+      "id": "toxic-yash-2026",
+      "title": "Toxic: A Fairy Tale for Grown-Ups",
+      "language": "South",
+      "subLanguage": "Kannada (Pan-India)",
+      "year": 2026,
+      "releaseDate": "2026-08-26",
+      "status": "In Theatres",
+      "genre": [
+        "Action",
+        "Crime",
+        "Noir Drama"
+      ],
+      "runtime": "2h 40m (approx.)",
+      "director": "Geetu Mohandas",
+      "cast": [
+        "Yash",
+        "Kiara Advani",
+        "Nayanthara",
+        "Huma Qureshi",
+        "Tara Sutaria",
+        "Rukmini Vasanth"
+      ],
+      "synopsis": "Stylized underworld saga starring Yash that stormed past ₹100 Cr India net on Day 1 alone and topped IMDb's Most Anticipated Indian Movies list.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "#1 IMDb Most Anticipated Pre-Release",
+        "verdict": "Major Pan-India Grosser"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #052e16 0%, #14532d 50%, #4d7c0f 100%)",
+        "accent": "#bef264",
+        "symbol": "☠",
+        "tagline": "KANNADA PAN-INDIA ACTION"
+      },
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0b/Toxic-_A_Fairy_Tale_for_Grown-Ups_poster.jpg/330px-Toxic-_A_Fairy_Tale_for_Grown-Ups_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 250.13,
+        "worldwideGrossCr": 341,
+        "verdict": "Major Grosser (Mixed Reviews)",
+        "source": "Sacnilk & Wikipedia",
+        "dayWiseNote": "Days 1–3 India Net verified via Sacnilk tracking.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Day 1",
+            "indiaNetCr": 101.1,
+            "note": "Historic ₹100 Cr+ Day 1"
+          },
+          {
+            "day": 2,
+            "label": "Day 2",
+            "indiaNetCr": 37.65,
+            "note": "Weekday drop"
+          },
+          {
+            "day": 3,
+            "label": "Day 3",
+            "indiaNetCr": 27.2,
+            "note": "3-Day India Net: ₹165.95 Cr"
+          },
+          {
+            "day": 30,
+            "label": "Lifetime India Net",
+            "indiaNetCr": 250.13,
+            "note": "₹320–341 Cr Worldwide Gross",
+            "isAggregate": true
+          }
+        ],
+        "budget": "₹500–600 Cr (Est.)"
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow / Theatres",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Toxic+Yash+official+trailer+2026"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Toxic+Yash+2026"
+        }
+      ]
+    },
+    {
+      "id": "peddi-2026",
+      "title": "Peddi",
+      "language": "South",
+      "subLanguage": "Telugu (Pan-India)",
+      "year": 2026,
+      "releaseDate": "2026-06-04",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Sports",
+        "Action",
+        "Drama"
+      ],
+      "runtime": "2h 45m (approx.)",
+      "director": "Buchi Babu Sana",
+      "cast": [
+        "Ram Charan",
+        "Janhvi Kapoor",
+        "Shiva Rajkumar",
+        "Jagapathi Babu",
+        "Divyenndu"
+      ],
+      "synopsis": "Ram Charan's rustic sports-action spectacle that roared to over ₹100 Cr worldwide on Day 1 before landing digitally on Netflix.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Commercial Hit (Verify on IMDb)",
+        "verdict": "Hit / Top Telugu Grosser"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #27150a 0%, #7c2d12 50%, #b45309 100%)",
+        "accent": "#fbbf24",
+        "symbol": "▲",
+        "tagline": "TELUGU SPORTS ACTION"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/26/Peddi_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 244.64,
+        "worldwideGrossCr": 336,
+        "verdict": "Commercial Success",
+        "source": "Sacnilk & Wikipedia",
+        "dayWiseNote": "Day 1 Worldwide Gross ₹100–112 Cr (incl. paid previews); Day 2 India Net verified via Sacnilk.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Day 1 (WW Gross)",
+            "indiaNetCr": 100,
+            "note": "₹100–112 Cr Worldwide opening (incl. previews)",
+            "isAggregate": true
+          },
+          {
+            "day": 2,
+            "label": "Day 2 (India Net)",
+            "indiaNetCr": 26.9,
+            "note": "Verified India Net"
+          },
+          {
+            "day": 30,
+            "label": "Lifetime India Net",
+            "indiaNetCr": 244.64,
+            "note": "₹330–336 Cr Worldwide Gross",
+            "isAggregate": true
+          }
+        ],
+        "budget": "₹300–350 Cr"
+      },
+      "platforms": [
+        {
+          "name": "Netflix",
+          "type": "OTT",
+          "cost": "₹149/mo Mobile – ₹649/mo Premium",
+          "availableFrom": "2026-07-10",
+          "url": "https://www.netflix.com/search?q=Peddi"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Peddi+Ram+Charan+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Peddi+Ram+Charan+2026"
+        }
+      ]
+    },
+    {
+      "id": "bethlehem-kudumba-unit-2026",
+      "title": "Bethlehem Kudumba Unit",
+      "language": "South",
+      "subLanguage": "Malayalam (5 Languages on OTT)",
+      "year": 2026,
+      "releaseDate": "2026-08-21",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Comedy",
+        "Family",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": "2h 28m (approx.)",
+      "director": "Girish A. D.",
+      "cast": [
+        "Nivin Pauly",
+        "Mamitha Baiju",
+        "Sangeeth Prathap",
+        "Vinay Forrt",
+        "Suresh Krishna"
+      ],
+      "synopsis": "Onam festival breakout sleeper hit directed by Girish A. D. that charmed audiences across India and crossed ₹330 Cr worldwide.",
+      "rating": {
+        "imdb": 8,
+        "imdbLabel": "8.0 / 10 (IMDb / Prime Video listing)",
+        "verdict": "All-Time Sleeper Blockbuster"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #064e3b 0%, #047857 52%, #10b981 100%)",
+        "accent": "#6ee7b7",
+        "symbol": "✦",
+        "tagline": "ONAM BREAKOUT · MALAYALAM"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/b4/Bethlehem_Kudumba_Unit_Movie_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 195,
+        "worldwideGrossCr": 331,
+        "verdict": "Massive Sleeper Blockbuster",
+        "source": "Wikipedia & Jagran Trade Reports",
+        "dayWiseNote": "Overall worldwide gross verified; day-wise India net tracked regionally.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Worldwide Gross Total",
+            "indiaNetCr": 331,
+            "note": "Onam sleeper phenomenon",
+            "isAggregate": true
+          }
+        ],
+        "budget": "~₹25 Cr"
+      },
+      "platforms": [
+        {
+          "name": "JioHotstar (5 Languages)",
+          "type": "OTT",
+          "cost": "₹79/mo Mobile · ₹149/mo Super · ₹299/mo Premium",
+          "url": "https://www.hotstar.com/in/explore?search_query=Bethlehem+Kudumba+Unit"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Bethlehem+Kudumba+Unit+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Bethlehem+Kudumba+Unit"
+        }
+      ]
+    },
+    {
+      "id": "vaazha-2-2026",
+      "title": "Vaazha II: Biopic of a Billion Bros",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2026,
+      "releaseDate": "2026-04-02",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Comedy",
+        "Coming-of-Age",
+        "Drama"
+      ],
+      "runtime": "2h 15m (approx.)",
+      "director": "Anand Menen (Sequel Team)",
+      "cast": [
+        "Hashir H.",
+        "Alan Bin Siraj",
+        "Ajin Joy",
+        "Vinayak V",
+        "Vijay Babu"
+      ],
+      "synopsis": "Made on a modest ₹10–12 Cr budget, this hilarious Malayalam sequel exploded into an all-time blockbuster earning over ₹234 Cr worldwide.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "All-Time Blockbuster Audience Word-of-Mouth",
+        "verdict": "All-Time Blockbuster (20x ROI)"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #172554 0%, #1d4ed8 52%, #06b6d4 100%)",
+        "accent": "#67e8f9",
+        "symbol": "★",
+        "tagline": "₹12 CR BUDGET → ₹234 CR WW"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/37/Vaazha_II.jpg",
+      "boxOffice": {
+        "indiaNetCr": 115.8,
+        "worldwideGrossCr": 234.5,
+        "budget": "₹10–12 Cr",
+        "verdict": "All-Time Blockbuster",
+        "source": "Sacnilk & Wikipedia",
+        "dayWiseNote": "Days 1–2 tracked around ₹5.5 Cr/day; exploded to ~₹45 Cr WW by Day 3.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Day 1",
+            "indiaNetCr": 5.51,
+            "note": "Opening day"
+          },
+          {
+            "day": 2,
+            "label": "Day 2",
+            "indiaNetCr": 5.5,
+            "note": "Steady Friday"
+          },
+          {
+            "day": 30,
+            "label": "Lifetime India Net",
+            "indiaNetCr": 115.8,
+            "note": "₹234–235 Cr Worldwide Gross",
+            "isAggregate": true
+          }
+        ]
+      },
+      "platforms": [
+        {
+          "name": "JioHotstar",
+          "type": "OTT",
+          "cost": "₹79/mo Mobile · ₹149/mo Super · ₹299/mo Premium",
+          "availableFrom": "2026-05-08",
+          "url": "https://www.hotstar.com/in/explore?search_query=Vaazha"
+        },
+        {
+          "name": "Sun NXT",
+          "type": "OTT",
+          "cost": "₹579–₹699/yr Basic · ₹899+/yr Premium",
+          "url": "https://www.sunnxt.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Vaazha+2+Biopic+of+a+Billion+Bros+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Vaazha+II+Biopic+of+a+Billion+Bros"
+        }
+      ]
+    },
+    {
+      "id": "king-srk-2026",
+      "title": "King",
+      "language": "Hindi",
+      "subLanguage": "Hindi (+ Tamil, Telugu Dubs)",
+      "year": 2026,
+      "releaseDate": "2026-12-24",
+      "status": "In Theatres",
+      "genre": [
+        "Action",
+        "Thriller"
+      ],
+      "runtime": "3h 17m",
+      "director": "Siddharth Anand",
+      "cast": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Abhishek Bachchan",
+        "Deepika Padukone",
+        "Anil Kapoor",
+        "Rani Mukerji",
+        "Jackie Shroff",
+        "Jaideep Ahlawat"
+      ],
+      "synopsis": "Christmas 2026 action-thriller starring Shah Rukh Khan alongside Suhana Khan in her theatrical debut, with Abhishek Bachchan as the main antagonist. UA16+ certified.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Pre-Release (Opens 24 Dec 2026)",
+        "verdict": "Advance Booking Open"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #09090b 0%, #3f0f1a 52%, #ca8a04 100%)",
+        "accent": "#fde047",
+        "symbol": "♛",
+        "tagline": "RELEASING 24 DEC · PRE-SALES LIVE"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "verdict": "Releasing Dec 24, 2026",
+        "source": "Sacnilk Advance Booking Tracker",
+        "dayWiseNote": "Advance bookings opened Dec 18, 2026. Pre-release nationwide advance gross crossed ₹25.64 Cr (~6.75 lakh tickets sold) as of Dec 21, 2026.",
+        "dayWise": [
+          {
+            "day": 0,
+            "label": "Advance Booking (Dec 21)",
+            "indiaNetCr": 25.64,
+            "note": "Gross pre-sales (~6.75 lakh tickets sold)",
+            "isAggregate": true
+          }
+        ],
+        "budget": "₹350–400 Cr"
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Advance Booking)",
+          "type": "Theatres",
+          "cost": "₹180–₹600+ avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=King+Shah+Rukh+Khan+2026+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=King+Shah+Rukh+Khan+2026"
+        },
+        {
+          "name": "Sacnilk Tracker",
+          "type": "Box Office",
+          "cost": "Free",
+          "url": "https://www.sacnilk.com/"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "vrushakarma-2026",
+      "title": "Vrushakarma",
+      "language": "South",
+      "subLanguage": "Telugu (Multi-Language)",
+      "year": 2026,
+      "releaseDate": "2026-12-04",
+      "status": "In Theatres",
+      "genre": [
+        "Supernatural",
+        "Adventure",
+        "Thriller"
+      ],
+      "runtime": "2h 25m (approx.)",
+      "director": "Karthik Varma Dandu",
+      "cast": [
+        "Naga Chaitanya",
+        "Meenakshi Chaudhary",
+        "Sparsh Shrivastava",
+        "Jayaram",
+        "Zarina Wahab",
+        "Satya Akkala"
+      ],
+      "synopsis": "December 2026 Telugu supernatural adventure-thriller directed by Virupaksha filmmaker Karthik Varma Dandu, holding steady through its third theatrical weekend.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Running in Theatres (Verify on IMDb)",
+        "verdict": "Steady Theatrical Run"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #164e63 52%, #0891b2 100%)",
+        "accent": "#67e8f9",
+        "symbol": "⬡",
+        "tagline": "TELUGU THRILLER · DEC 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/ef/Vrushakarma_%28film%29_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 51.75,
+        "worldwideGrossCr": 73.9,
+        "verdict": "Running in Theatres (Week 3)",
+        "source": "Sacnilk & Trade Reports",
+        "dayWiseNote": "Day 1 India Net ₹8.65–9.10 Cr (WW ~₹18.05 Cr incl. ₹8 Cr overseas); running past ₹60 Cr India gross / ₹73.9 Cr WW in Week 3.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Day 1 (India Net)",
+            "indiaNetCr": 8.9,
+            "note": "Reported ₹8.65–9.10 Cr India Net (~₹18.05 Cr WW)"
+          },
+          {
+            "day": 17,
+            "label": "Running India Net",
+            "indiaNetCr": 51.75,
+            "note": "₹60+ Cr India Gross / ₹73.9 Cr WW",
+            "isAggregate": true
+          }
+        ],
+        "budget": "₹80–110 Cr"
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹350 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Vrushakarma+Naga+Chaitanya+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Vrushakarma+2026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "spider-man-brand-new-day-2026",
+      "title": "Spider-Man: Brand New Day",
+      "language": "Hollywood",
+      "subLanguage": "English (+ Hindi, Tamil, Telugu, Kannada)",
+      "year": 2026,
+      "releaseDate": "2026-07-30",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Superhero",
+        "Action",
+        "Adventure"
+      ],
+      "runtime": "2h 25m (approx.)",
+      "director": "Destin Daniel Cretton",
+      "cast": [
+        "Tom Holland",
+        "Zendaya",
+        "Sadie Sink",
+        "Jacob Batalon",
+        "Jon Bernthal",
+        "Florence Pugh",
+        "Mark Ruffalo"
+      ],
+      "synopsis": "Highest-grossing Hollywood film of 2026 worldwide (~$2.54B) and a mega-blockbuster in India crossing ₹500 Cr all-language net before landing on Netflix India.",
+      "rating": {
+        "imdb": 8.2,
+        "imdbLabel": "8.2 / 10 (IMDb)",
+        "verdict": "All-Time Hollywood Blockbuster"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #172554 0%, #991b1b 55%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "✦",
+        "tagline": "NO. 1 HOLLYWOOD GROSSER 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/9a/Spider-Man_Brand_New_Day_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 501.03,
+        "worldwideGrossCr": 21336,
+        "worldwideDisplay": "$2.54B (~₹21,300 Cr)",
+        "verdict": "All-Time Blockbuster",
+        "source": "Sacnilk & Wikipedia",
+        "dayWiseNote": "Day 1 India Net ₹30–32 Cr; English ₹276.51 Cr net / All-Languages ₹501.03 Cr net (~₹599 Cr India gross). Worldwide ~$2.54B (approx. ₹84/USD).",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Day 1 (India Net)",
+            "indiaNetCr": 31,
+            "note": "Opening day est. ₹30–32 Cr"
+          },
+          {
+            "day": 30,
+            "label": "Lifetime India Net (All-Lang)",
+            "indiaNetCr": 501.03,
+            "note": "English: ₹276.51 Cr net · Gross ~₹599 Cr",
+            "isAggregate": true
+          }
+        ],
+        "budget": "$225M (~₹1,890 Cr)"
+      },
+      "platforms": [
+        {
+          "name": "Netflix (5 Languages)",
+          "type": "OTT",
+          "cost": "₹149/mo Mobile – ₹649/mo Premium",
+          "url": "https://www.netflix.com/search?q=Spider-Man+Brand+New+Day"
+        },
+        {
+          "name": "Amazon Prime Video (Rent/Buy)",
+          "type": "TVoD / Rent",
+          "cost": "Rent ₹79–₹199 · Buy ₹150–₹699",
+          "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Spider-Man+Brand+New+Day"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Spider-Man+Brand+New+Day+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Spider-Man+Brand+New+Day+2026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "avengers-doomsday-2026",
+      "title": "Avengers: Doomsday",
+      "language": "Hollywood",
+      "subLanguage": "English (+ Hindi, Tamil, Telugu)",
+      "year": 2026,
+      "releaseDate": "2026-12-18",
+      "status": "In Theatres",
+      "genre": [
+        "Superhero",
+        "Action",
+        "Sci-Fi"
+      ],
+      "runtime": "2h 55m (approx.)",
+      "director": "Anthony & Joe Russo",
+      "cast": [
+        "Robert Downey Jr.",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Chris Hemsworth",
+        "Chris Evans",
+        "Tom Hiddleston",
+        "Florence Pugh",
+        "Anthony Mackie"
+      ],
+      "synopsis": "Historic Marvel event film featuring Robert Downey Jr. as Doctor Doom, uniting the Avengers, Fantastic Four, and X-Men. First Hollywood movie ever to cross ₹100 Cr India net on Day 1!",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Just Released (Verify on IMDb)",
+        "verdict": "Historic Opening Day"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #052e16 0%, #065f46 52%, #0f172a 100%)",
+        "accent": "#4ade80",
+        "symbol": "⛨",
+        "tagline": "FIRST ₹100 CR+ HOLLYWOOD DAY 1"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 129,
+        "worldwideGrossCr": 8148,
+        "worldwideDisplay": "$970M+ (~₹8,150 Cr)",
+        "verdict": "Historic Opening (In Theatres)",
+        "source": "Sacnilk & Trade Tracking",
+        "dayWiseNote": "Day 1 India Net ₹126.50–131.50 Cr (~₹149.80 Cr India Gross incl. 3D). Running globally past $970M in opening window.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Day 1 (India Net)",
+            "indiaNetCr": 129,
+            "note": "Reported ₹126.50–131.50 Cr net (~₹149.80 Cr gross)"
+          }
+        ],
+        "budget": "$400M (~₹3,360 Cr)"
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres / IMAX)",
+          "type": "Theatres",
+          "cost": "₹200–₹800+ avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Avengers+Doomsday+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Avengers+Doomsday+2026"
+        },
+        {
+          "name": "Sacnilk Tracker",
+          "type": "Box Office",
+          "cost": "Free",
+          "url": "https://www.sacnilk.com/"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "the-odyssey-2026",
+      "title": "The Odyssey",
+      "language": "Hollywood",
+      "subLanguage": "English (+ Dubs)",
+      "year": 2026,
+      "releaseDate": "2026-07-17",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Epic",
+        "Adventure",
+        "Mythology",
+        "Drama"
+      ],
+      "runtime": "2h 50m (approx.)",
+      "director": "Christopher Nolan",
+      "cast": [
+        "Matt Damon",
+        "Ensemble International Cast"
+      ],
+      "synopsis": "Christopher Nolan's mythic IMAX adaptation of Homer's Odyssey that dominated global screens with ~$1.81B worldwide and strong Indian box office legs.",
+      "rating": {
+        "imdb": 8.3,
+        "imdbLabel": "8.3 / 10 (IMDb / Prime Video listing)",
+        "verdict": "Global Mega-Blockbuster"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c1f3a 0%, #1d4ed8 48%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "⚓",
+        "tagline": "CHRISTOPHER NOLAN · IMAX EPIC"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/90/The_Odyssey_%282026_film%29_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 197.09,
+        "worldwideGrossCr": 15204,
+        "worldwideDisplay": "$1.81B (~₹15,200 Cr)",
+        "verdict": "Global Blockbuster",
+        "source": "Sacnilk & Wikipedia",
+        "dayWiseNote": "Day 1 India Net ₹17.40 Cr; English ₹170.09 Cr / All-Languages ₹197.09 Cr (~₹234 Cr India gross). Worldwide ~$1.81B.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Day 1 (India Net)",
+            "indiaNetCr": 17.4,
+            "note": "Opening Day in India"
+          },
+          {
+            "day": 30,
+            "label": "Lifetime India Net (All-Lang)",
+            "indiaNetCr": 197.09,
+            "note": "English: ₹170.09 Cr · Gross ~₹234 Cr",
+            "isAggregate": true
+          }
+        ],
+        "budget": "$250M (~₹2,100 Cr)"
+      },
+      "platforms": [
+        {
+          "name": "Amazon Prime Video (Digital)",
+          "type": "TVoD / Rent",
+          "cost": "Rent ₹79–₹199 · Buy ₹150–₹699",
+          "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=The+Odyssey+2026"
+        },
+        {
+          "name": "JioHotstar (Making-of Special)",
+          "type": "OTT",
+          "cost": "₹149/mo Super · ₹299/mo Premium",
+          "url": "https://www.hotstar.com/in/explore?search_query=The+Odyssey"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=The+Odyssey+Christopher+Nolan+2026+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=The+Odyssey+Christopher+Nolan+2026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "dune-part-three-2026",
+      "title": "Dune: Part Three",
+      "language": "Hollywood",
+      "subLanguage": "English (+ Hindi)",
+      "year": 2026,
+      "releaseDate": "2026-12-18",
+      "status": "In Theatres",
+      "genre": [
+        "Sci-Fi",
+        "Adventure",
+        "Drama"
+      ],
+      "runtime": "2h 50m (approx.)",
+      "director": "Denis Villeneuve",
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Florence Pugh",
+        "Jason Momoa",
+        "Javier Bardem",
+        "Anya Taylor-Joy",
+        "Robert Pattinson"
+      ],
+      "synopsis": "The concluding chapter of Denis Villeneuve's acclaimed sci-fi trilogy, arriving in IMAX & theatres worldwide during the December 2026 holiday season.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Just Released (Verify on IMDb)",
+        "verdict": "Running in Theatres"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #27150a 0%, #92400e 52%, #f59e0b 100%)",
+        "accent": "#fde68a",
+        "symbol": "◐",
+        "tagline": "SCI-FI TRILOGY FINALE · IMAX"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 5.85,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "Tracking (Released Dec 18)",
+        "verdict": "Running in Theatres",
+        "source": "Sacnilk Trade Tracking",
+        "dayWiseNote": "Day 1 India Net ₹5.85 Cr (English ₹5.50 Cr + Hindi ₹0.35 Cr); India Day 1 Gross ~₹12.90 Cr incl. early formats.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Day 1 (India Net)",
+            "indiaNetCr": 5.85,
+            "note": "English ₹5.50 Cr · Hindi ₹35 L (~₹12.90 Cr gross)"
+          }
+        ],
+        "budget": "$250M (~₹2,100 Cr)"
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres / IMAX)",
+          "type": "Theatres",
+          "cost": "₹200–₹800+ avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Dune+Part+Three+official+trailer+2026"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Dune+Part+Three+2026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "toy-story-5-2026",
+      "title": "Toy Story 5",
+      "language": "Hollywood",
+      "subLanguage": "English (+ Hindi, Tamil, Telugu)",
+      "year": 2026,
+      "releaseDate": "2026-06-19",
+      "status": "Streaming on OTT",
+      "genre": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure"
+      ],
+      "runtime": "1h 45m (approx.)",
+      "director": "Andrew Stanton",
+      "cast": [
+        "Tom Hanks",
+        "Tim Allen",
+        "Joan Cusack",
+        "Greta Lee",
+        "Conan O'Brien",
+        "Keanu Reeves"
+      ],
+      "synopsis": "Pixar's beloved toys face a new rival—modern tech tablet Lilypad—in a billion-dollar global family hit now streaming in 4 languages on JioHotstar.",
+      "rating": {
+        "imdb": 7.6,
+        "imdbLabel": "~7.6 / 10 (IMDb)",
+        "verdict": "Billion-Dollar Hit"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #1d4ed8 0%, #0284c7 48%, #facc15 100%)",
+        "accent": "#fef08a",
+        "symbol": "★",
+        "tagline": "PIXAR · $1.15B GLOBAL HIT"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/08/Toy_Story_5_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 28,
+        "worldwideGrossCr": 9660,
+        "worldwideDisplay": "$1.15B (~₹9,660 Cr)",
+        "verdict": "Blockbuster ($1B+ Club)",
+        "source": "Wikipedia & Trade Reports",
+        "dayWiseNote": "Crossed $1.15B worldwide during summer 2026; India net estimated from family theatrical turnout.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "India Theatrical Run (Est.)",
+            "indiaNetCr": 28,
+            "note": "Family animation turnout · $1.15B WW",
+            "isAggregate": true
+          }
+        ],
+        "budget": "$250M (~₹2,100 Cr)"
+      },
+      "platforms": [
+        {
+          "name": "JioHotstar (4 Languages)",
+          "type": "OTT",
+          "cost": "₹149/mo Super · ₹299/mo Premium",
+          "availableFrom": "2026-09-23",
+          "url": "https://www.hotstar.com/in/explore?search_query=Toy+Story+5"
+        },
+        {
+          "name": "Apple TV+ (Rent/Buy)",
+          "type": "TVoD / Rent",
+          "cost": "₹75/mo iCloud+ bundle or Rent/Buy",
+          "url": "https://tv.apple.com/in"
+        },
+        {
+          "name": "Amazon Prime Video (Rent/Buy)",
+          "type": "TVoD / Rent",
+          "cost": "Rent ₹79–₹199 · Buy ₹150–₹699",
+          "url": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Toy+Story+5"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Toy+Story+5+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Toy+Story+5"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-21"
+    }
+  ]
+}

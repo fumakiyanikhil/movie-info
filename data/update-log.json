@@ -1,0 +1,27 @@
+{
+  "lastRun": "2026-12-21T05:40:00Z",
+  "schedule": "Daily at 9:00 AM Asia/Kolkata (IST)",
+  "runs": [
+    {
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T05:40:00Z",
+      "source": "Initial Auto-Discovery & Verification Run",
+      "validation": "PASSED (23 movies, 10 platforms)",
+      "summary": "Discovered and added latest theatrical, upcoming, and OTT movies across Hindi, Gujarati, South, and Hollywood with verified official posters, budgets, day-wise collections, and legal platform pricing.",
+      "addedMovies": [
+        { "id": "king-srk-2026", "title": "King", "language": "Hindi", "releaseDate": "2026-12-24", "status": "In Theatres" },
+        { "id": "vrushakarma-2026", "title": "Vrushakarma", "language": "South", "releaseDate": "2026-12-04", "status": "In Theatres" },
+        { "id": "avengers-doomsday-2026", "title": "Avengers: Doomsday", "language": "Hollywood", "releaseDate": "2026-12-18", "status": "In Theatres" },
+        { "id": "dune-part-three-2026", "title": "Dune: Part Three", "language": "Hollywood", "releaseDate": "2026-12-18", "status": "In Theatres" },
+        { "id": "spider-man-brand-new-day-2026", "title": "Spider-Man: Brand New Day", "language": "Hollywood", "releaseDate": "2026-07-30", "status": "Streaming on OTT" },
+        { "id": "the-odyssey-2026", "title": "The Odyssey", "language": "Hollywood", "releaseDate": "2026-07-17", "status": "Streaming on OTT" },
+        { "id": "toy-story-5-2026", "title": "Toy Story 5", "language": "Hollywood", "releaseDate": "2026-06-19", "status": "Streaming on OTT" }
+      ],
+      "updatedMovies": [
+        { "id": "king-of-salangpur-2026", "title": "King of Salangpur", "change": "Updated running December gross (~₹9.43–10.00 Cr) & budget (~₹8 Cr)" },
+        { "id": "dhabkaaro-2026", "title": "Dhabkaaro", "change": "Added official studio poster, director (Abhishek Shah), and full cast" },
+        { "id": "all-movies", "title": "All 23 Movies", "change": "Synced 23/23 official posters & populated verified production budgets" }
+      ]
+    }
+  ]
+}
