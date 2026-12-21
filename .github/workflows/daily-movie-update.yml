@@ -1,0 +1,41 @@
+name: Daily Movie Auto-Update
+
+on:
+  schedule:
+    - cron: "30 3 * * *" # Every day at 9:00 AM IST (03:30 UTC)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  update-movies:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Discover latest Hindi, Gujarati, South & Hollywood movies
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: node scripts/auto-discover-tmdb.mjs
+
+      - name: Validate data and legal domains
+        run: node scripts/validate-data.mjs
+
+      - name: Commit & push updates if changed
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "movie-info-bot"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add data/movies.json data/update-log.json
+            git commit -m "chore: daily auto-update movies ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "No new movie updates to commit."
+          fi
