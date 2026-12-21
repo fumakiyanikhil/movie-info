@@ -73,6 +73,172 @@ function fmtCr(val) {
   return `₹${num.toLocaleString("en-IN", { maximumFractionDigits: 2 })} Cr`;
 }
 
+function getBaseUrl(req) {
+  const host = String(req?.headers?.host || "").trim();
+  const protoHeader = String(req?.headers?.["x-forwarded-proto"] || "").split(",")[0].trim();
+  if (PUBLIC_BASE_URL && !(!host.includes("localhost") && !host.includes("127.0.0.1") && PUBLIC_BASE_URL === "https://movie-info.onrender.com" && host.endsWith(".onrender.com"))) {
+    return PUBLIC_BASE_URL;
+  }
+  if (host) {
+    const proto = protoHeader || (host.includes("localhost") || host.includes("127.0.0.1") ? "http" : "https");
+    return `${proto}://${host}`;
+  }
+  return PUBLIC_BASE_URL;
+}
+
+const CATEGORY_PAGES = {
+  "hindi-movies": {
+    language: "Hindi",
+    heading: "Latest Hindi (Bollywood) Movies 2026",
+    title: "Latest Hindi Movies 2026 — Box Office, Budget, Day-Wise Collection & OTT | Movie Info",
+    description: "Complete list of latest Hindi Bollywood movies 2026 with official posters, production budgets, IMDb ratings, day-wise box office collections, and legal OTT streaming links & prices (Netflix, JioHotstar, Prime Video).",
+  },
+  "gujarati-movies": {
+    language: "Gujarati",
+    heading: "Latest Gujarati Movies 2025–2026",
+    title: "Latest Gujarati Movies 2025–2026 — Box Office, Budget, ShemarooMe & OTT | Movie Info",
+    description: "Discover hit Gujarati (Gollywood) movies with official posters, budgets, total & day-wise box office collections, and legal OTT links on ShemarooMe, Netflix, Prime Video, and SonyLIV.",
+  },
+  "south-movies": {
+    language: "South",
+    heading: "Latest South Indian Movies 2026 (Telugu · Tamil · Kannada · Malayalam)",
+    title: "Latest South Indian Movies 2026 — Box Office, Budget & Legal OTT | Movie Info",
+    description: "Track the biggest 2026 Telugu, Tamil, Kannada, and Malayalam movies with budgets, day-wise box office collections, official posters, and legal watch links on Prime Video, Netflix, JioHotstar & Sun NXT.",
+  },
+  "hollywood-movies": {
+    language: "Hollywood",
+    heading: "Latest Hollywood Movies 2026 in India",
+    title: "Latest Hollywood Movies 2026 in India — Box Office, Budget & Legal OTT | Movie Info",
+    description: "Find latest 2026 Hollywood blockbusters in India with production budgets, India Net & Worldwide USD box office collections, IMDb ratings, and legal OTT/rental pricing on Netflix, JioHotstar, Prime Video & Apple TV+.",
+  },
+};
+
+function renderCategorySeoPage(slug, allMovies, baseUrl) {
+  const cfg = CATEGORY_PAGES[slug];
+  const canonical = `${baseUrl}/${slug}`;
+  const list = allMovies
+    .filter((m) => m.language === cfg.language)
+    .sort((a, b) => (b.boxOffice?.worldwideGrossCr || 0) - (a.boxOffice?.worldwideGrossCr || 0));
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: cfg.heading,
+    description: cfg.description,
+    url: canonical,
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: list.map((m, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        url: `${baseUrl}/movies/${encodeURIComponent(m.id)}`,
+        name: `${m.title} (${m.year})`,
+      })),
+    },
+  };
+
+  const otherCats = Object.entries(CATEGORY_PAGES)
+    .filter(([k]) => k !== slug)
+    .map(([k, v]) => `<a class="btn-secondary" href="/${k}">${escHtml(v.language)} Movies</a>`)
+    .join("");
+
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${escHtml(cfg.title)}</title>
+  <meta name="description" content="${escHtml(cfg.description)}" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="${escHtml(canonical)}" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Movie Info" />
+  <meta property="og:title" content="${escHtml(cfg.title)}" />
+  <meta property="og:description" content="${escHtml(cfg.description)}" />
+  <meta property="og:url" content="${escHtml(canonical)}" />
+  ${list[0]?.posterUrl ? `<meta property="og:image" content="${escHtml(list[0].posterUrl)}" />` : ""}
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=4" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">MI</span>
+        <span class="brand-text">
+          <strong>Movie <span class="accent">Info</span></strong>
+          <small>Hindi · Gujarati · South · Hollywood</small>
+        </span>
+      </a>
+      <nav class="main-nav">
+        <a href="/">Home</a>
+        <a href="/hindi-movies">Hindi</a>
+        <a href="/gujarati-movies">Gujarati</a>
+        <a href="/south-movies">South</a>
+        <a href="/hollywood-movies">Hollywood</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container seo-movie-main">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a> › <span>${escHtml(cfg.language)} Movies</span>
+    </nav>
+    <h1 style="font-size:clamp(1.75rem,3vw,2.4rem);margin-bottom:0.45rem">${escHtml(cfg.heading)}</h1>
+    <p class="muted" style="max-width:68ch;margin:0 0 1.4rem">${escHtml(cfg.description)}</p>
+
+    <div class="movie-grid">
+      ${list.map((m) => {
+        const ww = m.boxOffice?.worldwideDisplay || fmtCr(m.boxOffice?.worldwideGrossCr);
+        const budget = m.boxOffice?.budget || "Not Disclosed";
+        const watch = (m.platforms || []).find((p) => p.type === "OTT" || p.type === "TVoD / Rent" || p.type === "Theatres") || m.platforms?.[0];
+        return `
+        <a class="movie-card" href="/movies/${encodeURIComponent(m.id)}">
+          <div class="poster-art ${m.posterUrl ? "has-photo" : ""}" style="background:${escHtml(m.posterTheme?.gradient || "#151824")}">
+            ${m.posterUrl ? `<img class="poster-photo" src="${escHtml(m.posterUrl)}" alt="${escHtml(m.title)} official poster" loading="lazy" referrerpolicy="no-referrer" />` : ""}
+            <div class="poster-top">
+              <span class="badge-lang">${escHtml(m.language)}</span>
+              <span class="badge-status ${m.status === "In Theatres" ? "theatres" : "ott"}">${m.status === "In Theatres" ? "Theatres" : "OTT"}</span>
+            </div>
+            <div class="poster-bottom">
+              <div class="poster-tagline">${escHtml(m.posterTheme?.tagline || "")}</div>
+              <div class="poster-title">${escHtml(m.title)}</div>
+              <div class="poster-sub">${escHtml(m.releaseDate)} · ${escHtml(m.subLanguage)}</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-bo">
+              <div class="bo-pill full"><span>Budget</span><strong style="color:#cbd5e1;font-size:0.84rem">${escHtml(budget)}</strong></div>
+              <div class="bo-pill"><span>India Net</span><strong>${escHtml(fmtCr(m.boxOffice?.indiaNetCr))}</strong></div>
+              <div class="bo-pill"><span>Worldwide</span><strong>${escHtml(ww)}</strong></div>
+            </div>
+            ${watch ? `<div class="card-platform"><strong>${escHtml(watch.name)}</strong><span>${escHtml(watch.cost)}</span></div>` : ""}
+          </div>
+        </a>`;
+      }).join("")}
+    </div>
+
+    <div class="share-row" style="margin-top:2rem">
+      <a class="btn-primary" href="/">View All Movies</a>
+      ${otherCats}
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Movie <span class="accent">Info</span></strong><p class="muted small">100% legal links only — no piracy. Box office figures are trade estimates.</p></div>
+      <div class="footer-right"><a href="/" class="text-link">← Back to Movie Info Home</a></div>
+    </div>
+  </footer>
+</body>
+</html>`;
+}
+
 function renderMovieSeoPage(movie, allMovies, baseUrl) {
   const canonical = `${baseUrl}/movies/${encodeURIComponent(movie.id)}`;
   const ww = movie.boxOffice?.worldwideDisplay || fmtCr(movie.boxOffice?.worldwideGrossCr);
@@ -432,14 +598,15 @@ const server = http.createServer(async (req, res) => {
   let pathname = decodeURIComponent(reqUrl.pathname);
 
   try {
-    // SEO Endpoints: robots.txt, dynamic sitemap.xml, SSR movie detail pages
+    // SEO Endpoints: robots.txt, dynamic sitemap.xml, category pages, SSR movie detail pages
+    const baseUrl = getBaseUrl(req);
     if (pathname === "/robots.txt" && method === "GET") {
       const txt = [
         "User-agent: *",
         "Allow: /",
         "Disallow: /admin",
         "Disallow: /api/admin/",
-        `Sitemap: ${PUBLIC_BASE_URL}/sitemap.xml`,
+        `Sitemap: ${baseUrl}/sitemap.xml`,
         "",
       ].join("\n");
       res.writeHead(200, { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" });
@@ -450,14 +617,25 @@ const server = http.createServer(async (req, res) => {
       const data = readJsonFile(MOVIES_PATH);
       const lastmod = data.lastUpdated || new Date().toISOString().slice(0, 10);
       const urls = [
-        `  <url><loc>${escHtml(PUBLIC_BASE_URL)}/</loc><lastmod>${escHtml(lastmod)}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>`,
+        `  <url><loc>${escHtml(baseUrl)}/</loc><lastmod>${escHtml(lastmod)}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>`,
+        ...Object.keys(CATEGORY_PAGES).map(
+          (slug) => `  <url><loc>${escHtml(baseUrl)}/${slug}</loc><lastmod>${escHtml(lastmod)}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>`
+        ),
         ...(data.movies || []).map(
-          (m) => `  <url><loc>${escHtml(PUBLIC_BASE_URL)}/movies/${encodeURIComponent(m.id)}</loc><lastmod>${escHtml(m.addedAt || lastmod)}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>`
+          (m) => `  <url><loc>${escHtml(baseUrl)}/movies/${encodeURIComponent(m.id)}</loc><lastmod>${escHtml(m.addedAt || lastmod)}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>`
         ),
       ];
       const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`;
       res.writeHead(200, { "Content-Type": "application/xml; charset=utf-8", "Cache-Control": "public, max-age=3600" });
       return res.end(xml);
+    }
+
+    const catKey = pathname.replace(/^\/|\/$/g, "");
+    if (CATEGORY_PAGES[catKey] && method === "GET") {
+      const data = readJsonFile(MOVIES_PATH);
+      const html = renderCategorySeoPage(catKey, data.movies || [], baseUrl);
+      res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-cache" });
+      return res.end(html);
     }
 
     const seoMovieMatch = pathname.match(/^\/movies\/([a-z0-9-]+)\/?$/);
@@ -468,7 +646,7 @@ const server = http.createServer(async (req, res) => {
         res.writeHead(404, { "Content-Type": "text/html; charset=utf-8" });
         return res.end("<h1>Movie not found</h1><p><a href='/'>Back to Movie Info</a></p>");
       }
-      const html = renderMovieSeoPage(movie, data.movies || [], PUBLIC_BASE_URL);
+      const html = renderMovieSeoPage(movie, data.movies || [], baseUrl);
       res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-cache" });
       return res.end(html);
     }
