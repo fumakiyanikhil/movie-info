@@ -1,0 +1,16 @@
+{
+  "name": "Movie Info — Legal Movie Discovery",
+  "short_name": "Movie Info",
+  "description": "Latest Hindi, Gujarati, South Indian, and Hollywood movies with posters, budgets, ratings, legal OTT links & costs, and day-wise box office collections.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08090e",
+  "theme_color": "#f5b942",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

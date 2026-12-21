@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Info — Legal Movie Discovery, OTT Cost &amp; Box Office Tracker</title>
+  <meta name="description" content="Discover the latest Hindi, Gujarati, South Indian, and Hollywood movies with official posters, budgets, IMDb ratings, YouTube official trailers, legal OTT platforms &amp; subscription costs in India, and day-wise box office collections." />
+  <meta name="keywords" content="Movie Info, latest Hindi movies, Gujarati movies 2026, South movies, Hollywood movies India, box office collection day wise, movie budget, OTT platform price India, Netflix, JioHotstar, Prime Video, ShemarooMe, legal movie links" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#f5b942" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Movie Info" />
+  <meta property="og:title" content="Movie Info — Hindi, Gujarati, South &amp; Hollywood Box Office &amp; Legal OTT" />
+  <meta property="og:description" content="Track official posters, production budgets, IMDb ratings, YouTube trailers, legal OTT platforms &amp; costs, and day-wise box office collections." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Movie Info — Legal Movie Discovery &amp; Box Office Tracker" />
+  <meta name="twitter:description" content="Latest Hindi, Gujarati, South &amp; Hollywood movies with legal streaming costs, budgets, and day-wise box office tracking." />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Movie Info",
+      "description": "Legal movie discovery website for Hindi, Gujarati, South Indian, and Hollywood cinema with OTT costs, budgets, and day-wise box office collections."
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Movie Info provide legal movie streaming links only?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Movie Info links exclusively to official platforms such as Netflix, JioHotstar, Amazon Prime Video, ShemarooMe, SonyLIV, Sun NXT, ZEE5, Aha, Apple TV+, BookMyShow, IMDb, and official YouTube trailers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which film industries are covered on Movie Info?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Movie Info covers Hindi (Bollywood), Gujarati (Gollywood), South Indian (Tamil, Telugu, Kannada, Malayalam), and Hollywood movies releasing in India."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are movie budgets and day-wise box office collections sourced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Box office collections and production budgets are compiled from public trade trackers such as Sacnilk, Bollywood Hungama, Wikipedia, and official press releases."
+          }
+        }
+      ]
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
+</head>
+<body>
+  <div class="ambient-glow glow-a" aria-hidden="true"></div>
+  <div class="ambient-glow glow-b" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Movie Info home">
+        <span class="brand-mark">MI</span>
+        <span class="brand-text">
+          <strong>Movie <span class="accent">Info</span></strong>
+          <small>Hindi · Gujarati · South · Hollywood</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#catalog">Movies</a>
+        <a href="#box-office-board">Box Office</a>
+        <a href="#pricing-guide">OTT Prices</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Spotlight -->
+    <section class="hero" aria-label="Featured Movie Spotlight">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill-row">
+            <span class="legal-pill">✓ 100% Legal Links Only</span>
+            <span class="update-pill" id="lastUpdatedBadge">Updated: Loading…</span>
+          </div>
+          <h1 id="heroTitle">Latest Indian Cinema.<br />Official Links, Prices &amp; Box Office.</h1>
+          <p class="hero-subtitle" id="heroSubtitle">
+            Track Hindi, Gujarati, South Indian (Tamil, Telugu, Kannada, Malayalam), and Hollywood movies with verified release dates, IMDb ratings, YouTube official trailers, legal OTT platforms &amp; exact costs, plus total and day-wise collections.
+          </p>
+          <div class="hero-actions" id="heroActions">
+            <a href="#catalog" class="btn-primary">Explore Movies</a>
+            <a href="#pricing-guide" class="btn-secondary">Compare OTT Costs</a>
+          </div>
+        </div>
+
+        <div class="hero-card" id="heroSpotlight" aria-live="polite">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+
+      <div class="container stats-strip" id="statsStrip" aria-label="Catalog statistics">
+        <!-- Populated by app.js -->
+      </div>
+    </section>
+
+    <!-- Catalog & Filters -->
+    <section id="catalog" class="section container">
+      <div class="section-head">
+        <div>
+          <h2>Movie Discovery</h2>
+          <p class="muted">Filter by industry, streaming platform, theatrical status, or search by cast, director, or title.</p>
+        </div>
+        <div class="lang-tabs" role="tablist" aria-label="Language filter">
+          <button class="lang-tab active" data-lang="All" role="tab" aria-selected="true">All</button>
+          <button class="lang-tab" data-lang="Hindi" role="tab" aria-selected="false">Hindi</button>
+          <button class="lang-tab" data-lang="Gujarati" role="tab" aria-selected="false">Gujarati</button>
+          <button class="lang-tab" data-lang="South" role="tab" aria-selected="false">South</button>
+          <button class="lang-tab" data-lang="Hollywood" role="tab" aria-selected="false">Hollywood</button>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Search movie, cast, director, genre, or OTT…" aria-label="Search movies" />
+        </div>
+
+        <select id="statusFilter" aria-label="Filter by release status">
+          <option value="All">All Statuses</option>
+          <option value="Streaming on OTT">Streaming on OTT</option>
+          <option value="In Theatres">In Theatres</option>
+        </select>
+
+        <select id="platformFilter" aria-label="Filter by platform">
+          <option value="All">All Legal Platforms</option>
+          <option value="Netflix">Netflix</option>
+          <option value="JioHotstar">JioHotstar</option>
+          <option value="Prime Video">Amazon Prime Video</option>
+          <option value="ShemarooMe">ShemarooMe</option>
+          <option value="SonyLIV">SonyLIV</option>
+          <option value="Sun NXT">Sun NXT</option>
+          <option value="Apple TV">Apple TV+</option>
+          <option value="BookMyShow">BookMyShow (Theatres)</option>
+        </select>
+
+        <select id="sortSelect" aria-label="Sort movies">
+          <option value="worldwide-desc">Sort: Highest Worldwide Gross</option>
+          <option value="date-desc">Sort: Latest Release Date</option>
+          <option value="india-desc">Sort: Highest India Net</option>
+          <option value="rating-desc">Sort: Highest IMDb Rating</option>
+          <option value="title-asc">Sort: Title (A–Z)</option>
+        </select>
+      </div>
+
+      <div class="result-meta">
+        <span id="resultCount">Loading movies…</span>
+        <button id="resetFiltersBtn" class="link-btn" type="button" hidden>Reset filters</button>
+      </div>
+
+      <div class="movie-grid" id="movieGrid" aria-live="polite">
+        <!-- Populated by app.js -->
+      </div>
+    </section>
+
+    <!-- Box Office Leaderboard -->
+    <section id="box-office-board" class="section container">
+      <div class="section-head">
+        <div>
+          <h2>Box Office Leaderboard</h2>
+          <p class="muted">Compare total India Net, Worldwide Gross, and Day 1 openings across Hindi, Gujarati, and South industries. Click any row for full day-wise breakdown.</p>
+        </div>
+        <div class="source-note">Source: Sacnilk &amp; Trade Estimates</div>
+      </div>
+
+      <div class="table-card">
+        <table class="leaderboard-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Movie</th>
+              <th>Industry</th>
+              <th>Release Date</th>
+              <th class="num">Budget</th>
+              <th class="num">India Net</th>
+              <th class="num">Worldwide Gross</th>
+              <th>Verdict</th>
+              <th>Legal Watch</th>
+            </tr>
+          </thead>
+          <tbody id="leaderboardBody">
+            <!-- Populated by app.js -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- OTT Platform Pricing Guide -->
+    <section id="pricing-guide" class="section container">
+      <div class="section-head">
+        <div>
+          <h2>Official Indian OTT &amp; Ticket Pricing Guide</h2>
+          <p class="muted">Indicative 2025–2026 subscription, pay-per-view rental, and cinema ticket costs in INR (₹).</p>
+        </div>
+      </div>
+      <div class="platform-grid" id="platformGrid">
+        <!-- Populated by app.js -->
+      </div>
+      <p class="disclaimer-box" id="pricingDisclaimer"></p>
+    </section>
+
+    <!-- SEO FAQ Section -->
+    <section id="faq" class="section container">
+      <div class="section-head">
+        <div>
+          <h2>Frequently Asked Questions</h2>
+          <p class="muted">Quick answers about legal streaming, OTT pricing in India, budgets, and box office tracking.</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Does Movie Info provide legal movie streaming links only?</summary>
+          <p class="muted">Yes. Movie Info links exclusively to official legal platforms including Netflix, JioHotstar, Amazon Prime Video, ShemarooMe, SonyLIV, Sun NXT, ZEE5, Aha, Apple TV+, BookMyShow, IMDb, and official YouTube trailers — never piracy sites.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Which film industries are tracked on Movie Info?</summary>
+          <p class="muted">We track the latest releases and box office hits across Hindi (Bollywood), Gujarati (Gollywood), South Indian (Tamil, Telugu, Kannada, Malayalam), and Hollywood movies in India.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where do day-wise box office collections and production budgets come from?</summary>
+          <p class="muted">Numbers are trade estimates compiled from public sources like Sacnilk, Bollywood Hungama, Wikipedia, and official announcements. Every movie detail page clearly labels single-day collections vs cumulative totals.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Movie <span class="accent">Info</span></strong>
+        <p class="muted">
+          This site links exclusively to legal, official streaming services, theatres, IMDb, and official YouTube trailers. It does not host or link to pirated content.
+        </p>
+        <p class="muted small">
+          Data sources: Sacnilk trade tracking, Bollywood Hungama, Wikipedia, IMDb, and official platform listings. Box office numbers are trade estimates and may update as runs continue.
+        </p>
+      </div>
+      <div class="footer-right">
+        <span class="legal-pill">Daily Auto-Update Ready</span>
+        <p class="muted small" id="footerSources"></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Movie Detail Modal -->
+  <div class="modal-backdrop" id="movieModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <button class="modal-close" id="closeModalBtn" type="button" aria-label="Close details">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="./app.js?v=5" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Movie Info — Admin Panel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./admin.css?v=3" />
+</head>
+<body>
+  <!-- Login Screen -->
+  <section id="loginView" class="login-screen">
+    <div class="login-card">
+      <div class="brand" style="justify-content:center;margin-bottom:1.25rem">
+        <span class="brand-mark">MI</span>
+        <span class="brand-text">
+          <strong>Movie <span class="accent">Info</span></strong>
+          <small>Admin Panel</small>
+        </span>
+      </div>
+      <h1>Admin Login</h1>
+      <p class="muted small" style="margin:0.35rem 0 1.2rem">
+        Manage movies, posters, day-wise box office collections, and official OTT pricing separately from the public website.
+      </p>
+      <form id="loginForm">
+        <label class="field-label" for="loginPassword">Admin Password</label>
+        <input id="loginPassword" class="text-input" type="password" placeholder="Enter admin password" required autocomplete="current-password" />
+        <button type="submit" class="btn-primary" style="width:100%;margin-top:0.95rem">Sign In to Admin</button>
+      </form>
+      <p id="loginError" class="error-text small" aria-live="polite"></p>
+      <p id="defaultPassHint" class="hint-box small" hidden>
+        Default password: <code>admin123</code> (change it inside the <strong>Settings</strong> tab right after login).
+      </p>
+      <div style="margin-top:1.1rem;text-align:center">
+        <a href="/" class="text-link small">← Back to Public User Website</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Admin App -->
+  <div id="adminApp" hidden>
+    <header class="admin-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark">MI</span>
+          <span class="brand-text">
+            <strong>Movie <span class="accent">Info</span> <span class="admin-tag">ADMIN</span></strong>
+            <small id="adminUpdatedMeta">Manage movies, posters, box office &amp; OTT pricing</small>
+          </span>
+        </div>
+
+        <div class="header-actions">
+          <a href="/" target="_blank" rel="noopener noreferrer" class="btn-secondary">View Public Site ↗</a>
+          <button id="logoutBtn" class="btn-ghost" type="button">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container admin-main">
+      <div id="toastBanner" class="toast" hidden aria-live="polite"></div>
+
+      <div class="admin-tabs" role="tablist">
+        <button class="admin-tab active" data-tab="movies" role="tab" aria-selected="true">Movies Manager</button>
+        <button class="admin-tab" data-tab="updates" role="tab" aria-selected="false">Auto-Updates <span id="autoTabBadge" class="tab-badge">0</span></button>
+        <button class="admin-tab" data-tab="platforms" role="tab" aria-selected="false">OTT Platforms &amp; Cost</button>
+        <button class="admin-tab" data-tab="tools" role="tab" aria-selected="false">Sync &amp; Tools</button>
+        <button class="admin-tab" data-tab="settings" role="tab" aria-selected="false">Settings</button>
+      </div>
+
+      <!-- Tab: Movies Manager -->
+      <section id="tab-movies" class="tab-panel">
+        <div class="panel-toolbar">
+          <div class="toolbar-left">
+            <input id="adminSearch" class="text-input" type="search" placeholder="Search title, director, ID…" />
+            <select id="adminLangFilter" class="text-input">
+              <option value="All">All Industries</option>
+              <option value="Hindi">Hindi</option>
+              <option value="Gujarati">Gujarati</option>
+              <option value="South">South</option>
+              <option value="Hollywood">Hollywood</option>
+            </select>
+            <select id="adminStatusFilter" class="text-input">
+              <option value="All">All Statuses</option>
+              <option value="In Theatres">In Theatres</option>
+              <option value="Streaming on OTT">Streaming on OTT</option>
+              <option value="Auto-Added">Auto-Added Only</option>
+            </select>
+          </div>
+          <button id="addMovieBtn" class="btn-primary" type="button">+ Add Movie</button>
+        </div>
+
+        <div class="summary-row" id="adminSummary"></div>
+
+        <div class="table-card">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Movie</th>
+                <th>Industry</th>
+                <th>Release</th>
+                <th>Status</th>
+                <th class="num">India Net</th>
+                <th class="num">Worldwide</th>
+                <th class="num">Days Tracked</th>
+                <th style="text-align:right">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="adminMoviesBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Tab: Auto-Updates Log -->
+      <section id="tab-updates" class="tab-panel" hidden>
+        <div class="update-banner">
+          <div>
+            <h2>Daily Automatic Movie Discovery</h2>
+            <p class="muted small" style="margin:0.25rem 0 0">
+              Every day at <strong>9:00 AM IST (Asia/Kolkata)</strong>, the scheduled automation searches for new theatrical &amp; OTT releases across <strong>Hindi, Gujarati, South, and Hollywood</strong>, fetches posters, budgets, day-wise box office &amp; legal OTT pricing, updates the public site, and logs every addition below.
+            </p>
+          </div>
+          <span class="status-pill" id="autoScheduleMeta">Daily · 9:00 AM IST</span>
+        </div>
+        <div id="updateLogList" class="updates-list"></div>
+      </section>
+
+      <!-- Tab: OTT Platforms & Cost -->
+      <section id="tab-platforms" class="tab-panel" hidden>
+        <div class="panel-toolbar">
+          <div>
+            <h2>OTT Platforms &amp; Pricing Tiers</h2>
+            <p class="muted small">Changes saved here update the public Pricing Guide immediately.</p>
+          </div>
+          <button id="addPlatformBtn" class="btn-primary" type="button">+ Add Platform</button>
+        </div>
+        <div class="platform-admin-grid" id="adminPlatformsGrid"></div>
+      </section>
+
+      <!-- Tab: Sync & Tools -->
+      <section id="tab-tools" class="tab-panel" hidden>
+        <div class="tools-grid">
+          <div class="tool-card">
+            <h3>Validate Data &amp; Legal Links</h3>
+            <p class="muted small">Checks <code>movies.json</code> and <code>platforms.json</code> schema and ensures every link uses an allowlisted legal HTTPS domain.</p>
+            <button id="runValidateBtn" class="btn-primary" type="button">Run Validation</button>
+          </div>
+
+          <div class="tool-card">
+            <h3>Sync Official Wikipedia Posters</h3>
+            <p class="muted small">Automatically finds official poster thumbnails from Wikipedia for any movie in the catalog and saves them to <code>movies.json</code>.</p>
+            <button id="runWikiSyncBtn" class="btn-secondary" type="button">Sync Wikipedia Posters</button>
+          </div>
+
+          <div class="tool-card">
+            <h3>TMDB Live Poster Sync (Optional)</h3>
+            <p class="muted small">Enter your free TMDB v3 API key to update poster URLs directly into <code>movies.json</code> (key is not stored on disk).</p>
+            <input id="adminTmdbKey" class="text-input" type="password" placeholder="Paste TMDB v3 API key…" autocomplete="off" style="margin-bottom:0.65rem" />
+            <button id="runTmdbSyncBtn" class="btn-secondary" type="button">Sync via TMDB</button>
+          </div>
+
+          <div class="tool-card">
+            <h3>Backup JSON Data</h3>
+            <p class="muted small">Download clean JSON backups of your current catalog and platform pricing.</p>
+            <div style="display:flex;gap:0.6rem;flex-wrap:wrap">
+              <a href="/api/movies" download="movies.json" class="btn-secondary">Download movies.json</a>
+              <a href="/api/platforms" download="platforms.json" class="btn-secondary">Download platforms.json</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="console-card">
+          <div class="console-head">
+            <strong>Command Output</strong>
+            <button id="clearConsoleBtn" class="btn-ghost" type="button" style="padding:0.25rem 0.65rem">Clear</button>
+          </div>
+          <pre id="toolOutput">Ready. Click any tool above to run it on the server.</pre>
+        </div>
+      </section>
+
+      <!-- Tab: Settings -->
+      <section id="tab-settings" class="tab-panel" hidden>
+        <div class="settings-card">
+          <h2>Change Admin Password</h2>
+          <p class="muted small">Passwords are stored securely using salted <code>scrypt</code> hashing in <code>data/.admin-auth.json</code> (blocked from public web access).</p>
+          <form id="passwordForm">
+            <label class="field-label" for="currentPassword">Current Password</label>
+            <input id="currentPassword" class="text-input" type="password" required autocomplete="current-password" />
+            <label class="field-label" for="newPassword">New Password (min 6 chars)</label>
+            <input id="newPassword" class="text-input" type="password" minlength="6" required autocomplete="new-password" />
+            <label class="field-label" for="confirmPassword">Confirm New Password</label>
+            <input id="confirmPassword" class="text-input" type="password" minlength="6" required autocomplete="new-password" />
+            <button type="submit" class="btn-primary" style="margin-top:1rem">Update Password</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Movie Add/Edit Modal -->
+  <div class="modal-backdrop" id="movieEditorModal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h2 id="movieEditorTitle">Add Movie</h2>
+        <button id="closeMovieEditor" class="modal-close" type="button" aria-label="Close">✕</button>
+      </div>
+      <form id="movieEditorForm">
+        <div class="form-section">
+          <h3>Basic Information</h3>
+          <div class="form-grid-3">
+            <div>
+              <label class="field-label" for="mTitle">Title *</label>
+              <input id="mTitle" class="text-input" required placeholder="e.g. Ramayana: Part One" />
+            </div>
+            <div>
+              <label class="field-label" for="mId">Slug ID *</label>
+              <input id="mId" class="text-input" required placeholder="e.g. ramayana-part-1-2026" />
+            </div>
+            <div>
+              <label class="field-label" for="mLanguage">Industry *</label>
+              <select id="mLanguage" class="text-input" required>
+                <option value="Hindi">Hindi</option>
+                <option value="Gujarati">Gujarati</option>
+                <option value="South">South</option>
+                <option value="Hollywood">Hollywood</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label" for="mSubLanguage">Sub-Language / Dubs</label>
+              <input id="mSubLanguage" class="text-input" placeholder="e.g. Tamil (Pan-India)" />
+            </div>
+            <div>
+              <label class="field-label" for="mYear">Year *</label>
+              <input id="mYear" class="text-input" type="number" min="1950" max="2035" required />
+            </div>
+            <div>
+              <label class="field-label" for="mReleaseDate">Release Date *</label>
+              <input id="mReleaseDate" class="text-input" type="date" required />
+            </div>
+            <div>
+              <label class="field-label" for="mStatus">Status *</label>
+              <select id="mStatus" class="text-input">
+                <option value="In Theatres">In Theatres</option>
+                <option value="Streaming on OTT">Streaming on OTT</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label" for="mRuntime">Runtime</label>
+              <input id="mRuntime" class="text-input" placeholder="e.g. 2h 35m" />
+            </div>
+            <div>
+              <label class="field-label" for="mDirector">Director</label>
+              <input id="mDirector" class="text-input" placeholder="Director name" />
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div>
+              <label class="field-label" for="mGenres">Genres (comma-separated)</label>
+              <input id="mGenres" class="text-input" placeholder="Action, Drama, Thriller" />
+            </div>
+            <div>
+              <label class="field-label" for="mCast">Cast (comma-separated)</label>
+              <input id="mCast" class="text-input" placeholder="Actor 1, Actor 2, Actor 3" />
+            </div>
+          </div>
+
+          <label class="field-label" for="mSynopsis">Synopsis</label>
+          <textarea id="mSynopsis" class="text-input text-area" rows="3" placeholder="Short description of the movie…"></textarea>
+        </div>
+
+        <div class="form-section">
+          <h3>Poster &amp; Rating</h3>
+          <div class="poster-editor-grid">
+            <div class="poster-preview-box" id="mPosterPreview">
+              <span>Preview</span>
+            </div>
+            <div>
+              <label class="field-label" for="mPosterUrl">Official Poster URL (HTTPS, allowlisted)</label>
+              <input id="mPosterUrl" class="text-input" placeholder="https://upload.wikimedia.org/..." />
+              <div class="form-grid-3">
+                <div>
+                  <label class="field-label" for="mImdb">IMDb Score (0–10)</label>
+                  <input id="mImdb" class="text-input" type="number" step="0.1" min="0" max="10" placeholder="Leave blank if TBA" />
+                </div>
+                <div>
+                  <label class="field-label" for="mImdbLabel">Rating Label</label>
+                  <input id="mImdbLabel" class="text-input" placeholder="e.g. 8.2 / 10 (IMDb)" />
+                </div>
+                <div>
+                  <label class="field-label" for="mRatingVerdict">Rating Verdict</label>
+                  <input id="mRatingVerdict" class="text-input" placeholder="e.g. Blockbuster" />
+                </div>
+              </div>
+              <div class="form-grid-3">
+                <div>
+                  <label class="field-label" for="mTagline">Poster Tagline</label>
+                  <input id="mTagline" class="text-input" placeholder="e.g. ALL-TIME BLOCKBUSTER" />
+                </div>
+                <div>
+                  <label class="field-label" for="mSymbol">Fallback Symbol</label>
+                  <input id="mSymbol" class="text-input" value="★" />
+                </div>
+                <div>
+                  <label class="field-label" for="mAccent">Accent Color</label>
+                  <input id="mAccent" class="text-input" type="color" value="#f5b942" style="padding:0.2rem" />
+                </div>
+              </div>
+              <label class="field-label" for="mGradient">Fallback Gradient CSS</label>
+              <input id="mGradient" class="text-input" value="linear-gradient(155deg, #111827 0%, #374151 50%, #b45309 100%)" />
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <div class="section-inline-head">
+            <h3>Box Office Total &amp; Day-Wise Collection</h3>
+            <button id="addDayRowBtn" type="button" class="btn-ghost">+ Add Day Row</button>
+          </div>
+          <div class="form-grid-3">
+            <div>
+              <label class="field-label" for="boIndiaNet">India Net Total (₹ Cr) *</label>
+              <input id="boIndiaNet" class="text-input" type="number" step="0.01" required />
+            </div>
+            <div>
+              <label class="field-label" for="boWorldwide">Worldwide Gross (₹ Cr)</label>
+              <input id="boWorldwide" class="text-input" type="number" step="0.01" />
+            </div>
+            <div>
+              <label class="field-label" for="boWorldwideDisplay">Worldwide Display (Optional)</label>
+              <input id="boWorldwideDisplay" class="text-input" placeholder="e.g. $2.54B (~₹21,300 Cr)" />
+            </div>
+            <div>
+              <label class="field-label" for="boVerdict">Box Office Verdict</label>
+              <input id="boVerdict" class="text-input" placeholder="e.g. Blockbuster" />
+            </div>
+            <div>
+              <label class="field-label" for="boSource">Tracking Source</label>
+              <input id="boSource" class="text-input" placeholder="e.g. Sacnilk Trade Tracking" />
+            </div>
+            <div>
+              <label class="field-label" for="boBudget">Budget (Optional)</label>
+              <input id="boBudget" class="text-input" placeholder="e.g. ₹120 Cr" />
+            </div>
+          </div>
+          <label class="field-label" for="boDayNote">Day-Wise Summary Note</label>
+          <input id="boDayNote" class="text-input" placeholder="e.g. Days 1–7 verified from Sacnilk tracking." />
+
+          <div id="dayWiseEditorRows" class="dynamic-rows"></div>
+        </div>
+
+        <div class="form-section">
+          <div class="section-inline-head">
+            <h3>Official Legal Platforms, Cost &amp; Links</h3>
+            <button id="addPlatformRowBtn" type="button" class="btn-ghost">+ Add Link</button>
+          </div>
+          <div id="moviePlatformsEditorRows" class="dynamic-rows"></div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" id="cancelMovieEditor" class="btn-secondary">Cancel</button>
+          <button type="submit" class="btn-primary">Save Movie</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Platform Add/Edit Modal -->
+  <div class="modal-backdrop" id="platformEditorModal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-panel modal-narrow">
+      <div class="modal-head">
+        <h2 id="platformEditorTitle">Add Platform</h2>
+        <button id="closePlatformEditor" class="modal-close" type="button" aria-label="Close">✕</button>
+      </div>
+      <form id="platformEditorForm">
+        <div class="form-grid-2">
+          <div>
+            <label class="field-label" for="pName">Platform Name *</label>
+            <input id="pName" class="text-input" required placeholder="e.g. Netflix India" />
+          </div>
+          <div>
+            <label class="field-label" for="pId">Slug ID *</label>
+            <input id="pId" class="text-input" required placeholder="e.g. netflix" />
+          </div>
+          <div>
+            <label class="field-label" for="pCategory">Category</label>
+            <input id="pCategory" class="text-input" placeholder="Subscription OTT" />
+          </div>
+          <div>
+            <label class="field-label" for="pStarting">Starting Price Label</label>
+            <input id="pStarting" class="text-input" placeholder="₹149/mo" />
+          </div>
+          <div>
+            <label class="field-label" for="pUrl">Official HTTPS URL *</label>
+            <input id="pUrl" class="text-input" required placeholder="https://www.netflix.com/in/" />
+          </div>
+          <div>
+            <label class="field-label" for="pAccent">Accent Color</label>
+            <input id="pAccent" class="text-input" type="color" value="#f5b942" style="padding:0.2rem" />
+          </div>
+        </div>
+        <label class="field-label" for="pRentBuy">Rent / Buy Note</label>
+        <input id="pRentBuy" class="text-input" placeholder="e.g. Rent ₹79–₹199" />
+        <label class="field-label" for="pLanguages">Languages (comma-separated)</label>
+        <input id="pLanguages" class="text-input" placeholder="Hindi, Gujarati, Tamil, Telugu, English" />
+
+        <div class="section-inline-head" style="margin-top:1rem">
+          <h3>Subscription Tiers</h3>
+          <button id="addTierRowBtn" type="button" class="btn-ghost">+ Add Tier</button>
+        </div>
+        <div id="platformTiersEditorRows" class="dynamic-rows"></div>
+
+        <div class="modal-footer">
+          <button type="button" id="cancelPlatformEditor" class="btn-secondary">Cancel</button>
+          <button type="submit" class="btn-primary">Save Platform</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="./admin.js?v=2" type="module"></script>
+</body>
+</html>

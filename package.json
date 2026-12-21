@@ -1,0 +1,11 @@
+{
+  "name": "movie-info",
+  "version": "1.0.0",
+  "description": "Legal Indian movie discovery website (Hindi, Gujarati, South) with OTT costs, official links, and day-wise box office collections.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "validate": "node scripts/validate-data.mjs",
+    "sync:tmdb": "node scripts/sync-tmdb.mjs"
+  }
+}
