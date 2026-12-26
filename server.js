@@ -172,7 +172,7 @@ function renderCategorySeoPage(slug, allMovies, baseUrl) {
         <span class="brand-mark">MI</span>
         <span class="brand-text">
           <strong>Movie <span class="accent">Info</span></strong>
-          <small>Hindi · Gujarati · South · Hollywood</small>
+          <small>Hindi · Gujarati · South · Hollywood · by Nikhil Fumakiya</small>
         </span>
       </a>
       <nav class="main-nav">
@@ -232,7 +232,7 @@ function renderCategorySeoPage(slug, allMovies, baseUrl) {
   <footer class="site-footer">
     <div class="container footer-inner">
       <div><strong>Movie <span class="accent">Info</span></strong><p class="muted small">100% legal links only — no piracy. Box office figures are trade estimates.</p></div>
-      <div class="footer-right"><a href="/" class="text-link">← Back to Movie Info Home</a></div>
+      <div class="footer-right"><a href="/" class="text-link">← Back to Movie Info Home</a><p class="small" style="margin-top:0.45rem;color:#e5e7eb">Developed by <strong class="accent">Nikhil Fumakiya</strong></p></div>
     </div>
   </footer>
 </body>
@@ -309,7 +309,7 @@ function renderMovieSeoPage(movie, allMovies, baseUrl) {
         <span class="brand-mark">MI</span>
         <span class="brand-text">
           <strong>Movie <span class="accent">Info</span></strong>
-          <small>Hindi · Gujarati · South · Hollywood</small>
+          <small>Hindi · Gujarati · South · Hollywood · by Nikhil Fumakiya</small>
         </span>
       </a>
       <nav class="main-nav">
@@ -401,7 +401,7 @@ function renderMovieSeoPage(movie, allMovies, baseUrl) {
   <footer class="site-footer">
     <div class="container footer-inner">
       <div><strong>Movie <span class="accent">Info</span></strong><p class="muted small">100% legal links only — no piracy. Box office figures are trade estimates.</p></div>
-      <div class="footer-right"><a href="/" class="text-link">← Back to Movie Info Home</a></div>
+      <div class="footer-right"><a href="/" class="text-link">← Back to Movie Info Home</a><p class="small" style="margin-top:0.45rem;color:#e5e7eb">Developed by <strong class="accent">Nikhil Fumakiya</strong></p></div>
     </div>
   </footer>
 </body>
