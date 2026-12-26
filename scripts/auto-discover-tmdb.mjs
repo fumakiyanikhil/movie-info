@@ -347,6 +347,56 @@ async function runWikipediaMode() {
     }
   }
 
+  // Also refresh existing In Theatres movies from Wikipedia (budget & updated gross snapshot)
+  for (const m of existing) {
+    if (m.status !== "In Theatres") continue;
+    try {
+      const sum = await fetchJson(
+        `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(`${m.title} (${m.year} film)`.replaceAll(" ", "_"))}`
+      ) || await fetchJson(
+        `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(m.title.replaceAll(" ", "_"))}`
+      );
+      if (!sum?.title || sum.type === "disambiguation") continue;
+      if (!/film|movie/i.test(sum.description || sum.extract?.slice(0, 120) || "")) continue;
+
+      const mJson = await fetchJson(
+        `https://en.wikipedia.org/w/api.php?action=query&titles=${encodeURIComponent(sum.title)}&prop=revisions&rvprop=content&rvslots=main&format=json`
+      );
+      const mPage = Object.values(mJson?.query?.pages || {})[0];
+      const mWiki = mPage?.revisions?.[0]?.slots?.main?.["*"] || "";
+      if (!mWiki) continue;
+
+      let changed = false;
+      const budgetRaw = extractInfoboxField(mWiki, "budget");
+      if ((!m.boxOffice.budget || m.boxOffice.budget === "Not Disclosed") && budgetRaw && budgetRaw.length < 40) {
+        m.boxOffice.budget = budgetRaw;
+        changed = true;
+      }
+
+      const grossRaw = extractInfoboxField(mWiki, "gross");
+      const grossCr = extractCroreNumber(grossRaw);
+      if (grossCr && grossCr > (Number(m.boxOffice.worldwideGrossCr) || 0)) {
+        m.boxOffice.worldwideGrossCr = grossCr;
+        if (!Array.isArray(m.boxOffice.dayWise)) m.boxOffice.dayWise = [];
+        m.boxOffice.dayWise.push({
+          day: m.boxOffice.dayWise.length + 1,
+          label: `Running Total (${TODAY})`,
+          indiaNetCr: grossCr,
+          note: `Auto-refreshed gross: ${grossRaw.slice(0, 60)}`,
+          isAggregate: true,
+        });
+        changed = true;
+      }
+
+      if (changed) {
+        updatedMovies.push({ id: m.id, title: m.title, change: "Refreshed budget / latest gross from Wikipedia" });
+      }
+      await new Promise((r) => setTimeout(r, 100));
+    } catch {
+      // ignore individual refresh failures
+    }
+  }
+
   await saveResults(data, addedMovies, updatedMovies, "GitHub Actions Auto-Discovery (Wikipedia — No API Key)");
 }
 
