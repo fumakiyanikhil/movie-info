@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "dataSources": [
     "Sacnilk Box Office Tracker",
     "Bollywood Hungama",
@@ -1986,6 +1986,1003 @@
       ],
       "addedBy": "auto",
       "addedAt": "2026-12-21"
+    },
+    {
+      "id": "adhure-hum-adhure-tum-2026",
+      "title": "Adhure Hum Adhure Tum",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-12-24",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "120 minutes",
+      "director": "Danish Aslam",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Adhure Hum Adhure Tum is a 2026 Indian Hindi-language romantic comedy-drama film directed by Danish Aslam and produced by Wasim Khan, Priya Sreedharan, Aslam and Imran Khan under the banner of Open Air Films.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/9e/Adhure_Hum_Adhure_Tum.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Adhure%20Hum%20Adhure%20Tum%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Adhure%20Hum%20Adhure%20Tum%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "dalimb-2026",
+      "title": "Dalimb",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-12-04",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "123 minutes",
+      "director": "Priya Aven",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Dalimb is a 2026 Indian Hindi-language psychological thriller film written and directed by Priya Aven. The film stars Jitendra Kumar and Priya Bapat, alongside Kshitish Date, Kavin Dave, Sagar Yadav, Harish Kulkarni and Saiprasad Saideep Kandalkar. Produced by Tanuj Garg and Atul Kasbekar under the banner of Ellipsis E",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/33/Poster_of_Dalimb_%282026_film%29.jpeg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Dalimb%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Dalimb%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ped-chalta-hai-2026",
+      "title": "Ped Chalta Hai",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-12-04",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Debaditya Bandyopadhyay",
+      "cast": [
+        "Veerendra Saxena ",
+        "Pramod Pathak ",
+        "Kumar Saurabh ",
+        "Satendra Soni ",
+        "Mainak Banerjee ",
+        "Saikat Chatterjee"
+      ],
+      "synopsis": "Ped Chalta Hai is an Indian Hindi-language environmental thriller film directed by Debaditya Bandyopadhyay and written by Pulak Das. The film stars Virendra Saxena, Pramod Pathak, Kumar Saurabh, Satendra Soni, Mainak Banerjee and Saikat Chatterjee.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/1/18/Ped_Chalta_Hai.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Ped%20Chalta%20Hai%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Ped%20Chalta%20Hai%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "ruff-and-tuff-kanya-2026",
+      "title": "Ruff and Tuff Kanya",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-11-20",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "128 minutes",
+      "director": "Yash Vaishnav",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Ruff and Tuff Kanya is a 2026 Gujarati comedy drama, directed by Yash Vaishnav. Starring Hiten Kumar, Ravi Gohil, Yukti Randeria Niilam Paanchal, Ragi Jani and others. The film is produced by Ananya Birla under the banner of Birla Studios along with Krishnadev Yagnik from Big Box Series. The film was released in theate",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "NEW GUJARATI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/ee/Ruff_and_Tuff_Kanya.png",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Ruff%20and%20Tuff%20Kanya%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Ruff%20and%20Tuff%20Kanya%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "chor-no-1-2026",
+      "title": "Chor No. 1",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-10-23",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "121 minutes",
+      "director": "Rakesh Shah",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Chor No. 1 is a 2026 Indian Gujarati Comedy drama film directed and written by Rakesh Shah. The film stars Shrey Maradiya, Rishi Jani, Parth Modi and Aanchal Shah in leading roles. It is produced by Prashant Modi, Amit Vedawala, Pinki Vedawala and Nilesh Modi under the banner of Eforu Entertainment, in association with",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "NEW GUJARATI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/2e/Chor_No_1_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Chor%20No.%201%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Chor%20No.%201%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "mitrata-2026",
+      "title": "Mitrata",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-09-25",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "116 minutes",
+      "director": "Oneel Karnik",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Mitrata (transl. Friendship) is a 2026 Gujarati-language comedy-drama film directed by Oneel Karnik and written by Bhavik Pandya. It stars Viraj Ghelani, Deep Vaidya, Vishal Parekh, Vishwaa Joshi and others. The film is produced by Parthiv Gohil and Manasi Parekh under the banner of Soul Sutra Studios, with Jash Vira F",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "NEW GUJARATI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/91/Mitrata_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| released =",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Mitrata%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Mitrata%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "dada-2026",
+      "title": "Dada",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2026,
+      "releaseDate": "2026-12-24",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "156 minutes",
+      "director": "Gopichand Malineni",
+      "cast": [
+        "{{plain list|"
+      ],
+      "synopsis": "Dada is a 2026 Indian Telugu-language action drama film written and directed by Gopichand Malineni and produced by Vriddhi Cinemas. This film stars Nandamuri Balakrishna, Manchu Manoj, and Kajal Aggarwal; the supporting cast includes P. Samuthirakani, R. Sarathkumar, Abhimanyu Singh, Upendra Limaye, Manish Wadhwa, and",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/0d/Dada_%282026_film%29_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 29.4,
+        "budget": "125 crore",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Reported Gross",
+            "indiaNetCr": 29.4,
+            "note": "29.40 crore",
+            "isAggregate": true
+          }
+        ]
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Dada%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Dada%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "idupu-kayitham-2026",
+      "title": "Idupu Kayitham",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2026,
+      "releaseDate": "2026-12-11",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Vamsi Reddy Dondapati",
+      "cast": [
+        "Priyadarshi",
+        "Naga Durga"
+      ],
+      "synopsis": "Idupu Kayitham is a 2026 Indian Telugu-language drama film written and directed by debutant Vamsi Reddy Dondapati. The film is produced by Bunny Vas and Thabitha Sukumar under Bunny Vas Works and Sukumar Writings. It stars Priyadarshi and Naga Durga. Set in Telangana, the plot follows Srinivas (Priyadarshi) and Srilath",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/3d/Idupu_Kayitham_poster.png",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Idupu%20Kayitham%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Idupu%20Kayitham%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "karathey-babu-2026",
+      "title": "Karathey Babu",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2026,
+      "releaseDate": "2026-12-01",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "134 minutes",
+      "director": "Ganesh K. Babu",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Karathey Babu is an upcoming Tamil language political action drama film directed by Ganesh K. Babu and produced by Sundar Arumugam under banner of Screen Scene Media Entertainment. It stars Ravi Mohan, Daudee Jiwal, Anandhi, Nassar, VTV Ganesh, K. S. Ravikumar, Sandeep Raj, Shakthi Vasudevan, Jeeva Subramanian and othe",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/69/Karathey_Babu.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Karathey%20Babu%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Karathey%20Babu%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "kanchana-4-2026",
+      "title": "Kanchana 4",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2026,
+      "releaseDate": "2026-12-01",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "TBA",
+      "cast": [
+        "Ensemble Cast"
+      ],
+      "synopsis": "Kanchana also known as Muni, is an Indian Tamil-language horror masala film series created and directed by Raghava Lawrence, consisting of Muni (2007), Kanchana (2011), Kanchana 2 (2015) and Kanchana 3 (2019). Kanchana 4 is in production. All films were successful at the box office and is currently the third highest gr",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/Muni_logo.png/330px-Muni_logo.png",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Kanchana%204%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Kanchana%204%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "athimanoharam-2026",
+      "title": "Athimanoharam",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2026,
+      "releaseDate": "2026-12-01",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "179 minutes",
+      "director": "Tharun Moorthy",
+      "cast": [
+        "Mohanlal",
+        "Meera Jasmine"
+      ],
+      "synopsis": "Athimanoharam is a 2026 Indian Malayalam-language police procedural action psychological thriller film directed by Tharun Moorthy and written by Ratheesh Ravi. Produced by Ashiq Usman under the banner of Ashiq Usman Productions, the film stars Mohanlal as Sub-Inspector T. S. Lovelajan alongside Meera Jasmine, with an e",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/1/14/Athimanoharam_Movie_Official_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "₹50 crore",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Athimanoharam%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Athimanoharam%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "prempaatta-2026",
+      "title": "Prempaatta",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2026,
+      "releaseDate": "2026-11-27",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "120 minutes",
+      "director": "Aamir Pallikkal",
+      "cast": [
+        "Joemon Jyothir",
+        "Siddique",
+        "Saiju Kurup",
+        "Anusree"
+      ],
+      "synopsis": "Prempaatta ) is an Indian Malayalam-language romantic comedy film directed by Aamir Pallikkal and written by Lijeesh Kumar. Produced by Aamir Pallikkal and Ankit Menon under the banner Studio Outsiders, the film stars Joemon Jyothir with an ensemble supporting cast including VP Junaiz, Saafboi, Saiju Kurup, Siddique, A",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/87/Prempaatta_Official_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Prempaatta%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Prempaatta%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "brindavihari-2026",
+      "title": "Brindavihari",
+      "language": "South",
+      "subLanguage": "Kannada",
+      "year": 2026,
+      "releaseDate": "2026-11-20",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| language = Kannada",
+      "director": "Srinivas Raju",
+      "cast": [
+        "{{plain list|"
+      ],
+      "synopsis": "Brindavihari is a 2026 Indian Kannada‑language romantic drama film written and directed by Srinivas Raju and produced by Samruddhi Manjunath under KVC Productions in association with Virat Sai Creations. The film stars Ganesh, Devika Bhat and Malvika Sharma in the lead, alongside Rangayana Raghu, Lakshmi, Achyuth Kumar",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/f8/Brindavihari_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Brindavihari%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Brindavihari%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "artificial-2026",
+      "title": "Artificial",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-10-05",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "140 minutes",
+      "director": "Luca Guadagnino",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Artificial is a 2026 biographical film directed and co-produced by Luca Guadagnino and written by Simon Rich. The film stars Andrew Garfield as OpenAI CEO Sam Altman and Yura Borisov as co-founder Ilya Sutskever; it follows the rise of OpenAI and culminates in Sutskever's involvement in the controversial firing and reh",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/39/Artificial_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "}}",
+        "budget": "$40 million",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Artificial%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Artificial%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "mr-irrelevant-2026",
+      "title": "Mr. Irrelevant",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-12-07",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "125 minutes",
+      "director": "Jonathan Levine",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Mr. Irrelevant is a 2026 American biographical sports drama film about John Tuggle, who was drafted by the New York Giants as the final selection of the 1983 NFL draft. The film is directed by Jonathan Levine and written by Nick Santora. David Corenswet stars as Tuggle, alongside Isabel May, David Krumholtz, and Michae",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/08/Mr._Irrelevant_poster.jpeg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "$1.2 million",
+        "budget": "$35 million",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Mr.%20Irrelevant%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Mr.%20Irrelevant%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "werwulf-2026",
+      "title": "Werwulf",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-12-09",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "120 minutes",
+      "director": "Robert Eggers",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Werwulf is a 2026 period gothic supernatural folk horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón. It stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in fourteenth-century England, the film follows a village haunted by a beast that threatens the safety of a man and his fa",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "$2.4 million",
+        "budget": "$50 million",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Werwulf%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Werwulf%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
     }
   ]
 }
