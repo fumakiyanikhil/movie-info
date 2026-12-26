@@ -2983,6 +2983,1004 @@
       ],
       "addedBy": "auto",
       "addedAt": "2026-12-26"
+    },
+    {
+      "id": "bokshi-2026",
+      "title": "Bokshi",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-12-04",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "166 minutes (IFFR)",
+      "director": "Bhargav Saikia",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Bokshi is a 2025 Indian folk horror film directed and produced by Bhargav Saikia and written Harsh Vaibhav. It stars Prasanna Bisht, Mansi Multani, Shernaz Patel, Siddharth Shaw and Swaroopa Ghosh.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/1/10/Bokshi_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Bokshi%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Bokshi%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "eetha-2026",
+      "title": "Eetha",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-12-04",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "172 minutes",
+      "director": "Laxman Utekar",
+      "cast": [
+        "Shraddha Kapoor|Randeep Hooda|Mohammed Zeeshan Ayyub|Siddharth Jadhav|Ishtiyak Khan|Anant Joshi"
+      ],
+      "synopsis": "Eetha is a 2026 Indian Hindi-language musical biographical film directed by Laxman Utekar, who also co-produced with Dinesh Vijan and Karishma Sharma under Maddock Films and Kathputli Creations. The film is fictionalized work inspired the life of Tamasha artist Vithabai Narayangaonkar, and most of the film contains com",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 174.3,
+        "budget": "Not Disclosed",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Reported Gross",
+            "indiaNetCr": 174.3,
+            "note": "174.30 crore",
+            "isAggregate": true
+          }
+        ]
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Eetha%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Eetha%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "gunmaaster-g9-2026",
+      "title": "Gunmaaster G9",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-11-27",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "143 minutes",
+      "director": "Aditya Datt",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Gunmaaster G9 is a 2026 Indian Hindi-language romantic action thriller film directed by Aditya Datt and written by Sarim Momin and Junaid Wasi. Produced by Deepak Mukut, Hunar Mukut, and Sangeeta Ahir under Soham Rockstar Entertainment and SRE Studios, the film stars Emraan Hashmi in the titular role alongside Genelia",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/f4/Gunmaaster_G9_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross = {{INR|27.46",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Gunmaaster%20G9%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Gunmaaster%20G9%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "chatni-2026",
+      "title": "Chatni",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-09-18",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "165 minutes",
+      "director": "Saandeep Patel",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Chatni is a 2026 Indian Gujarati-language family drama film directed by Saandeep Patel. The film stars Malhar Thakar, Puja Joshi, Prashant Barot, Hetal Mody and Smit Joshi.. The film is produced by Prashant Modi, Amit Vedawala and Pinky Vedawala, under the banner of Eforu Entertainment Ltd in association with Buddhipri",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "NEW GUJARATI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/8a/Chatni_Poster.png",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Chatni%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Chatni%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "pidha-pachhi-2026",
+      "title": "Pidha Pachhi",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-09-11",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "130 minutes",
+      "director": "Nishith Brahmbhatt",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Pidha Pachhi is a 2026 Indian Gujarati comedy-drama film directed by Nishith Brahmbhatt and written by Rushikesh Thakkar. It stars Akash Pandya, Smit Pandya, Hemin Trivedi, Akash Trivedi, Tarjanee Bhadla and others. The film is produced by Anil Prannath Mehta from Sarovar Arts. The film was released in theaters on 11 S",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "NEW GUJARATI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/67/Pidha_Pachhi_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Pidha%20Pachhi%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Pidha%20Pachhi%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "asambhauuu-2026",
+      "title": "Asambhauuu",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-09-04",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "149 minutes",
+      "director": "Parth Trivedi",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Asambhauuu is a 2026 Indian Gujarati drama film directed and written by Parth Trivedi. It stars Mitra Gadhavi, Raunaq Kamdar, Shiwani Bhardwaj, Tatsat Munshi, Chetan Daiya and others. The film is produced by Anand Pandit from Anand Pandit Motion Pictures and Vaishal Shah from Jannock Films. The film was released in the",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "NEW GUJARATI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/43/Asambhauuu_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Asambhauuu%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Asambhauuu%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "alias-rukmini-2026",
+      "title": "Alias Rukmini",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2026,
+      "releaseDate": "2026-12-04",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "137 minutes",
+      "director": "Muralikanth Devasoth",
+      "cast": [
+        "{{plain list|"
+      ],
+      "synopsis": "Alias Rukmini is a 2026 Indian Telugu-language romantic comedy film written and directed by Muralikanth Devasoth and produced by Unanimous Productions. It stars Nithiin and Aafiya Sayed.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/67/Alias_Rukmini_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 24,
+        "budget": "50 crore",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Reported Gross",
+            "indiaNetCr": 24,
+            "note": "24 crore",
+            "isAggregate": true
+          }
+        ]
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Alias%20Rukmini%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Alias%20Rukmini%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "bhogi-2026",
+      "title": "Bhogi",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2026,
+      "releaseDate": "2026-11-27",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "154 minutes",
+      "director": "Sampath Nandi",
+      "cast": [
+        "Sharwanand|Anupama Parameshwaran|Dimple Hayathi|Sharath Lohithaswa"
+      ],
+      "synopsis": "Bhogi is a 2026 Indian Telugu-language period action film written and directed by Sampath Nandi. The film is produced by K. K. Radhamohan under the Sri Sathya Sai Arts and stars Sharwanand, Anupama Parameshwaran, Dimple Hayathi, and Sharath Lohithaswa.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/2d/Bhogi_%28film%29_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "55–60 crore",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Bhogi%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Bhogi%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "dhruva-natchathiram-2026",
+      "title": "Dhruva Natchathiram",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2026,
+      "releaseDate": "2026-12-01",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "145 minutes",
+      "director": "Gautham Vasudev Menon",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Dhruva Natchathiram, also marketed with the subtitle Chapter One – Yuddha Kaandam, is an unreleased - delayed upcoming Indian Tamil-language spy action thriller film directed and produced by Gautham Vasudev Menon. The film stars Vikram, alongside an ensemble cast consisting of Ritu Varma, Aishwarya Rajesh, R. Parthiban",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/e1/Dhruva_Natchathiram.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "80 crore",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Dhruva%20Natchathiram%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Dhruva%20Natchathiram%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "arasan-2026",
+      "title": "Arasan",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2026,
+      "releaseDate": "2026-12-01",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Vetrimaaran",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Arasan (transl. King) is an upcoming Indian Tamil-language crime action film written and directed by Vetrimaaran and produced by V Creations and Goldmines Telefilms. The film stars Silambarasan, Vijay Sethupathi, Andrea Jeremiah and Priyanka Mohan. It is set in the same fictional universe as the director's Vada Chennai",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/6b/Arasan_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Arasan%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Arasan%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "cosmic-samson-2026",
+      "title": "Cosmic Samson",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2026,
+      "releaseDate": "2026-11-27",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Abhijith Joseph",
+      "cast": [
+        "Sandeep Pradeep",
+        "Mukesh"
+      ],
+      "synopsis": "Cosmic Samson is a 2026 Indian Malayalam-language superhero film written and directed by Abhijith Joseph, who co-wrote the script with Abhikersh Vasanth. Produced by Sophia Paul under Weekend Blockbusters in association with Manuel Cruz Darwin of D Group, the film stars Sandeep Pradeep in the titular role, alongside Mu",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/60/Cosmic_Samson_Movie_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Cosmic%20Samson%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Cosmic%20Samson%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "bachelor-party-d-eux-2026",
+      "title": "Bachelor Party D'eux",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2026,
+      "releaseDate": "2026-11-19",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "132 minutes",
+      "director": "Amal Neerad",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Bachelor Party D'EUX  is a 2026 Indian Malayalam-language black comedy gangster film written and directed by Amal Neerad. A spiritual sequel of Neerad's 2012 film Bachelor Party, the film stars an ensemble cast including Kunchacko Boban, Soubin Shahir, Sreenath Bhasi, Naslen, Sharaf U Dheen, Chandu Salim Kumar, Shine T",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a5/Bachelor-Party-D%27EUX.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Bachelor%20Party%20D'eux%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Bachelor%20Party%20D'eux%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "jolly-2026",
+      "title": "Jolly",
+      "language": "South",
+      "subLanguage": "Kannada",
+      "year": 2026,
+      "releaseDate": "2026-07-31",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Tarush",
+      "cast": [
+        "Tarush ",
+        "Padmashree C Jain",
+        "Shobharaj",
+        "Rekha Das"
+      ],
+      "synopsis": "Jolly is a 2026 Indian Kannada language action romance drama film directed by Tarush. The film is produced by Brij Yadav, and Nagaveni N. The film stars Tarush, Padmashree C Jain, Shobhraj, Rekha Das in the lead role.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/bc/Jolly_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Jolly%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Jolly%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "the-angry-birds-movie-3-2026",
+      "title": "The Angry Birds Movie 3",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-12-10",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "98 minutes",
+      "director": "John Rice",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "The Angry Birds Movie 3 is a 2026 American animated comedy film directed by John Rice from a screenplay by Thurop Van Orman. The third film based on the Angry Birds franchise, following The Angry Birds Movie 2 (2019), it stars Jason Sudeikis, Josh Gad, Rachel Bloom, and Danny McBride reprising their roles from the prev",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/08/The_Angry_Birds_Movie_3_teaser_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "$7.3 million",
+        "budget": "$63 million",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=The%20Angry%20Birds%20Movie%203%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=The%20Angry%20Birds%20Movie%203%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "clarissa-2026",
+      "title": "Clarissa",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-05-16",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "125 minutes",
+      "director": "{{Plainlist|",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Clarissa is a 2026 drama film directed and produced by Arie Esiri and Chuko Esiri. A modern-day reimagining of the 1925 novel Mrs Dalloway by Virginia Woolf, it is set in contemporary Lagos, Nigeria and follows a high-society woman who finds herself looking back on her past when she is reunited with former friends and",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/d6/Clarissa_%282026_film%29_official_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "}}",
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Clarissa%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Clarissa%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "give-me-some-sugah-2026",
+      "title": "Give Me Some Sugah",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-12-16",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "99 minutes",
+      "director": "Tasha Smith",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Give Me Some Sugah is a 2026 American drama film directed by Tasha Smith and written by Randy Brown. It is based on the true story of Chicago bakery owner Lenore Lindsey and produced by DeVon Franklin and Tyler Perry. It stars Taraji P. Henson, Joey Bada$$, Alexis Louder, Semaj Prather, Arischa Conner, Angela Davis, Ru",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/92/Give_Me_Some_Sugah_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "}}",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Give%20Me%20Some%20Sugah%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Give%20Me%20Some%20Sugah%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
     }
   ]
 }

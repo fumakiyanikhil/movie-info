@@ -1,7 +1,129 @@
 {
-  "lastRun": "2026-12-26T11:11:16.416Z",
+  "lastRun": "2026-12-26T11:16:10.933Z",
   "schedule": "Daily at 9:00 AM IST (GitHub Actions Cloud)",
   "runs": [
+    {
+      "date": "2026-12-26",
+      "timestamp": "2026-12-26T11:16:10.933Z",
+      "source": "GitHub Actions Auto-Discovery (Wikipedia — No API Key)",
+      "validation": "Completed (55 movies)",
+      "summary": "Automatically added 16 new movie(s) and updated 0 existing entry(ies) across Hindi, Gujarati, South & Hollywood.",
+      "addedMovies": [
+        {
+          "id": "bokshi-2026",
+          "title": "Bokshi",
+          "language": "Hindi",
+          "releaseDate": "2026-12-04",
+          "status": "In Theatres"
+        },
+        {
+          "id": "eetha-2026",
+          "title": "Eetha",
+          "language": "Hindi",
+          "releaseDate": "2026-12-04",
+          "status": "In Theatres"
+        },
+        {
+          "id": "gunmaaster-g9-2026",
+          "title": "Gunmaaster G9",
+          "language": "Hindi",
+          "releaseDate": "2026-11-27",
+          "status": "In Theatres"
+        },
+        {
+          "id": "chatni-2026",
+          "title": "Chatni",
+          "language": "Gujarati",
+          "releaseDate": "2026-09-18",
+          "status": "In Theatres"
+        },
+        {
+          "id": "pidha-pachhi-2026",
+          "title": "Pidha Pachhi",
+          "language": "Gujarati",
+          "releaseDate": "2026-09-11",
+          "status": "In Theatres"
+        },
+        {
+          "id": "asambhauuu-2026",
+          "title": "Asambhauuu",
+          "language": "Gujarati",
+          "releaseDate": "2026-09-04",
+          "status": "In Theatres"
+        },
+        {
+          "id": "alias-rukmini-2026",
+          "title": "Alias Rukmini",
+          "language": "South",
+          "releaseDate": "2026-12-04",
+          "status": "In Theatres"
+        },
+        {
+          "id": "bhogi-2026",
+          "title": "Bhogi",
+          "language": "South",
+          "releaseDate": "2026-11-27",
+          "status": "In Theatres"
+        },
+        {
+          "id": "dhruva-natchathiram-2026",
+          "title": "Dhruva Natchathiram",
+          "language": "South",
+          "releaseDate": "2026-12-01",
+          "status": "In Theatres"
+        },
+        {
+          "id": "arasan-2026",
+          "title": "Arasan",
+          "language": "South",
+          "releaseDate": "2026-12-01",
+          "status": "In Theatres"
+        },
+        {
+          "id": "cosmic-samson-2026",
+          "title": "Cosmic Samson",
+          "language": "South",
+          "releaseDate": "2026-11-27",
+          "status": "In Theatres"
+        },
+        {
+          "id": "bachelor-party-d-eux-2026",
+          "title": "Bachelor Party D'eux",
+          "language": "South",
+          "releaseDate": "2026-11-19",
+          "status": "In Theatres"
+        },
+        {
+          "id": "jolly-2026",
+          "title": "Jolly",
+          "language": "South",
+          "releaseDate": "2026-07-31",
+          "status": "In Theatres"
+        },
+        {
+          "id": "the-angry-birds-movie-3-2026",
+          "title": "The Angry Birds Movie 3",
+          "language": "Hollywood",
+          "releaseDate": "2026-12-10",
+          "status": "In Theatres"
+        },
+        {
+          "id": "clarissa-2026",
+          "title": "Clarissa",
+          "language": "Hollywood",
+          "releaseDate": "2026-05-16",
+          "status": "In Theatres"
+        },
+        {
+          "id": "give-me-some-sugah-2026",
+          "title": "Give Me Some Sugah",
+          "language": "Hollywood",
+          "releaseDate": "2026-12-16",
+          "status": "In Theatres"
+        }
+      ],
+      "updatedMovies": []
+    },
     {
       "date": "2026-12-26",
       "timestamp": "2026-12-26T11:11:16.416Z",
