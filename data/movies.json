@@ -1431,17 +1431,36 @@
       },
       "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg",
       "boxOffice": {
-        "indiaNetCr": 0,
-        "worldwideGrossCr": 0,
-        "verdict": "Releasing Dec 24, 2026",
-        "source": "Sacnilk Advance Booking Tracker",
-        "dayWiseNote": "Advance bookings opened Dec 18, 2026. Pre-release nationwide advance gross crossed ₹25.64 Cr (~6.75 lakh tickets sold) as of Dec 21, 2026.",
+        "indiaNetCr": 95,
+        "worldwideGrossCr": 113.9,
+        "verdict": "Running in Theatres (Broke Dangal Christmas Record)",
+        "source": "Sacnilk Trade Tracking",
+        "dayWiseNote": "Updated Dec 26, 2026: Day 1 ₹49.25 Cr + Day 2 (Christmas) ₹45.75 Cr = ₹95.00 Cr 2-Day India Net (₹113.90 Cr India Gross).",
         "dayWise": [
           {
             "day": 0,
-            "label": "Advance Booking (Dec 21)",
+            "label": "Advance Booking (Pre-Sales)",
             "indiaNetCr": 25.64,
-            "note": "Gross pre-sales (~6.75 lakh tickets sold)",
+            "note": "Gross pre-sales (~6.75L tickets)",
+            "isAggregate": true
+          },
+          {
+            "day": 1,
+            "label": "Day 1 (Thu, Dec 24)",
+            "indiaNetCr": 49.25,
+            "note": "India Gross ₹59.05 Cr"
+          },
+          {
+            "day": 2,
+            "label": "Day 2 (Fri, Dec 25)",
+            "indiaNetCr": 45.75,
+            "note": "Christmas · India Gross ₹54.85 Cr"
+          },
+          {
+            "day": 2,
+            "label": "2-Day India Net Total",
+            "indiaNetCr": 95,
+            "note": "India Gross ₹113.90 Cr",
             "isAggregate": true
           }
         ],
@@ -1687,18 +1706,37 @@
       },
       "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg",
       "boxOffice": {
-        "indiaNetCr": 129,
-        "worldwideGrossCr": 8148,
-        "worldwideDisplay": "$970M+ (~₹8,150 Cr)",
-        "verdict": "Historic Opening (In Theatres)",
-        "source": "Sacnilk & Trade Tracking",
-        "dayWiseNote": "Day 1 India Net ₹126.50–131.50 Cr (~₹149.80 Cr India Gross incl. 3D). Running globally past $970M in opening window.",
+        "indiaNetCr": 430.65,
+        "worldwideGrossCr": 10500,
+        "worldwideDisplay": "$1.25B+ (~₹10,500 Cr)",
+        "verdict": "Blockbuster ($1.25B+ WW)",
+        "source": "Sacnilk, Indian Express & The Week",
+        "dayWiseNote": "Updated Dec 26, 2026: Extended 8-day India Net ₹430.65 Cr (India Gross ₹513.60 Cr). Worldwide crossed $1.25B+.",
         "dayWise": [
           {
             "day": 1,
             "label": "Day 1 (India Net)",
             "indiaNetCr": 129,
-            "note": "Reported ₹126.50–131.50 Cr net (~₹149.80 Cr gross)"
+            "note": "Reported ₹126.50–131.50 Cr net"
+          },
+          {
+            "day": 7,
+            "label": "Day 7 (Wed, India Net)",
+            "indiaNetCr": 20,
+            "note": "Reported ₹19.25–20.75 Cr net"
+          },
+          {
+            "day": 8,
+            "label": "Day 8 (Thu, India Net)",
+            "indiaNetCr": 11.7,
+            "note": "Screen split with King"
+          },
+          {
+            "day": 8,
+            "label": "8-Day India Net Total",
+            "indiaNetCr": 430.65,
+            "note": "India Gross ₹513.60 Cr · WW $1.25B+",
+            "isAggregate": true
           }
         ],
         "budget": "$400M (~₹3,360 Cr)"
@@ -1857,18 +1895,25 @@
       },
       "posterUrl": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg",
       "boxOffice": {
-        "indiaNetCr": 5.85,
-        "worldwideGrossCr": 0,
-        "worldwideDisplay": "Tracking (Released Dec 18)",
-        "verdict": "Running in Theatres",
-        "source": "Sacnilk Trade Tracking",
-        "dayWiseNote": "Day 1 India Net ₹5.85 Cr (English ₹5.50 Cr + Hindi ₹0.35 Cr); India Day 1 Gross ~₹12.90 Cr incl. early formats.",
+        "indiaNetCr": 33.15,
+        "worldwideGrossCr": 2167,
+        "worldwideDisplay": "$258M+ (~₹2,167 Cr)",
+        "verdict": "Running in Theatres (Beat Dune 2 in India)",
+        "source": "Sacnilk, Pinkvilla & Wikipedia",
+        "dayWiseNote": "Updated Dec 26, 2026: Week 1 India Net ₹33.15 Cr (Gross ₹39.40 Cr). Worldwide $258M+.",
         "dayWise": [
           {
             "day": 1,
             "label": "Day 1 (India Net)",
             "indiaNetCr": 5.85,
-            "note": "English ₹5.50 Cr · Hindi ₹35 L (~₹12.90 Cr gross)"
+            "note": "English ₹5.50 Cr · Hindi ₹35 L"
+          },
+          {
+            "day": 7,
+            "label": "Week 1 India Net Total",
+            "indiaNetCr": 33.15,
+            "note": "India Gross ₹39.40 Cr · WW $258M+",
+            "isAggregate": true
           }
         ],
         "budget": "$250M (~₹2,100 Cr)"
@@ -2372,7 +2417,11 @@
       "runtime": "156 minutes",
       "director": "Gopichand Malineni",
       "cast": [
-        "{{plain list|"
+        "Nandamuri Balakrishna",
+        "Manchu Manoj",
+        "Kajal Aggarwal",
+        "P. Samuthirakani",
+        "R. Sarathkumar"
       ],
       "synopsis": "Dada is a 2026 Indian Telugu-language action drama film written and directed by Gopichand Malineni and produced by Vriddhi Cinemas. This film stars Nandamuri Balakrishna, Manchu Manoj, and Kajal Aggarwal; the supporting cast includes P. Samuthirakani, R. Sarathkumar, Abhimanyu Singh, Upendra Limaye, Manish Wadhwa, and",
       "rating": {
@@ -2388,18 +2437,30 @@
       },
       "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/0d/Dada_%282026_film%29_poster.jpg",
       "boxOffice": {
-        "indiaNetCr": 0,
+        "indiaNetCr": 17.8,
         "worldwideGrossCr": 29.4,
-        "budget": "125 crore",
-        "verdict": "Reported Gross",
-        "source": "Wikipedia Auto-Discovery",
-        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "budget": "~₹125 Cr",
+        "verdict": "Running in Theatres",
+        "source": "Sacnilk & Indian Express",
+        "dayWiseNote": "Updated Dec 26, 2026: Day 1 ₹12.50 Cr + Day 2 ₹5.30 Cr = ₹17.80 Cr 2-Day India Net (WW ₹28.65–29.40 Cr).",
         "dayWise": [
           {
             "day": 1,
-            "label": "Reported Gross",
-            "indiaNetCr": 29.4,
-            "note": "29.40 crore",
+            "label": "Day 1 (Thu, Dec 24)",
+            "indiaNetCr": 12.5,
+            "note": "India Gross ₹14.75 Cr · WW ₹21.75 Cr"
+          },
+          {
+            "day": 2,
+            "label": "Day 2 (Fri, Dec 25)",
+            "indiaNetCr": 5.3,
+            "note": "57.6% drop vs Day 1"
+          },
+          {
+            "day": 2,
+            "label": "2-Day India Net Total",
+            "indiaNetCr": 17.8,
+            "note": "WW ₹28.65–29.40 Cr",
             "isAggregate": true
           }
         ]
@@ -3977,6 +4038,95 @@
           "type": "Rating",
           "cost": "Free",
           "url": "https://www.imdb.com/find/?q=Give%20Me%20Some%20Sugah%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "amba-2026",
+      "title": "Amba",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-12-11",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "2h 15m (approx.)",
+      "director": "Vijaygiri Bava",
+      "cast": [
+        "Reeva Rachh",
+        "Darshan Pandya",
+        "Jagjeetsinh Vadher",
+        "Alessandra Whelan",
+        "Gaurang Anand",
+        "Firoz Irani",
+        "Niilam Paanchal"
+      ],
+      "synopsis": "Acclaimed December 2026 Gujarati theatrical drama directed by Vijaygiri Bava and written with Raam Mori, enjoying a strong word-of-mouth run past ₹18.8 Cr gross in 16 days.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Strong Audience Word-of-Mouth (Verify on IMDb)",
+        "verdict": "Hit"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #064e3b 0%, #0d9488 50%, #d97706 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "GUJARATI HIT · DEC 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/62/Amba_Official_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 16,
+        "worldwideGrossCr": 18.88,
+        "budget": "~₹8 Cr",
+        "verdict": "Hit (Strong Week 2 Hold)",
+        "source": "Gujarati Jagran & Regional Trade Reports",
+        "dayWiseNote": "Updated Dec 26, 2026: Week 1 Gross ₹5.56–6.27 Cr, crossed ₹10 Cr Gross on Day 10, reached ₹18.6–18.88 Cr Gross in 16 days.",
+        "dayWise": [
+          {
+            "day": 7,
+            "label": "Week 1 Gross Total",
+            "indiaNetCr": 5.92,
+            "note": "Reported ₹5.56–6.27 Cr Gross",
+            "isAggregate": true
+          },
+          {
+            "day": 10,
+            "label": "Day 10 Milestone (Gross)",
+            "indiaNetCr": 10,
+            "note": "Strong word-of-mouth Weekend 2",
+            "isAggregate": true
+          },
+          {
+            "day": 16,
+            "label": "16-Day Gross Total",
+            "indiaNetCr": 18.88,
+            "note": "Reported ₹18.6–18.88 Cr Gross",
+            "isAggregate": true
+          }
+        ]
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹120–₹280 avg Gujarat ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/explore/movies-ahmedabad"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Amba+Gujarati+movie+2026+official+trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Amba+2026+Gujarati+movie"
         }
       ],
       "addedBy": "auto",
