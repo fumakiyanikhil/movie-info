@@ -1,7 +1,135 @@
 {
-  "lastRun": "2026-12-26T11:16:10.933Z",
+  "lastRun": "2026-12-27T04:23:45.941Z",
   "schedule": "Daily at 9:00 AM IST (GitHub Actions Cloud)",
   "runs": [
+    {
+      "date": "2026-12-27",
+      "timestamp": "2026-12-27T04:23:45.941Z",
+      "source": "GitHub Actions Auto-Discovery (Wikipedia — No API Key)",
+      "validation": "Completed (72 movies)",
+      "summary": "Automatically added 16 new movie(s) and updated 1 existing entry(ies) across Hindi, Gujarati, South & Hollywood.",
+      "addedMovies": [
+        {
+          "id": "yeh-prem-mol-liya-2026",
+          "title": "Yeh Prem Mol Liya",
+          "language": "Hindi",
+          "releaseDate": "2026-11-27",
+          "status": "In Theatres"
+        },
+        {
+          "id": "pratap-2026",
+          "title": "Pratap",
+          "language": "Hindi",
+          "releaseDate": "2026-11-20",
+          "status": "In Theatres"
+        },
+        {
+          "id": "parivarik-manuranjan-2026",
+          "title": "Parivarik ManuRanjan",
+          "language": "Hindi",
+          "releaseDate": "2026-11-13",
+          "status": "In Theatres"
+        },
+        {
+          "id": "maaran-2026",
+          "title": "Maaran",
+          "language": "Gujarati",
+          "releaseDate": "2026-07-30",
+          "status": "In Theatres"
+        },
+        {
+          "id": "hip-hip-hurray-2026",
+          "title": "Hip Hip Hurray",
+          "language": "Gujarati",
+          "releaseDate": "2026-07-30",
+          "status": "In Theatres"
+        },
+        {
+          "id": "kadaknath-2026",
+          "title": "Kadaknath",
+          "language": "Gujarati",
+          "releaseDate": "2026-06-26",
+          "status": "In Theatres"
+        },
+        {
+          "id": "ene-repeat-2026",
+          "title": "ENE Repeat",
+          "language": "South",
+          "releaseDate": "2026-11-19",
+          "status": "In Theatres"
+        },
+        {
+          "id": "itllu-arjuna-2026",
+          "title": "Itllu Arjuna",
+          "language": "South",
+          "releaseDate": "2026-11-13",
+          "status": "In Theatres"
+        },
+        {
+          "id": "irandu-vaanam-2026",
+          "title": "Irandu Vaanam",
+          "language": "South",
+          "releaseDate": "2026-12-25",
+          "status": "In Theatres"
+        },
+        {
+          "id": "thagappan-2026",
+          "title": "Thagappan",
+          "language": "South",
+          "releaseDate": "2026-12-24",
+          "status": "In Theatres"
+        },
+        {
+          "id": "bouma-2026",
+          "title": "Bouma",
+          "language": "South",
+          "releaseDate": "2026-11-12",
+          "status": "In Theatres"
+        },
+        {
+          "id": "disco-2026",
+          "title": "Disco",
+          "language": "South",
+          "releaseDate": "2026-11-06",
+          "status": "In Theatres"
+        },
+        {
+          "id": "rakky-2026",
+          "title": "Rakky",
+          "language": "South",
+          "releaseDate": "2026-07-10",
+          "status": "In Theatres"
+        },
+        {
+          "id": "bedford-park-2026",
+          "title": "Bedford Park",
+          "language": "Hollywood",
+          "releaseDate": "2026-01-24",
+          "status": "In Theatres"
+        },
+        {
+          "id": "ink-2026",
+          "title": "Ink",
+          "language": "Hollywood",
+          "releaseDate": "2026-09-02",
+          "status": "In Theatres"
+        },
+        {
+          "id": "killing-castro-2026",
+          "title": "Killing Castro",
+          "language": "Hollywood",
+          "releaseDate": "2026-06-09",
+          "status": "In Theatres"
+        }
+      ],
+      "updatedMovies": [
+        {
+          "id": "vrushakarma-2026",
+          "title": "Vrushakarma",
+          "change": "Refreshed budget / latest gross from Wikipedia"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "timestamp": "2026-12-26T11:16:10.933Z",

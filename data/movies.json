@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26",
+  "lastUpdated": "2026-12-27",
   "dataSources": [
     "Sacnilk Box Office Tracker",
     "Bollywood Hungama",
@@ -1533,7 +1533,7 @@
       "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/ef/Vrushakarma_%28film%29_poster.jpg",
       "boxOffice": {
         "indiaNetCr": 51.75,
-        "worldwideGrossCr": 73.9,
+        "worldwideGrossCr": 90,
         "verdict": "Running in Theatres (Week 3)",
         "source": "Sacnilk & Trade Reports",
         "dayWiseNote": "Day 1 India Net ₹8.65–9.10 Cr (WW ~₹18.05 Cr incl. ₹8 Cr overseas); running past ₹60 Cr India gross / ₹73.9 Cr WW in Week 3.",
@@ -1549,6 +1549,13 @@
             "label": "Running India Net",
             "indiaNetCr": 51.75,
             "note": "₹60+ Cr India Gross / ₹73.9 Cr WW",
+            "isAggregate": true
+          },
+          {
+            "day": 3,
+            "label": "Running Total (2026-12-27)",
+            "indiaNetCr": 90,
+            "note": "Auto-refreshed gross: 81.15–90 crore81.15 crore (News18 Telugu) – 90 crore (Samaya",
             "isAggregate": true
           }
         ],
@@ -4131,6 +4138,1008 @@
       ],
       "addedBy": "auto",
       "addedAt": "2026-12-26"
+    },
+    {
+      "id": "yeh-prem-mol-liya-2026",
+      "title": "Yeh Prem Mol Liya",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-11-27",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "173 minutes",
+      "director": "Sooraj Barjatya",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Yeh Prem Mol Liya is a 2026 Indian Hindi-language romantic family drama directed by Sooraj Barjatya and produced by Kamal Kumar Barjatya, Ajit Kumar Barjatya and Mahaveer Jain under Rajshri Productions and Mahaveer Jain Films. The film stars Ayushmann Khurrana and Sharvari in the lead roles, with Anupam Kher, Supriya P",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/c/cf/Yeh_Prem_Mol_Liya_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Yeh%20Prem%20Mol%20Liya%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Yeh%20Prem%20Mol%20Liya%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "pratap-2026",
+      "title": "Pratap",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-11-20",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Sachin Saraf",
+      "cast": [
+        "Amit Sadh",
+        "Esha Deol",
+        "Seema Biswas",
+        "Tigmanshu Dhulia",
+        "Milind Gunaji",
+        "Dushyant Wagh"
+      ],
+      "synopsis": "Pratap is an Indian Hindi-language action drama film written and directed by Sachin Saraf. The film stars Amit Sadh in the titular role, alongside Esha Deol, Seema Biswas, Tigmanshu Dhulia and Milind Gunaji. It is produced by Pradeep Rangwani under the banner of UV Films. The film was theatrical released on 20 November",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/f9/Pratap_%282026_film%29_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "}}",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Pratap%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Pratap%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "parivarik-manuranjan-2026",
+      "title": "Parivarik ManuRanjan",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-11-13",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "114 minutes",
+      "director": "Varun V. Sharma",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Parvarik ManuRanjan is a 2026 Indian Hindi-language comedy drama film directed by Varun V. Sharma. starring Pankaj Tripathi and Aditi Rao Hydari in the lead roles. It premiered on Sony LIV on 13 November 2026.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/7/75/Parivarik_ManuRanjan_%282026_film%29_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Parivarik%20ManuRanjan%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Parivarik%20ManuRanjan%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "maaran-2026",
+      "title": "Maaran",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-07-30",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "137 minutes",
+      "director": "Abhishek Jain",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Maaran is a 2026 Indian Gujarati thriller drama film directed by Abhishek Jain. The film stars Yash Soni, Deeksha Joshi, Shruhad Goswami, Prachi Thaker, Tarjanee Bhadla, Abhinay Banker in leading roles. The film won National Film Award for Best Feature Film in Gujarati at the 72nd National Film Awards.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "NEW GUJARATI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/8c/Maaran_Theatrical_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Maaran%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Maaran%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "hip-hip-hurray-2026",
+      "title": "Hip Hip Hurray",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-07-30",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Nishith Brahmbhatt",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Hip Hip Hurray is a 2026 Indian Gujarati family horror comedy film directed by Nishith Brahmbhatt and written by Rushikesh Thakkar. Produced by Nishith Brahmbhatt under the banner of Brosis Studios, the film stars Sanjay Goradia, Smit Pandya, Hemin Trivedi, Chetan Daiya, Bhavini Jani and others. The film was released i",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "NEW GUJARATI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/f3/Hip_Hip_Hurray_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Hip%20Hip%20Hurray%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Hip%20Hip%20Hurray%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "kadaknath-2026",
+      "title": "Kadaknath",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-06-26",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Kaushik Garasiya",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Kadaknath is a 2026 Indian Gujarati crime thriller film directed and written by Kaushik Garasiya. Produced by Vihang Rathod and Nirav Bhabhor under the banner of LensQueen Films, the film stars Abhinay Banker, Denisha Ghumra, Nirav Bhabhor, Nisarg Trivedi, Chetan Daiya, Chetankumar Solanki and others. The film is set i",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "NEW GUJARATI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/28/Kadaknath_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Kadaknath%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Kadaknath%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "ene-repeat-2026",
+      "title": "ENE Repeat",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2026,
+      "releaseDate": "2026-11-19",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "163 minutes",
+      "director": "Tharun Bhascker",
+      "cast": [
+        "{{Plain list|"
+      ],
+      "synopsis": "ENE Repeat is an 2026 Indian Telugu-language buddy comedy film written and directed by Tharun Bhascker. It is a sequel to the 2018 film Ee Nagaraniki Emaindhi. The film stars Vishwak Sen, Srinath Maganti, Abhinav Gomatam and Venkatesh Kakumanu alongside Anisha Ambrose and Shivathmika Rajashekar. Seven years after the s",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/95/Ene_repeat_poster.png",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 58.33,
+        "budget": "| gross = 58.33 crore",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Reported Gross",
+            "indiaNetCr": 58.33,
+            "note": "58.33 crore",
+            "isAggregate": true
+          }
+        ]
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=ENE%20Repeat%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=ENE%20Repeat%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "itllu-arjuna-2026",
+      "title": "Itllu Arjuna",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2026,
+      "releaseDate": "2026-11-13",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "157 minutes",
+      "director": "Mahesh Uppala",
+      "cast": [
+        "Aniesh Reddy",
+        "Anaswara Rajan",
+        "Vennela Kishore",
+        "Praveena",
+        "Mime Gopi",
+        "Mukesh Rishi"
+      ],
+      "synopsis": "Itllu Arjuna is a 2026 Telugu-language romantic comedy thriller film written and directed by Mahesh Uppala in his directorial debut and produced by Venky Kudumula under the banner of the What Next Entertainments. The film stars Aniesh Reddy, Anaswara Rajan, Vennela Kishore, Praveena, Mukesh Rishi and Raghu Babu.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/ad/Itllu_Arjuna.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Itllu%20Arjuna%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Itllu%20Arjuna%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "irandu-vaanam-2026",
+      "title": "Irandu Vaanam",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2026,
+      "releaseDate": "2026-12-25",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "159 minutes",
+      "director": "Ram Kumar",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Irandu Vaanam is a 2026 Indian Tamil-language romantic fantasy drama film written and directed by Ram Kumar. Produced by Sathya Jyothi Films, the film stars Vishnu Vishal and Mamitha Baiju as a teacher and a radio jockey who form an unlikely bond through a community radio station, helping each other navigate life's cha",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Irandu%20Vaanam%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Irandu%20Vaanam%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "thagappan-2026",
+      "title": "Thagappan",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2026,
+      "releaseDate": "2026-12-24",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "141 minutes",
+      "director": "Ra. Venkat",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Thagappan is a 2026 Indian Tamil-language action drama film written and directed by Ra. Venkat and produced by Lark Studios. The film stars Jiiva, Master Kesav, Rajisha Vijayan and Lakshmy Ramakrishnan. In the film, a man separated from his wife loves his son but struggles to see him.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/c/c6/Thagappan_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Thagappan%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Thagappan%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "bouma-2026",
+      "title": "Bouma",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2026,
+      "releaseDate": "2026-11-12",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "115 minutes",
+      "director": "Rejin S. Babu",
+      "cast": [
+        "Sagar Surya",
+        "Dileesh Pothan",
+        "Vineeth",
+        "Revathy Sarma",
+        "Madhupal"
+      ],
+      "synopsis": "Bouma is an Indian Malayalam language mystery gothic horror thriller film co-written and directed by Rejin S. Babu. It was released in theatres on 12 November 2026.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/40/Bouma_Malayalam_Movie_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Bouma%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Bouma%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "disco-2026",
+      "title": "Disco",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2026,
+      "releaseDate": "2026-11-06",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Ullas Chemban",
+      "cast": [
+        "Antony Varghese|Arjun Ashokan|Lukman Avaran|Chemban Vinod Jose|Sagar Surya|Shebin Benson|Vishnu Unnikrishnan"
+      ],
+      "synopsis": "Disco is an Indian Malayalam-language gangster film directed by Ullas Chemban and written by Chemban Vinod Jose, and produced by Chemban Vinod and Ahmad Golchin under Chembosky Motion Pictures and Phars Films. The film starring an ensemble cast including Antony Varghese, Arjun Ashokan, Lukman Avaran, Dev Mohan, Chemban",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/91/Disco_2026_Malayalam_Movie_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Disco%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Disco%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "rakky-2026",
+      "title": "Rakky",
+      "language": "South",
+      "subLanguage": "Kannada",
+      "year": 2026,
+      "releaseDate": "2026-07-10",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Venkat Bharadwaj",
+      "cast": [
+        "Rakky Suresh",
+        "Ashika Somashekar ",
+        "Pallavi Manjunath"
+      ],
+      "synopsis": "Rakky is a 2026 Indian Kannada language film directed by Venkat Bharadwaj. The film stars Rakky Suresh, Ashika Somashekar, and Pallavi Manjunath in the lead role.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/d9/Rakky_film.jpeg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Rakky%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Rakky%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "bedford-park-2026",
+      "title": "Bedford Park",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-01-24",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "119 minutes",
+      "director": "Stephanie Ahn",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Bedford Park is a 2026 American drama film written and directed by Stephanie Ahn in her feature directorial debut. The film stars Moon Choi, Son Suk-ku, Won Mi-kyung, Kim Eung-soo, and Jefferson White.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/bd/Bedford_Park_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Bedford%20Park%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Bedford%20Park%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "ink-2026",
+      "title": "Ink",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-09-02",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "116 minutes",
+      "director": "Danny Boyle",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Ink is a 2026 biographical drama film directed by Danny Boyle from a screenplay by James Graham adapted from his 2017 stage play. A co-production of the United Kingdom, France, and the United States, its plot follows Larry Lamb as he accepts Rupert Murdoch's offer to be the editor of the British tabloid newspaper The S",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/05/Ink_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "$748,781",
+        "budget": "| gross = $748,781",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Ink%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Ink%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "killing-castro-2026",
+      "title": "Killing Castro",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-06-09",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "102 minutes",
+      "director": "Eif Rivera",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Killing Castro is a 2026 American biographical drama film directed by Eif Rivera from a screenplay by Thomas V. DeGrezia and Leon Hendrix III. It stars Al Pacino, Diego Boneta, Xolo Maridueña, KiKi Layne, Alexander Ludwig, Ron Livingston, Kendrick Sampson, Nicole Beharie, Logan Marshall-Green, Titus Welliver, Frankie F",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/f6/Killing_Castro_%28film%29_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "}}",
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Killing%20Castro%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Killing%20Castro%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-27"
     }
   ]
 }
