@@ -1,7 +1,140 @@
 {
-  "lastRun": "2026-12-27T04:23:45.941Z",
+  "lastRun": "2026-12-28T04:37:31.995Z",
   "schedule": "Daily at 9:00 AM IST (GitHub Actions Cloud)",
   "runs": [
+    {
+      "date": "2026-12-28",
+      "timestamp": "2026-12-28T04:37:31.995Z",
+      "source": "GitHub Actions Auto-Discovery (Wikipedia — No API Key)",
+      "validation": "Completed (88 movies)",
+      "summary": "Automatically added 16 new movie(s) and updated 2 existing entry(ies) across Hindi, Gujarati, South & Hollywood.",
+      "addedMovies": [
+        {
+          "id": "blind-game-2026",
+          "title": "Blind Game",
+          "language": "Hindi",
+          "releaseDate": "2026-11-11",
+          "status": "In Theatres"
+        },
+        {
+          "id": "jhaad-phoonk-2026",
+          "title": "Jhaad Phoonk",
+          "language": "Hindi",
+          "releaseDate": "2026-10-30",
+          "status": "In Theatres"
+        },
+        {
+          "id": "doosra-2026",
+          "title": "Doosra",
+          "language": "Hindi",
+          "releaseDate": "2026-10-23",
+          "status": "In Theatres"
+        },
+        {
+          "id": "kabanda-2026",
+          "title": "Kabanda",
+          "language": "Gujarati",
+          "releaseDate": "2026-05-29",
+          "status": "In Theatres"
+        },
+        {
+          "id": "dharpakad-2026",
+          "title": "Dharpakad",
+          "language": "Gujarati",
+          "releaseDate": "2026-05-15",
+          "status": "In Theatres"
+        },
+        {
+          "id": "vaanki-chuki-love-story-2026",
+          "title": "Vaanki Chuki Love Story",
+          "language": "Gujarati",
+          "releaseDate": "2026-05-08",
+          "status": "In Theatres"
+        },
+        {
+          "id": "reality-2026",
+          "title": "Reality",
+          "language": "South",
+          "releaseDate": "2026-12-25",
+          "status": "In Theatres"
+        },
+        {
+          "id": "summer-holidays-2026",
+          "title": "Summer Holidays",
+          "language": "South",
+          "releaseDate": "2026-11-06",
+          "status": "In Theatres"
+        },
+        {
+          "id": "moonwalk-2026",
+          "title": "Moonwalk",
+          "language": "South",
+          "releaseDate": "2026-12-22",
+          "status": "In Theatres"
+        },
+        {
+          "id": "love-bite-2026",
+          "title": "Love Bite",
+          "language": "South",
+          "releaseDate": "2026-12-18",
+          "status": "In Theatres"
+        },
+        {
+          "id": "titans-2026",
+          "title": "Titans",
+          "language": "South",
+          "releaseDate": "2026-10-22",
+          "status": "In Theatres"
+        },
+        {
+          "id": "avaraachan-sons-2026",
+          "title": "Avaraachan & Sons",
+          "language": "South",
+          "releaseDate": "2026-10-02",
+          "status": "In Theatres"
+        },
+        {
+          "id": "mother-promise-2026",
+          "title": "Mother Promise",
+          "language": "South",
+          "releaseDate": "2026-07-10",
+          "status": "In Theatres"
+        },
+        {
+          "id": "bad-day-2026",
+          "title": "Bad Day",
+          "language": "Hollywood",
+          "releaseDate": "2026-12-11",
+          "status": "In Theatres"
+        },
+        {
+          "id": "the-debut-2026",
+          "title": "The Debut",
+          "language": "Hollywood",
+          "releaseDate": "2026-09-05",
+          "status": "In Theatres"
+        },
+        {
+          "id": "the-friend-s-house-is-here-2026",
+          "title": "The Friend's House Is Here",
+          "language": "Hollywood",
+          "releaseDate": "2026-01-24",
+          "status": "In Theatres"
+        }
+      ],
+      "updatedMovies": [
+        {
+          "id": "dada-2026",
+          "title": "Dada",
+          "change": "Refreshed budget / latest gross from Wikipedia"
+        },
+        {
+          "id": "eetha-2026",
+          "title": "Eetha",
+          "change": "Refreshed budget / latest gross from Wikipedia"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "timestamp": "2026-12-27T04:23:45.941Z",

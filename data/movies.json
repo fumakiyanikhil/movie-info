@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2026-12-28",
   "dataSources": [
     "Sacnilk Box Office Tracker",
     "Bollywood Hungama",
@@ -2445,7 +2445,7 @@
       "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/0d/Dada_%282026_film%29_poster.jpg",
       "boxOffice": {
         "indiaNetCr": 17.8,
-        "worldwideGrossCr": 29.4,
+        "worldwideGrossCr": 98.8,
         "budget": "~₹125 Cr",
         "verdict": "Running in Theatres",
         "source": "Sacnilk & Indian Express",
@@ -2468,6 +2468,13 @@
             "label": "2-Day India Net Total",
             "indiaNetCr": 17.8,
             "note": "WW ₹28.65–29.40 Cr",
+            "isAggregate": true
+          },
+          {
+            "day": 4,
+            "label": "Running Total (2026-12-28)",
+            "indiaNetCr": 98.8,
+            "note": "Auto-refreshed gross: 98.80 crore",
             "isAggregate": true
           }
         ]
@@ -3144,7 +3151,7 @@
       "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg",
       "boxOffice": {
         "indiaNetCr": 0,
-        "worldwideGrossCr": 174.3,
+        "worldwideGrossCr": 179.05,
         "budget": "Not Disclosed",
         "verdict": "Reported Gross",
         "source": "Wikipedia Auto-Discovery",
@@ -3155,6 +3162,13 @@
             "label": "Reported Gross",
             "indiaNetCr": 174.3,
             "note": "174.30 crore",
+            "isAggregate": true
+          },
+          {
+            "day": 2,
+            "label": "Running Total (2026-12-28)",
+            "indiaNetCr": 179.05,
+            "note": "Auto-refreshed gross: 179.05 crore",
             "isAggregate": true
           }
         ]
@@ -5140,6 +5154,999 @@
       ],
       "addedBy": "auto",
       "addedAt": "2026-12-27"
+    },
+    {
+      "id": "blind-game-2026",
+      "title": "Blind Game",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-11-11",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "120 minutes",
+      "director": "Sangeeth Sivan",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Blind Game is a 2026 Indian Hindi-language crime thriller film directed by Sangeeth Sivan and produced by Dinesh Mukut and Anuj Sharma under the banner of Soham Rockstar Entertainment. It stars Arjun Rampal, Priyamani and Rohit Chandel in lead roles.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/40/Blind_Game_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Blind%20Game%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Blind%20Game%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "jhaad-phoonk-2026",
+      "title": "Jhaad Phoonk",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-10-30",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Rajan Ramgopal Verma",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Jhaad Phoonk (transl. Exorcism) is a 2026 Indian Hindi-language supernatural horror film directed by Rajan Ramgopal Verma and produced by Shailesh Parihaar. The film is inspired from The Womb and stars Sumbul Touqeer, Padmini Kolhapure, Harsh Jayesh Rajput, Yashpal Sharma and Apratim Singh. The film was originally sche",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/23/Jhaad_Phoonk.jpeg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Jhaad%20Phoonk%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Jhaad%20Phoonk%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "doosra-2026",
+      "title": "Doosra",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-10-23",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Abhinay Deo",
+      "cast": [
+        "Plabita Borthakur",
+        "Ankur Vikal",
+        "Samidha Guru",
+        "Twisha Joshi",
+        "Krishna Gokani"
+      ],
+      "synopsis": "Doosra: India’s Other Freedom Struggle is a 2026 Hindi-language film directed by Abhinay Deo.\nDoosra is a new story of India's freedom, showing how a billion people and a young girl defy centuries of prejudice to find their voice and identity through cricket. The film released on 23 October 2026.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a1/Doosra_2026_Movie_Poster.jpeg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Doosra%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Doosra%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "kabanda-2026",
+      "title": "Kabanda",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-05-29",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Rehan Chaudhary",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Kabanda is a 2026 Gujarati Supernatural thriller, written and directed by Rehan Chaudhary.Starring Shyam Nair, Tarjanee Bhadla, Brinda Trivedi and others The film is produced under the banner of February 30 Entertainment by Vedant Maheshwari. In association with Rehan Chaudhary Films Pvt. Ltd by Rehan Chaudhary. The fi",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "NEW GUJARATI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/5/58/Kabanda_Poster.png",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Kabanda%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Kabanda%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "dharpakad-2026",
+      "title": "Dharpakad",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-05-15",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "117 minutes",
+      "director": "Anish Shah",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Dharpakad is a 2026 Gujarati crime thriller film directed by Anish Shah. The story is written by Anish Shah and Himalay Dave, with screenplay by Anish Shah and Ankit Gor, and dialogues by Ankit Gor. It stars Mallhar Thakar, Prashant Barot, Shruhad Goswami, Pratik Rathod, and Jay Bhatt in lead roles. It is produced by R",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "NEW GUJARATI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/38/Dharpakad_Poster.png",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Dharpakad%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Dharpakad%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "vaanki-chuki-love-story-2026",
+      "title": "Vaanki Chuki Love Story",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-05-08",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "153 minutes",
+      "director": "Dhwani Gautam",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Vaanki Chuki Love Story is a 2026 Indian Gujarati romantic comedy, family drama and suspense film directed by Dhwani Gautam and written by Prem Gadhavi, Nikita Shah and Aditi Varma. The film stars Puja Joshi, Parikshit Tamaliya, Bhavin Bhanushali, Miloni Jhonsa, Dharmesh Vyas and others. It is produced by Nitin Bhanush",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "NEW GUJARATI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/b6/Vaanki_Chuki_Love_Story_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Vaanki%20Chuki%20Love%20Story%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Vaanki%20Chuki%20Love%20Story%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "reality-2026",
+      "title": "Reality",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2026,
+      "releaseDate": "2026-12-25",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "164 minutes",
+      "director": "Kiran Abbavaram",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Reality is a 2026 Indian Telugu-language romantic comedy film written and directed by Kiran Abbavaram and produced by Joy Films. The film stars Abbavaram, Sai Kumar, Sarath Kumar and Devika Bhat. This film is Abbavaram's directorial debut.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/4e/Reality_%282026_film%29_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Reality%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Reality%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "summer-holidays-2026",
+      "title": "Summer Holidays",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2026,
+      "releaseDate": "2026-11-06",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Srikar Nayan",
+      "cast": [
+        "Rohan Roy",
+        "Arun Dev",
+        "Khushi",
+        "Jaya Sudha",
+        "Vasuki Anand"
+      ],
+      "synopsis": "Summer Holidays  is a 2026 Indian Telugu-language children's film written and directed by Srikar Nayan in his directorial debut. It stars child actors Rohan Roy, Arun Dev and Khushi alongside Jaya Sudha and Vasuki Anand. The plot follows follows Ravuri Venkatesh (Dev), a city boy from Hyderabad who travels to a Godavar",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/b1/Summer_Holidays_%282026_film%29.jpeg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Summer%20Holidays%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Summer%20Holidays%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "moonwalk-2026",
+      "title": "Moonwalk",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2026,
+      "releaseDate": "2026-12-22",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Manoj Nirmala Sreedharan",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Moonwalk is a 2026 Indian Tamil-language musical comedy film written and directed by Manoj Nirmala Sreedharan and produced by Behindwoods Productions, in the company's first feature film production. It stars Prabhu Deva, with Yogi Babu, Aju Varghese and Arjun Ashokan in supporting roles. A. R. Rahman composed the music",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/61/Moonwalk_2026_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Moonwalk%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Moonwalk%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "love-bite-2026",
+      "title": "Love Bite",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2026,
+      "releaseDate": "2026-12-18",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "142 minutes",
+      "director": "Selvin Raj Xavier",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Love Bite is a 2026 Indian Tamil-language zombie comedy film written and directed by Selvin Raj Xavier, and produced by AGS Entertainment. The film stars Santhanam and Aparna Das, with Nirosha, Anandaraj, Rajendran, VTV Ganesh, Redin Kingsley, Adithya Kathir, Bjorn Surrao, Vettai Muthukumar and Thangadurai in supportin",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/4d/Love_Bite_2026_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Love%20Bite%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Love%20Bite%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "titans-2026",
+      "title": "Titans",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2026,
+      "releaseDate": "2026-10-22",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "125 minutes",
+      "director": "Prince Joy",
+      "cast": [
+        "Jayasurya|Vinayakan|Nihal Nizam|Baby Jean"
+      ],
+      "synopsis": "Titans is a 2026 Indian Malayalam-language fantasy comedy drama film directed by Prince Joy and starring Jayasurya and Vinayakan in the lead roles. The film released in theatres on 22 October 2026.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/5/5d/Titans_Malayalam_Movie_Poster.jpeg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Titans%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Titans%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "avaraachan-sons-2026",
+      "title": "Avaraachan & Sons",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2026,
+      "releaseDate": "2026-10-02",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "134 minutes",
+      "director": "Thamby",
+      "cast": [
+        "Biju Menon",
+        "Sreenath Bhasi",
+        "Ganapathi S. Poduval",
+        "Grace Antony",
+        "Akhila Bhargavan",
+        "Parvathy Babu"
+      ],
+      "synopsis": "Avarachan & Sons is a 2026 Indian Malayalam-language family comedy-drama film directed by Thamby and produced by Listin Stephen under the banner of Magic Frames. The film stars Biju Menon in the titular role, alongside Sreenath Bhasi, Ganapathi S. Poduval, Grace Antony, Akhila Bhargavan, Parvathy Babu, Vinay Forrt and",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/e8/Avarachan_and_Sons_Movie_Official_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Avaraachan%20%26%20Sons%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Avaraachan%20%26%20Sons%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "mother-promise-2026",
+      "title": "Mother Promise",
+      "language": "South",
+      "subLanguage": "Kannada",
+      "year": 2026,
+      "releaseDate": "2026-07-10",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Poornachandra Mysore",
+      "cast": [
+        "Dhananjay",
+        "Poornachandra Mysore ",
+        "Mahadev Prasad"
+      ],
+      "synopsis": "Mother Promise is a 2026 Indian Kannada language film directed by Poornachandra Mysore. The film stars Dhananjay, Poornachandra Mysore, and Mahadev Prasad in the lead role.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/5/5b/Mother_Promise_film_poster.jpeg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Mother%20Promise%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Mother%20Promise%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "bad-day-2026",
+      "title": "Bad Day",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-12-11",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "103 minutes",
+      "director": "Jake Szymanski",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Bad Day is a 2026 American action comedy film directed by Jake Szymanski, written by Laura Solon and starring Cameron Diaz, Danielle Brooks, Rhenzy Feliz, John Higgins of Please Don't Destroy, Mark Duplass, Jessica Belkin, and Ed O'Neill.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/f1/Bad_Day_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "}}",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Bad%20Day%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Bad%20Day%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "the-debut-2026",
+      "title": "The Debut",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-09-05",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "105 minutes",
+      "director": "Jesse Eisenberg",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "The Debut is a 2026 American musical comedy-drama film written, directed, and co-produced by Jesse Eisenberg. The film stars Julianne Moore as Mona Friedman, a New Jersey housewife who auditions for a part in a musical run by a strong-willed and enigmatic director. The film also stars Halle Bailey, Colton Ryan, Jesse E",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/7/73/The_Debut_poster.jpeg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "$9.7 million",
+        "budget": "| gross = $9.7 million",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=The%20Debut%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=The%20Debut%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "the-friend-s-house-is-here-2026",
+      "title": "The Friend's House Is Here",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-01-24",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "96 minutes",
+      "director": "{{Plainlist|",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "The Friend's House Is Here is a 2026 drama film written, directed, and produced by Hossein Keshavarz and Maryam Ataei. It stars Mahshad Bahram, Hana Mana, Farzad Karen, and Zohreh Pirnia.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/5/56/The_Friend%27s_House_Is_Here.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "$59,773",
+        "budget": "Not Disclosed",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=The%20Friend's%20House%20Is%20Here%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=The%20Friend's%20House%20Is%20Here%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-28"
     }
   ]
 }
