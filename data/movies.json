@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "dataSources": [
     "Sacnilk Box Office Tracker",
     "Bollywood Hungama",
@@ -6147,6 +6147,937 @@
       ],
       "addedBy": "auto",
       "addedAt": "2026-12-28"
+    },
+    {
+      "id": "udta-teer-2026",
+      "title": "Udta Teer",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-10-23",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "134 minutes",
+      "director": "Aakash Kaushik",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Udta Teer is a 2026 Indian Hindi-language spy comedy film directed and written by Aakash Kaushik in his directorial debut and produced by Karan Johar, Adar Poonawalla, Guneet Monga, Apoorva Mehta and Achin Jain under Dharma Productions and Sikhya Entertainment. The film stars Ayushmann Khurrana and Sara Ali Khan in the",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/c/c8/Udta_Teer_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Udta%20Teer%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Udta%20Teer%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "tu-hai-meri-kiran-2026",
+      "title": "Tu Hai Meri Kiran",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-10-23",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "123 minutes",
+      "director": "Karan Rawal",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Tu Hai Meri Kiran is a 2026 Indian Hindi-language psychological romantic thriller film written and directed by Karan Rawal. Produced by Vishal Rana, Sarvesh Goel, Ashwani Kumar, Manoj Darak, and Nrupal Patel under the banners of Echelon Productions, AND Productions, and PAM Studios, the film stars Sonakshi Sinha and Za",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/2e/Tu_Hai_Meri_Kiran.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Tu%20Hai%20Meri%20Kiran%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Tu%20Hai%20Meri%20Kiran%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "nayyi-navelli-2026",
+      "title": "Nayyi Navelli",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-10-16",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "138 minutes",
+      "director": "Balaji Mohan",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Nayyi Navelli is a 2026 Indian Hindi-language comedy horror film written by Himanshu Sharma and Divy Nidhi Sharma and directed by Balaji Mohan under the banner of Amazon MGM Studios and Colour Yellow Productions. It stars Yami Gautam in lead role. The film marks filmmaker Balaji Mohan's directorial debut in Bollywood.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/e3/Nayyi_Navelli_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "₹35 crore",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Nayyi%20Navelli%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Nayyi%20Navelli%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "lagan-laagii-re-2026",
+      "title": "Lagan Laagii Re",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-02-06",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Saandeep Patel",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Lagan Laagii Re is a 2026 Gujarati family drama, directed by Sandeep Patel. Starring Malhar Thakar, Aarohi Patel, Tatsat Munshi and others. The film is produced under the banner of Coconut Motion Pictures by Rashmin Majithia in association with Akshar Communications by Aarti Patel as a Co-Producer.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "NEW GUJARATI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/e1/Lagan_Laagii_Re.png",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Lagan%20Laagii%20Re%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Lagan%20Laagii%20Re%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "paatki-2026",
+      "title": "Paatki",
+      "language": "Gujarati",
+      "subLanguage": "Gujarati",
+      "year": 2026,
+      "releaseDate": "2026-01-30",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "126 minutes",
+      "director": "Abhinay Deshmukh",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Paatki is a 2026 Indian Gujarati suspense, crime thriller and drama film written and directed by Abhinay Deshmukh. The film stars Gaurav Paswala, Karan Joshi, Shraddha Dangar, Hiten Tejwani, Sucheeta Trivedi and others. It is produced by Divyesh Doshi, Aalap Kikaani, Nrupal Patel and Yakin Shah under the banner of AMP",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
+        "accent": "#fde047",
+        "symbol": "❋",
+        "tagline": "NEW GUJARATI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a4/Paatki_Official_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Paatki%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Paatki%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "cult-2026",
+      "title": "Cult",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2026,
+      "releaseDate": "2026-10-30",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "152 minutes",
+      "director": "Vishwak Sen",
+      "cast": [
+        "Vishwak Sen|Gayatri Bhardwaj|Tarak Ponnappa"
+      ],
+      "synopsis": "Cult, stylized as #CULT, is an 2026 Indian Telugu-language psychological thriller slasher film written and directed by Vishwak Sen. The film is produced by Tarak Cinemas LLP and Vanmaye Creations, and stars Vishwak Sen, Gayatri Bhardwaj and Tarak Ponnappa. The film follows three friends who crash a party thrown by a po",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a1/Cult_%282026_Telugu_film%29_poster.jpg/330px-Cult_%282026_Telugu_film%29_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 6.47,
+        "budget": "| gross = 6.47 crore",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Reported Gross",
+            "indiaNetCr": 6.47,
+            "note": "6.47 crore",
+            "isAggregate": true
+          }
+        ]
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Cult%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Cult%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "418-2026",
+      "title": "418",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2026,
+      "releaseDate": "2026-10-23",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "148 minutes",
+      "director": "Kirtan Nadagouda",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "418 is a 2026 Indian Telugu-language horror thriller film written and directed by Kirtan Nadagouda in his directorial debut. Produced by Mythri Movie Makers, the film stars Chaithra J. Achar, Ramesh Indira, Surya Raj Veerabathini, Charan Lakkaraju, and Preethi Pagadala.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/9b/418_%28film%29_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "}}",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=418%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=418%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "avira-2026",
+      "title": "Avira",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2026,
+      "releaseDate": "2026-12-25",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "138 minutes",
+      "director": "Prabhakaran Devaraj",
+      "cast": [
+        "Ensemble Cast"
+      ],
+      "synopsis": "Avira is a 2026 Indian Tamil-language fantasy film written, edited and directed by Prabhakaran Devaraj. Produced by Light House Film Company, it has been claimed to be the first full-length Indian film made entirely using photorealistic AI technology. The film was released in theatres on 25 December 2026.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/21/Avira_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Avira%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Avira%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "america-aavi-2026",
+      "title": "America Aavi",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2026,
+      "releaseDate": "2026-12-11",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Thanjai JPR",
+      "cast": [
+        "Napoleon"
+      ],
+      "synopsis": "America Aavi is a 2026 Indian Tamil-language comedy horror film written and directed by Thanjai JPR, starring Napoleon alongside an ensemble supporting cast consisting of newcomers. It was produced by Napoleon's sons Dhanoosh and Gunal. Set and shot entirely in the United States, the film was released on 11 December 20",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/b6/America_Aavi.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=America%20Aavi%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=America%20Aavi%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "dhoomakethu-2026",
+      "title": "Dhoomakethu",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2026,
+      "releaseDate": "2026-09-25",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "120 minutes",
+      "director": "Sudhi Maddison",
+      "cast": [
+        "Sajin Gopu|Nikhila Vimal|Ganapathi S. Poduval|Shine Tom Chacko|Sidharth Bharathan"
+      ],
+      "synopsis": "Dhoomakethu (transl. Comet) is an Indian Malayalam language science fiction comedy film directed by Sudhi Maddison. The film stars Sajin Gopu, Nikhila Vimal, Ganapathi S. Poduval, Shine Tom Chacko and Sidharth Bharathan. It was released in theaters on September 25, 2026.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/eb/Dhoomakethu_Malayalam_Movie_Poster.jpg/330px-Dhoomakethu_Malayalam_Movie_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Dhoomakethu%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Dhoomakethu%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "law-and-order-2026",
+      "title": "Law and Order",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2026,
+      "releaseDate": "2026-09-18",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "158 minutes",
+      "director": "Ranjith",
+      "cast": [
+        "Mammootty",
+        "Prakash Varma",
+        "Joy Mathew",
+        "Suresh Krishna",
+        "Abhirami",
+        "Shankar Ramakrishnan"
+      ],
+      "synopsis": "Law and Order is a 2026 Malayalam-language action drama film directed by Ranjith and written by Udaykrishna. The film stars Prakash Varma in the lead role, alongside an ensemble cast featuring a special appearance by Mammootty, who reprises his character Karikkamuri Shanmughan from Ranjith's 2004 film Black.\n The film",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/5/5b/Law_and_Order_2026_malayalam_movie_official_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Law%20and%20Order%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Law%20and%20Order%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "bail-2026",
+      "title": "Bail",
+      "language": "South",
+      "subLanguage": "Kannada",
+      "year": 2026,
+      "releaseDate": "2026-10-02",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "158 minutes",
+      "director": "Pavan Wadeyar",
+      "cast": [
+        "{{plain list|"
+      ],
+      "synopsis": "Bail is a 2026 Indian Kannada‑language action crime drama film written and directed by Pavan Wadeyar and produced by Venkat K. Narayana under the KVN Productions. The film stars Shiva Rajkumar in the lead, alongside an ensemble cast including Jayaram, P. Sai Kumar, Sangeetha Krish, Dheekshith Shetty, Yogesh and Sanjana",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a4/Bail_2026.jpg/330px-Bail_2026.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Bail%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Bail%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "flavia-2026",
+      "title": "Flavia",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-04-04",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "96 minutes",
+      "director": "Bharat Nalluri",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Flavia is a 2026 family adventure film directed by Bharat Nalluri and starring Molly Belle Wright, Martin Freeman, Jonathan Pryce, and Toby Jones. It is adapted from the first book in the Alan Bradley Flavia de Luce book series, The Sweetness at the Bottom of the Pie.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/ea/Flavia_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "$289,652",
+        "budget": "| gross = $289,652",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Flavia%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Flavia%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "november-1963-2026",
+      "title": "November 1963",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-11-24",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "107 minutes",
+      "director": "Roland Joffé",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "November 1963 is a 2026 biographical historical crime drama film directed by Roland Joffé about the assassination of John F. Kennedy, and alleged involvement of the Chicago Outfit. It stars John Travolta, Robert Carlyle, Dermot Mulroney, Jefferson White, and Mandy Patinkin.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/7/7d/November_1963_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "$1.5 million",
+        "budget": "$20-30 million",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=November%201963%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=November%201963%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-29"
+    },
+    {
+      "id": "the-gallerist-2026",
+      "title": "The Gallerist",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-01-24",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "90 minutes",
+      "director": "Cathy Yan",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "The Gallerist is a 2026 American dark comedy thriller film directed by Cathy Yan and starring Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli XCX, Youssef Kerkour, Zach Galifianakis, Da'Vine Joy Randolph, and Catherine Zeta-Jones.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/88/The_Gallerist_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "$340,080",
+        "budget": "| gross = $340,080",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=The%20Gallerist%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=The%20Gallerist%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-29"
     }
   ]
 }

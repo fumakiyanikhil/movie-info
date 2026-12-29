@@ -1,7 +1,122 @@
 {
-  "lastRun": "2026-12-28T04:37:31.995Z",
+  "lastRun": "2026-12-29T05:29:10.965Z",
   "schedule": "Daily at 9:00 AM IST (GitHub Actions Cloud)",
   "runs": [
+    {
+      "date": "2026-12-29",
+      "timestamp": "2026-12-29T05:29:10.965Z",
+      "source": "GitHub Actions Auto-Discovery (Wikipedia — No API Key)",
+      "validation": "Completed (103 movies)",
+      "summary": "Automatically added 15 new movie(s) and updated 0 existing entry(ies) across Hindi, Gujarati, South & Hollywood.",
+      "addedMovies": [
+        {
+          "id": "udta-teer-2026",
+          "title": "Udta Teer",
+          "language": "Hindi",
+          "releaseDate": "2026-10-23",
+          "status": "In Theatres"
+        },
+        {
+          "id": "tu-hai-meri-kiran-2026",
+          "title": "Tu Hai Meri Kiran",
+          "language": "Hindi",
+          "releaseDate": "2026-10-23",
+          "status": "In Theatres"
+        },
+        {
+          "id": "nayyi-navelli-2026",
+          "title": "Nayyi Navelli",
+          "language": "Hindi",
+          "releaseDate": "2026-10-16",
+          "status": "In Theatres"
+        },
+        {
+          "id": "lagan-laagii-re-2026",
+          "title": "Lagan Laagii Re",
+          "language": "Gujarati",
+          "releaseDate": "2026-02-06",
+          "status": "In Theatres"
+        },
+        {
+          "id": "paatki-2026",
+          "title": "Paatki",
+          "language": "Gujarati",
+          "releaseDate": "2026-01-30",
+          "status": "In Theatres"
+        },
+        {
+          "id": "cult-2026",
+          "title": "Cult",
+          "language": "South",
+          "releaseDate": "2026-10-30",
+          "status": "In Theatres"
+        },
+        {
+          "id": "418-2026",
+          "title": "418",
+          "language": "South",
+          "releaseDate": "2026-10-23",
+          "status": "In Theatres"
+        },
+        {
+          "id": "avira-2026",
+          "title": "Avira",
+          "language": "South",
+          "releaseDate": "2026-12-25",
+          "status": "In Theatres"
+        },
+        {
+          "id": "america-aavi-2026",
+          "title": "America Aavi",
+          "language": "South",
+          "releaseDate": "2026-12-11",
+          "status": "In Theatres"
+        },
+        {
+          "id": "dhoomakethu-2026",
+          "title": "Dhoomakethu",
+          "language": "South",
+          "releaseDate": "2026-09-25",
+          "status": "In Theatres"
+        },
+        {
+          "id": "law-and-order-2026",
+          "title": "Law and Order",
+          "language": "South",
+          "releaseDate": "2026-09-18",
+          "status": "In Theatres"
+        },
+        {
+          "id": "bail-2026",
+          "title": "Bail",
+          "language": "South",
+          "releaseDate": "2026-10-02",
+          "status": "In Theatres"
+        },
+        {
+          "id": "flavia-2026",
+          "title": "Flavia",
+          "language": "Hollywood",
+          "releaseDate": "2026-04-04",
+          "status": "In Theatres"
+        },
+        {
+          "id": "november-1963-2026",
+          "title": "November 1963",
+          "language": "Hollywood",
+          "releaseDate": "2026-11-24",
+          "status": "In Theatres"
+        },
+        {
+          "id": "the-gallerist-2026",
+          "title": "The Gallerist",
+          "language": "Hollywood",
+          "releaseDate": "2026-01-24",
+          "status": "In Theatres"
+        }
+      ],
+      "updatedMovies": []
+    },
     {
       "date": "2026-12-28",
       "timestamp": "2026-12-28T04:37:31.995Z",
