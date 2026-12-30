@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "dataSources": [
     "Sacnilk Box Office Tracker",
     "Bollywood Hungama",
@@ -7078,6 +7078,810 @@
       ],
       "addedBy": "auto",
       "addedAt": "2026-12-29"
+    },
+    {
+      "id": "pooja-meri-jaan-2026",
+      "title": "Pooja Meri Jaan",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-10-02",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "117 minutes",
+      "director": "Navjot Gulati",
+      "cast": [
+        "Mrunal Thakur|Huma Qureshi|Vikram Singh Chauhan|Vijay Raaz|Rajesh Jais"
+      ],
+      "synopsis": "Pooja Meri Jaan is a 2026 Indian Hindi-language crime thriller film directed by Navjot Gulati and co-directed by Vipasha Arvind. Produced by Dinesh Vijan and Amar Kaushik under Maddock Films, it stars Huma Qureshi, Mrunal Thakur, Vijay Raaz, and Vikram Singh Chauhan. The story follows a woman who is blamed for a man's",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/6a/Pooja_Meri_Jaan_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Pooja%20Meri%20Jaan%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Pooja%20Meri%20Jaan%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "love-lottery-2026",
+      "title": "Love Lottery",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-09-25",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "141 minutes",
+      "director": "Arvind Pandey",
+      "cast": [
+        "Akshay Oberoi",
+        "Heli Daruwala",
+        "Kabir Duhan Singh",
+        "Vijayant Kohli",
+        "Hemant Pandey",
+        "Santosh Shukla"
+      ],
+      "synopsis": "Love Lottery is a 2026 Indian Hindi-language courtroom thriller film directed by Arvind Pandey and produced by Kuldeep Bhargava under the banner of Cinema Ganj Films. The film stars Akshay Oberoi and Heli Daruwala, with Kabir Duhan Singh, Vijayant Kohli and Hemant Pandey in supporting roles. It was released theatricall",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b3/Love_Lottery_2026_film_poster.jpg/330px-Love_Lottery_2026_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Love%20Lottery%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Love%20Lottery%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "don-t-be-shy-2026",
+      "title": "Don't Be Shy",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-09-25",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Sreeti Mukerji",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Don't Be Shy is a 2026 Indian Hindi-language coming-of-age romantic comedy film written and directed by Sreeti Mukerji in her directorial debut. The film is produced by Alia Bhatt and Shaheen Bhatt under their banner Eternal Sunshine Productions. The film stars Aarushi Bajaj, Ansh Duggal, Bianca Arora and Piyush Khati",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/5/56/Don%27t_Be_Shy_Poster.png",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Don't%20Be%20Shy%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Don't%20Be%20Shy%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "naa-wife-missing-2026",
+      "title": "Naa Wife Missing",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2026,
+      "releaseDate": "2026-10-22",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "99 minutes",
+      "director": "Swathi Prakash Matripragada",
+      "cast": [
+        "Varun Sandesh",
+        "Shweta Basu Prasad"
+      ],
+      "synopsis": "Naa Wife Missing is a 2026 Indian Telugu-language thriller film directed by Swathi Prakash Matripragada. It stars Varun Sandesh and Shweta Basu Prasad. The plot follows Balu (Sandesh) and Swapna (Prasad) who get married through arranged marriage. However, things go haywire in their already strained relationship when Sw",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/d2/Naa_Wife_Missing_poster.png",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Naa%20Wife%20Missing%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Naa%20Wife%20Missing%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "garividi-lakshmi-2026",
+      "title": "Garividi Lakshmi",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2026,
+      "releaseDate": "2026-10-17",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "141 minutes",
+      "director": "Gowri Naidu Jammu",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Garividi Lakshmi is a 2026 Indian Telugu-language biographical musical drama film based on the life of Burra katha and folk artist Reddy Vijaya Lakshmi. It is written and directed by Gowri Naidu Jammu, in his directorial debut, and produced by T. G. Vishwa Prasad and Krithi Prasad under the People Media Factory banner.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/62/Garividi_Lakshmi_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Garividi%20Lakshmi%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Garividi%20Lakshmi%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "guru-the-mentor-2026",
+      "title": "Guru the Mentor",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2026,
+      "releaseDate": "2026-12-11",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Suresh Chandra Menon",
+      "cast": [
+        "Suresh Chandra Menon"
+      ],
+      "synopsis": "Guru the Mentor is a 2026 Indian Tamil-language drama film written, produced and directed by Suresh Chandra Menon. He also stars in the titular role alongside twenty newcomers. The film follows a retired brigadier general (Menon) who mentors 20 youngsters on a two-year entrepreneurship challenge. It was released on 11",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/1/19/Guru_the_Mentor.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Guru%20the%20Mentor%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Guru%20the%20Mentor%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "arikomban-2026",
+      "title": "Arikomban",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2026,
+      "releaseDate": "2026-12-11",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Mithun Maheshwaran",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Arikomban is a 2026 Indian Tamil-language action drama film written and directed by Mithun Maheshwaran in his directorial debut. He and Devika Krishnan play the lead roles while Subramaniam Siva, Appukutty, M. S. Bhaskar, Ajay, Aadukalam Murugadoss, Aadhira Pandilakshmi and M. Ramasamy play supporting roles. The film w",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/f0/Arikomban_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Arikomban%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Arikomban%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "it-s-a-medical-miracle-2026",
+      "title": "It's a Medical Miracle",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2026,
+      "releaseDate": "2026-09-18",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Shyamin Gireesh",
+      "cast": [
+        "Sangeeth Prathap",
+        "Sharaf U Dheen",
+        "Akhila Bhargavan"
+      ],
+      "synopsis": "It's a Medical Miracle is an 2026 Indian Malayalam language supernatural comedy film directed by Shyamin Gireesh and written by Nileen Sandra. The film features Sangeeth Prathap, Sharaf U Dheen and Akhila Bhargavan in lead roles.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/f4/Its_A_Medical_Miracle_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=It's%20a%20Medical%20Miracle%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=It's%20a%20Medical%20Miracle%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "aasha-2026",
+      "title": "Aasha",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2026,
+      "releaseDate": "2026-09-11",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "127 minute",
+      "director": "Safar Sanal",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Aasha is a 2026 Indian Malayalam-language psychological thriller film directed by Safar Sanal and produced by Vinayaka Ajith. It stars Urvashi in titular role with, Joju George, Aishwarya Lekshmi, Vijayaraghavan, Joy Mathew in lead roles.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/36/Aasha_2026_Movie_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Aasha%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Aasha%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "boys-never-compromise-2026",
+      "title": "Boys Never Compromise",
+      "language": "South",
+      "subLanguage": "Kannada",
+      "year": 2026,
+      "releaseDate": "2026-07-10",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Harish R Jalgere",
+      "cast": [
+        "Samraat Parikshith",
+        "Suprith Kaati"
+      ],
+      "synopsis": "Boys Never Compromise is a 2026 Indian Kannada language film directed by Harish R Jalgere. The film stars Samraat Parikshith, and Suprith Kaati in lead role.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/c/c8/Boys_Never_Compromise_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Boys%20Never%20Compromise%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Boys%20Never%20Compromise%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "above-the-below-2026",
+      "title": "Above the Below",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-12-03",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "86 minutes",
+      "director": "{{Plainlist|",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Above the Below is a 2026 survival thriller film co-directed by Idris Elba and Martin Owen. Elizabeth Morris, Matt Mitchell, and Vicki Sargent wrote the screenplay from a story by Owen. Elba also stars in the film alongside Caitlin FitzGerald and Hero Fiennes Tiffin in a story about three astronauts trapped in their ca",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/ad/Above_the_Below_poster.jpeg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "$1 million",
+        "budget": "| gross = $1 million",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Above%20the%20Below%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Above%20the%20Below%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "ray-gunn-2026",
+      "title": "Ray Gunn",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-10-10",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "120 minutes",
+      "director": "Brad Bird",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Ray Gunn is a 2026 American animated science fiction film directed by Brad Bird and written by Bird and Matthew Robbins, from a story by Bird. It stars Sam Rockwell as Ray Gunn, the last human private detective, in a retro-futuristic world inhabited by humans and aliens. Scarlett Johansson, Tom Waits, Bobby Cannavale,",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/1/14/Ray_Gunn_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "$150 million+",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Ray%20Gunn%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Ray%20Gunn%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-30"
+    },
+    {
+      "id": "behemoth-2026",
+      "title": "Behemoth!",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-10-02",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "127 minutes",
+      "director": "Tony Gilroy",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Behemoth! is a 2026 American comedy-drama film written and directed by Tony Gilroy. The film stars Pedro Pascal, Olivia Wilde, Eva Victor, and Will Arnett. Its plot follows a renowned, prolific cellist and session musician who returns to Los Angeles to record film scores when he begins to reflect on his past.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/95/Behemoth%21_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "$9 million",
+        "budget": "$36 million",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Behemoth!%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Behemoth!%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-30"
     }
   ]
 }

@@ -1,7 +1,108 @@
 {
-  "lastRun": "2026-12-29T05:29:10.965Z",
+  "lastRun": "2026-12-30T04:28:34.233Z",
   "schedule": "Daily at 9:00 AM IST (GitHub Actions Cloud)",
   "runs": [
+    {
+      "date": "2026-12-30",
+      "timestamp": "2026-12-30T04:28:34.233Z",
+      "source": "GitHub Actions Auto-Discovery (Wikipedia — No API Key)",
+      "validation": "Completed (116 movies)",
+      "summary": "Automatically added 13 new movie(s) and updated 0 existing entry(ies) across Hindi, Gujarati, South & Hollywood.",
+      "addedMovies": [
+        {
+          "id": "pooja-meri-jaan-2026",
+          "title": "Pooja Meri Jaan",
+          "language": "Hindi",
+          "releaseDate": "2026-10-02",
+          "status": "In Theatres"
+        },
+        {
+          "id": "love-lottery-2026",
+          "title": "Love Lottery",
+          "language": "Hindi",
+          "releaseDate": "2026-09-25",
+          "status": "In Theatres"
+        },
+        {
+          "id": "don-t-be-shy-2026",
+          "title": "Don't Be Shy",
+          "language": "Hindi",
+          "releaseDate": "2026-09-25",
+          "status": "In Theatres"
+        },
+        {
+          "id": "naa-wife-missing-2026",
+          "title": "Naa Wife Missing",
+          "language": "South",
+          "releaseDate": "2026-10-22",
+          "status": "In Theatres"
+        },
+        {
+          "id": "garividi-lakshmi-2026",
+          "title": "Garividi Lakshmi",
+          "language": "South",
+          "releaseDate": "2026-10-17",
+          "status": "In Theatres"
+        },
+        {
+          "id": "guru-the-mentor-2026",
+          "title": "Guru the Mentor",
+          "language": "South",
+          "releaseDate": "2026-12-11",
+          "status": "In Theatres"
+        },
+        {
+          "id": "arikomban-2026",
+          "title": "Arikomban",
+          "language": "South",
+          "releaseDate": "2026-12-11",
+          "status": "In Theatres"
+        },
+        {
+          "id": "it-s-a-medical-miracle-2026",
+          "title": "It's a Medical Miracle",
+          "language": "South",
+          "releaseDate": "2026-09-18",
+          "status": "In Theatres"
+        },
+        {
+          "id": "aasha-2026",
+          "title": "Aasha",
+          "language": "South",
+          "releaseDate": "2026-09-11",
+          "status": "In Theatres"
+        },
+        {
+          "id": "boys-never-compromise-2026",
+          "title": "Boys Never Compromise",
+          "language": "South",
+          "releaseDate": "2026-07-10",
+          "status": "In Theatres"
+        },
+        {
+          "id": "above-the-below-2026",
+          "title": "Above the Below",
+          "language": "Hollywood",
+          "releaseDate": "2026-12-03",
+          "status": "In Theatres"
+        },
+        {
+          "id": "ray-gunn-2026",
+          "title": "Ray Gunn",
+          "language": "Hollywood",
+          "releaseDate": "2026-10-10",
+          "status": "In Theatres"
+        },
+        {
+          "id": "behemoth-2026",
+          "title": "Behemoth!",
+          "language": "Hollywood",
+          "releaseDate": "2026-10-02",
+          "status": "In Theatres"
+        }
+      ],
+      "updatedMovies": []
+    },
     {
       "date": "2026-12-29",
       "timestamp": "2026-12-29T05:29:10.965Z",
