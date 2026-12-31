@@ -1,7 +1,114 @@
 {
-  "lastRun": "2026-12-30T04:28:34.233Z",
+  "lastRun": "2026-12-31T04:28:34.447Z",
   "schedule": "Daily at 9:00 AM IST (GitHub Actions Cloud)",
   "runs": [
+    {
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T04:28:34.447Z",
+      "source": "GitHub Actions Auto-Discovery (Wikipedia — No API Key)",
+      "validation": "Completed (129 movies)",
+      "summary": "Automatically added 13 new movie(s) and updated 1 existing entry(ies) across Hindi, Gujarati, South & Hollywood.",
+      "addedMovies": [
+        {
+          "id": "lust-stories-3-2026",
+          "title": "Lust Stories 3",
+          "language": "Hindi",
+          "releaseDate": "2026-09-18",
+          "status": "In Theatres"
+        },
+        {
+          "id": "daayra-2026",
+          "title": "Daayra",
+          "language": "Hindi",
+          "releaseDate": "2026-09-18",
+          "status": "In Theatres"
+        },
+        {
+          "id": "vibe-2026",
+          "title": "Vibe",
+          "language": "Hindi",
+          "releaseDate": "2026-09-18",
+          "status": "In Theatres"
+        },
+        {
+          "id": "crazy-kalyanam-2026",
+          "title": "Crazy Kalyanam",
+          "language": "South",
+          "releaseDate": "2026-10-16",
+          "status": "In Theatres"
+        },
+        {
+          "id": "ranabaali-2026",
+          "title": "Ranabaali",
+          "language": "South",
+          "releaseDate": "2026-10-16",
+          "status": "In Theatres"
+        },
+        {
+          "id": "kasi-express-2026",
+          "title": "Kasi Express",
+          "language": "South",
+          "releaseDate": "2026-12-24",
+          "status": "In Theatres"
+        },
+        {
+          "id": "vada-manjuvirattu-2026",
+          "title": "Vada Manjuvirattu",
+          "language": "South",
+          "releaseDate": "2026-12-11",
+          "status": "In Theatres"
+        },
+        {
+          "id": "i-m-game-2026",
+          "title": "I'm Game",
+          "language": "South",
+          "releaseDate": "2026-09-03",
+          "status": "In Theatres"
+        },
+        {
+          "id": "thudakkam-2026",
+          "title": "Thudakkam",
+          "language": "South",
+          "releaseDate": "2026-08-07",
+          "status": "In Theatres"
+        },
+        {
+          "id": "beauty-2026",
+          "title": "Beauty",
+          "language": "South",
+          "releaseDate": "2026-07-10",
+          "status": "In Theatres"
+        },
+        {
+          "id": "violent-night-2-2026",
+          "title": "Violent Night 2",
+          "language": "Hollywood",
+          "releaseDate": "2026-11-30",
+          "status": "In Theatres"
+        },
+        {
+          "id": "in-a-holidaze-2026",
+          "title": "In a Holidaze",
+          "language": "Hollywood",
+          "releaseDate": "2026-12-02",
+          "status": "In Theatres"
+        },
+        {
+          "id": "the-man-with-the-bag-2026",
+          "title": "The Man with the Bag",
+          "language": "Hollywood",
+          "releaseDate": "2026-12-02",
+          "status": "In Theatres"
+        }
+      ],
+      "updatedMovies": [
+        {
+          "id": "eetha-2026",
+          "title": "Eetha",
+          "change": "Refreshed budget / latest gross from Wikipedia"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "timestamp": "2026-12-30T04:28:34.233Z",

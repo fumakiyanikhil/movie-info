@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "dataSources": [
     "Sacnilk Box Office Tracker",
     "Bollywood Hungama",
@@ -3151,7 +3151,7 @@
       "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg",
       "boxOffice": {
         "indiaNetCr": 0,
-        "worldwideGrossCr": 179.05,
+        "worldwideGrossCr": 179.82,
         "budget": "Not Disclosed",
         "verdict": "Reported Gross",
         "source": "Wikipedia Auto-Discovery",
@@ -3169,6 +3169,13 @@
             "label": "Running Total (2026-12-28)",
             "indiaNetCr": 179.05,
             "note": "Auto-refreshed gross: 179.05 crore",
+            "isAggregate": true
+          },
+          {
+            "day": 3,
+            "label": "Running Total (2026-12-31)",
+            "indiaNetCr": 179.82,
+            "note": "Auto-refreshed gross: 179.82 crore",
             "isAggregate": true
           }
         ]
@@ -7882,6 +7889,817 @@
       ],
       "addedBy": "auto",
       "addedAt": "2026-12-30"
+    },
+    {
+      "id": "lust-stories-3-2026",
+      "title": "Lust Stories 3",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-09-18",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "165 minutes",
+      "director": "{{plainlist|",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Lust Stories 3 is a 2026 Indian Hindi-language anthology film, and third installment of Lust Stories, consisting of four short film segments directed by Vikramaditya Motwane, Kiran Rao, Shakun Batra and Vishal Bhardwaj. Produced by Ronnie Screwvala of RSVP Movies and Ashi Dua Sara of Flying Unicorn Entertainment, the f",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/93/Lust_Stories_3.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Lust%20Stories%203%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Lust%20Stories%203%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "daayra-2026",
+      "title": "Daayra",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-09-18",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "143 minutes",
+      "director": "Meghna Gulzar",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Daayra (transl. Circle) is a 2026 Indian Hindi-language crime thriller film co-written and directed by Meghna Gulzar. It was produced by Vineet Jain and Dhaval Jain under banner of Junglee Pictures and Pen Studios. Inspired by a true event, the film stars Kareena Kapoor and Prithviraj Sukumaran in leading roles. Beside",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/7/7c/Daayra_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Daayra%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Daayra%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "vibe-2026",
+      "title": "Vibe",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2026,
+      "releaseDate": "2026-09-18",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "145 minutes",
+      "director": "Kunal Khemu",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Vibe is a 2026 Indian Hindi-language action thriller comedy film written, produced and directed by Kunal Khemu, who also stars in the film alongside Preity Zinta, Sparsh Shrivastava and Vanshika Dhir in her debut role. It is Khemu's second film as a writer and director after 2024's Madgaon Express and an over three dec",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/2c/Vibe_%28film%29_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Vibe%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Vibe%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "crazy-kalyanam-2026",
+      "title": "Crazy Kalyanam",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2026,
+      "releaseDate": "2026-10-16",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "144 minutes",
+      "director": "Badrappa Gajula",
+      "cast": [
+        "{{plain list|"
+      ],
+      "synopsis": "Crazy Kalyanam is a 2026 Indian Telugu-language comedy drama film written and directed by Badrappa Gajula. It stars Anupama Parameswaran, Naresh, Tharun Bhascker and Akhil Raj. The film follows Parvathalu (Naresh), a rural father's pursuit of a prestigious groom for Keerthi (Anupama), his post graduate daughter.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/5/52/Crazy_Kalyanam_%282026%29_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Crazy%20Kalyanam%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Crazy%20Kalyanam%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "ranabaali-2026",
+      "title": "Ranabaali",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2026,
+      "releaseDate": "2026-10-16",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "178 minutes",
+      "director": "Rahul Sankrityan",
+      "cast": [
+        "Vijay Deverakonda|Rashmika Mandanna|Arnold Vosloo"
+      ],
+      "synopsis": "Ranabaali is a 2026 Indian Telugu-language period action drama film directed by Rahul Sankrityan and produced by Mythri Movie Makers and presented by T-Series Films. The film stars Vijay Deverakonda in the titular role, alongside Rashmika Mandanna and Arnold Vosloo. Set against the backdrop of the violent history of 19",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/82/Ranabaali_2026_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 81.1,
+        "budget": "120 crore",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Reported Gross",
+            "indiaNetCr": 81.1,
+            "note": "80–81.10 crore80 crore (Hindustan Times, Zoom TV) – 81.10 cr",
+            "isAggregate": true
+          }
+        ]
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Ranabaali%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Ranabaali%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "kasi-express-2026",
+      "title": "Kasi Express",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2026,
+      "releaseDate": "2026-12-24",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Sureshkanth",
+      "cast": [
+        "Abhirami Venkatachalam"
+      ],
+      "synopsis": "Kasi Express is a 2026 Indian Tamil-language drama film written and directed by Sureshkanth in his debut. It was released on 24 December 2026.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/42/Kasi_Express.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Kasi%20Express%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Kasi%20Express%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "vada-manjuvirattu-2026",
+      "title": "Vada Manjuvirattu",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2026,
+      "releaseDate": "2026-12-11",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Sangili CPA",
+      "cast": [
+        "{{Plain list|"
+      ],
+      "synopsis": "Vada Manjuvirattu is a 2026 Indian Tamil-language action drama film directed by Sangili CPA and produced by Puthugai A. Palanisamy under Azhagar Pictures. The film, starring Ashok Kumar, Yazhini Murugan and Namo Narayana, was theatrically released on 11 December 2026.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/df/Vada_Manjuvirattu.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Vada%20Manjuvirattu%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Vada%20Manjuvirattu%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "i-m-game-2026",
+      "title": "I'm Game",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2026,
+      "releaseDate": "2026-09-03",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "173 minutes",
+      "director": "Nahas Hidhayath",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "I'm Game is a 2026 Indian Malayalam-language action thriller film directed by Nahas Hidhayath, who co-wrote the script with Sajeer Baba, Ismail Aboobacker and Bilal Moidu, and produced by Dulquer Salmaan and Jom Varghese under the banner of Wayfarer Films. The film stars Dulquer Salmaan, alongside Antony Varghese, Myss",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/ac/I%27m_Game_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 47.35,
+        "budget": "₹80 crore",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": [
+          {
+            "day": 1,
+            "label": "Reported Gross",
+            "indiaNetCr": 47.35,
+            "note": "₹47.35 crore",
+            "isAggregate": true
+          }
+        ]
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=I'm%20Game%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=I'm%20Game%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "thudakkam-2026",
+      "title": "Thudakkam",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2026,
+      "releaseDate": "2026-08-07",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "137 minutes",
+      "director": "Jude Anthany Joseph",
+      "cast": [
+        "Vismaya Mohanlal|Mohanlal|Ashish Joe Antony"
+      ],
+      "synopsis": "Thudakkam (transl. Beginning) is a 2026 Indian Malayalam-language martial arts drama film directed by Jude Anthany Joseph, who also wrote the screenplay with Akhil Krishna and Linish Nellikkal. It was produced by Antony Perumbavoor through Aashirvad Cinemas. The film stars Vismaya Mohanlal, Ashish Joe Antony, Bobby Kur",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a5/Thudakkam_Movie_First_Look_Poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Thudakkam%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Thudakkam%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "beauty-2026",
+      "title": "Beauty",
+      "language": "South",
+      "subLanguage": "Kannada",
+      "year": 2026,
+      "releaseDate": "2026-07-10",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Raja Ravikumar",
+      "cast": [
+        "Ravikanth",
+        "Mahalakshmi"
+      ],
+      "synopsis": "Beauty is a 2026 Indian Kannada language film directed by Raja Ravikumar. The film stars Ravikanth and Mahalakshmi in the lead roles.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/b9/Beauty_2026_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Beauty%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Beauty%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "violent-night-2-2026",
+      "title": "Violent Night 2",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-11-30",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "110 minutes",
+      "director": "Tommy Wirkola",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Violent Night 2 is a 2026 American Christmas action comedy film directed by Tommy Wirkola and written by Pat Casey and Josh Miller. It is a sequel to Violent Night (2022). David Harbour reprises his role as Santa Claus, with Jared Harris, Daniela Melchior, Andrew Bachelor, Maxwell Jacob Friedman, Maggie Nicole Robertso",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a2/Violent_Night_2_poster.jpeg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "$26.4 million",
+        "budget": "$25 million",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Violent%20Night%202%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Violent%20Night%202%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "in-a-holidaze-2026",
+      "title": "In a Holidaze",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-12-02",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "107 minutes",
+      "director": "Tiffany Paulsen",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "In a Holidaze is a 2026 Christmas comedy film written and directed by Tiffany Paulsen, starring Maddie Ziegler and Rob Lowe. The film is based on the 2020 novel by Christina Lauren.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/48/In_a_holidaze.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "}}",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=In%20a%20Holidaze%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=In%20a%20Holidaze%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "the-man-with-the-bag-2026",
+      "title": "The Man with the Bag",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2026,
+      "releaseDate": "2026-12-02",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "114 minutes",
+      "director": "Adam Shankman",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "The Man with the Bag is a 2026 American Christmas action comedy film directed by Adam Shankman and written by Allan Rice. It stars Arnold Schwarzenegger, Alan Ritchson, Berkeley James, Michael Cyril Creighton, Liza Koshy, Kyle Mooney, Jane Krakowski, Ken Jeong, and Awkwafina.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2026"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/8b/The_Man_with_the_Bag_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=The%20Man%20with%20the%20Bag%202026%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=The%20Man%20with%20the%20Bag%202026"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2026-12-31"
     }
   ]
 }
