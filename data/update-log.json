@@ -1,7 +1,107 @@
 {
-  "lastRun": "2026-12-31T04:28:34.447Z",
+  "lastRun": "2027-01-01T04:30:39.569Z",
   "schedule": "Daily at 9:00 AM IST (GitHub Actions Cloud)",
   "runs": [
+    {
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T04:30:39.569Z",
+      "source": "GitHub Actions Auto-Discovery (Wikipedia — No API Key)",
+      "validation": "Completed (141 movies)",
+      "summary": "Automatically added 12 new movie(s) and updated 1 existing entry(ies) across Hindi, Gujarati, South & Hollywood.",
+      "addedMovies": [
+        {
+          "id": "khosla-ka-ghosla-2-2027",
+          "title": "Khosla Ka Ghosla 2",
+          "language": "Hindi",
+          "releaseDate": "2027-03-05",
+          "status": "In Theatres"
+        },
+        {
+          "id": "veer-murarbaji-2027",
+          "title": "Veer Murarbaji",
+          "language": "Hindi",
+          "releaseDate": "2027-02-19",
+          "status": "In Theatres"
+        },
+        {
+          "id": "love-war-2027",
+          "title": "Love & War",
+          "language": "Hindi",
+          "releaseDate": "2027-01-21",
+          "status": "In Theatres"
+        },
+        {
+          "id": "fauzi-2027",
+          "title": "Fauzi",
+          "language": "South",
+          "releaseDate": "2027-04-14",
+          "status": "In Theatres"
+        },
+        {
+          "id": "varanasi-2027",
+          "title": "Varanasi",
+          "language": "South",
+          "releaseDate": "2027-04-07",
+          "status": "In Theatres"
+        },
+        {
+          "id": "karathey-babu-2027",
+          "title": "Karathey Babu",
+          "language": "South",
+          "releaseDate": "2027-12-01",
+          "status": "In Theatres"
+        },
+        {
+          "id": "kanchana-4-2027",
+          "title": "Kanchana 4",
+          "language": "South",
+          "releaseDate": "2027-12-01",
+          "status": "In Theatres"
+        },
+        {
+          "id": "operation-tral-2027",
+          "title": "Operation Tral",
+          "language": "South",
+          "releaseDate": "2027-01-22",
+          "status": "In Theatres"
+        },
+        {
+          "id": "halka-don-2027",
+          "title": "Halka Don",
+          "language": "South",
+          "releaseDate": "2027-12-01",
+          "status": "In Theatres"
+        },
+        {
+          "id": "the-housemaid-s-secret-2027",
+          "title": "The Housemaid's Secret",
+          "language": "Hollywood",
+          "releaseDate": "2027-12-17",
+          "status": "In Theatres"
+        },
+        {
+          "id": "frozen-3-2027",
+          "title": "Frozen 3",
+          "language": "Hollywood",
+          "releaseDate": "2027-11-24",
+          "status": "In Theatres"
+        },
+        {
+          "id": "the-young-people-2027",
+          "title": "The Young People",
+          "language": "Hollywood",
+          "releaseDate": "2027-08-20",
+          "status": "In Theatres"
+        }
+      ],
+      "updatedMovies": [
+        {
+          "id": "thudakkam-2026",
+          "title": "Thudakkam",
+          "change": "Refreshed budget / latest gross from Wikipedia"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "timestamp": "2026-12-31T04:28:34.447Z",

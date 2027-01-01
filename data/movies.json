@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "dataSources": [
     "Sacnilk Box Office Tracker",
     "Bollywood Hungama",
@@ -8426,7 +8426,7 @@
       "boxOffice": {
         "indiaNetCr": 0,
         "worldwideGrossCr": 0,
-        "budget": "Not Disclosed",
+        "budget": "| gross =",
         "verdict": "New / Tracking",
         "source": "Wikipedia Auto-Discovery",
         "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
@@ -8700,6 +8700,744 @@
       ],
       "addedBy": "auto",
       "addedAt": "2026-12-31"
+    },
+    {
+      "id": "khosla-ka-ghosla-2-2027",
+      "title": "Khosla Ka Ghosla 2",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2027,
+      "releaseDate": "2027-03-05",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Priya Mishra, Prashant Bhagia",
+      "cast": [
+        "Anupam Kher",
+        "Boman Irani",
+        "Kiran Juneja",
+        "Vinay Pathak",
+        "Ranvir Shorey",
+        "Tara Sharma"
+      ],
+      "synopsis": "Khosla Ka Ghosla 2 is an upcoming Indian Hindi-language comedy drama film directed by Priya Mishra and Prashant Bhagia. It is produced by Bhushan Kumar, Krishan Kumar, Savita Raj Hiremath, Raaj Hiremath under T-Series Films and Tandav Films. Written by Rajesh Chawla, Shreya Srivastava and Vaibhav Suman, the film is seq",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/38/Khosla_Ka_Ghosla_2_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Khosla%20Ka%20Ghosla%202%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Khosla%20Ka%20Ghosla%202%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "veer-murarbaji-2027",
+      "title": "Veer Murarbaji",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2027,
+      "releaseDate": "2027-02-19",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Ajay - Anirudh",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Veer Murarbaji: The Battle of Purandar is an upcoming Indian historical film directed by Ajay–Anirudh and produced by Almondss Creationss. Based on the life of Murarbaji Deshpande, the film stars Ankit Mohan in the title role, alongside Sourabh Raaj Jain, Tanishaa, Dipika Chikhlia, Arun Govil, Santosh Juvekar, Elakshi",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/3d/Veer_Murarbaji_film.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Veer%20Murarbaji%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Veer%20Murarbaji%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "love-war-2027",
+      "title": "Love & War",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2027,
+      "releaseDate": "2027-01-21",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Sanjay Leela Bhansali",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Love & War is an upcoming Indian Hindi-language romantic war drama film co-written, edited, produced, and directed by Sanjay Leela Bhansali. The film stars Ranbir Kapoor, Alia Bhatt and Vicky Kaushal. Set against the backdrop of war, it follows two air force pilots whose friendship is tested when they fall in love with",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/31/Love_%26_War_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Love%20%26%20War%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Love%20%26%20War%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "fauzi-2027",
+      "title": "Fauzi",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2027,
+      "releaseDate": "2027-04-14",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Hanu Raghavapudi",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Fauzi is a 2027 upcoming Indian Telugu-language war film written and directed by Hanu Raghavapudi and produced by Bhushan Kumar, Y. Ravi Shankar, and Naveen Yerneni under the banner of Mythri Movie Makers and T-Series Films. The film stars Prabhas in the titular role alongside Imanvi Esmail, Anupam Kher, Sajjad Delafro",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/eb/Fauzi_%282027_film%29_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Fauzi%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Fauzi%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "varanasi-2027",
+      "title": "Varanasi",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2027,
+      "releaseDate": "2027-04-07",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "S. S. Rajamouli",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Varanasi is an upcoming Indian Telugu-language epic action-adventure film directed by S. S. Rajamouli, who co-wrote the film with V. Vijayendra Prasad and S. S. Kanchi. Produced by Sri Durga Arts and Showing Business, the film stars Mahesh Babu in a dual role alongside Priyanka Chopra and Prithviraj Sukumaran. The plot",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/20/Varanasi_%282027_film%29_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Varanasi%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Varanasi%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "karathey-babu-2027",
+      "title": "Karathey Babu",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2027,
+      "releaseDate": "2027-12-01",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "134 minutes",
+      "director": "Ganesh K. Babu",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Karathey Babu is an upcoming Tamil language political action drama film directed by Ganesh K. Babu and produced by Sundar Arumugam under banner of Screen Scene Media Entertainment. It stars Ravi Mohan, Daudee Jiwal, Anandhi, Nassar, VTV Ganesh, K. S. Ravikumar, Sandeep Raj, Shakthi Vasudevan, Jeeva Subramanian and othe",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/69/Karathey_Babu.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Karathey%20Babu%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Karathey%20Babu%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "kanchana-4-2027",
+      "title": "Kanchana 4",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2027,
+      "releaseDate": "2027-12-01",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "TBA",
+      "cast": [
+        "Ensemble Cast"
+      ],
+      "synopsis": "Kanchana also known as Muni, is an Indian Tamil-language horror masala film series created and directed by Raghava Lawrence, consisting of Muni (2007), Kanchana (2011), Kanchana 2 (2015) and Kanchana 3 (2019). Kanchana 4 is in production. All films were successful at the box office and is currently the third highest gr",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2027"
+      },
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/Muni_logo.png/330px-Muni_logo.png",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Kanchana%204%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Kanchana%204%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "operation-tral-2027",
+      "title": "Operation Tral",
+      "language": "South",
+      "subLanguage": "Malayalam",
+      "year": 2027,
+      "releaseDate": "2027-01-22",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Ratheesh Vega",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Operation Tral is an upcoming Malayalam-language film written and directed by Ratheesh Vega under the banner of Goodwill Entertainments. The film stars Jayasurya, Ritika Singh, and Vinay Rai in lead roles. Other cast include Vikram Kochhar, Kavya Shetty, Siddique, Saikumar, Anson Paul, Manju Pillai, Yash Gera, Hansika",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/33/Operation_Tral_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Operation%20Tral%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Operation%20Tral%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "halka-don-2027",
+      "title": "Halka Don",
+      "language": "South",
+      "subLanguage": "Kannada",
+      "year": 2027,
+      "releaseDate": "2027-12-01",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Chala",
+      "cast": [
+        "{{plain list|"
+      ],
+      "synopsis": "Halka Don is an upcoming Indian Kannada‑Telugu bilingual action comedy film written and directed by Chala, and produced under the Venus Enterrtainers banner by K.P. Sreekanth. The film stars Pramod Panju and Amrutha Iyengar in the lead roles, alongside Sai Kumar, Jyothi Poorvaj, and Ramesh Indira in pivotal supporting",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/2f/Halka_Don.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Halka%20Don%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Halka%20Don%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "the-housemaid-s-secret-2027",
+      "title": "The Housemaid's Secret",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2027,
+      "releaseDate": "2027-12-17",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Paul Feig",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "The Housemaid's Secret is an upcoming American psychological thriller film directed by Paul Feig and starring Sydney Sweeney, Kirsten Dunst, Michele Morrone, Paul Anthony Kelly, and Brittany Snow. It is a sequel to The Housemaid (2025), and it is adapted from the 2023 novel by Freida McFadden.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/4e/The_Housemaid%27s_Secret_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "}}",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=The%20Housemaid's%20Secret%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=The%20Housemaid's%20Secret%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "frozen-3-2027",
+      "title": "Frozen 3",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2027,
+      "releaseDate": "2027-11-24",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "{{Plainlist|",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Frozen 3 is an upcoming American animated musical fantasy film directed by Jennifer Lee and Trent Correy and written by Lee. Produced by Walt Disney Animation Studios, it is the third feature film in the Frozen franchise, following Frozen II. Kristen Bell, Idina Menzel, Josh Gad, and Jonathan Groff will reprise their r",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2027"
+      },
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a5/Frozen_3_logo.png/330px-Frozen_3_logo.png",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Frozen%203%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Frozen%203%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "the-young-people-2027",
+      "title": "The Young People",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2027,
+      "releaseDate": "2027-08-20",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Osgood Perkins",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "The Young People is an upcoming American horror film written and directed by Osgood Perkins. It stars Lola Tung, Nico Parker, Lily Collias, Heather Graham, Johnny Knoxville, Tatiana Maslany, Lexi Minetree, Cush Jumbo, and Nicole Kidman.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/20/The_Young_People_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "}}",
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=The%20Young%20People%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=The%20Young%20People%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-01"
     }
   ]
 }
