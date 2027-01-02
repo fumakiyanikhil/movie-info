@@ -1,7 +1,79 @@
 {
-  "lastRun": "2027-01-01T04:30:39.569Z",
+  "lastRun": "2027-01-02T04:19:51.661Z",
   "schedule": "Daily at 9:00 AM IST (GitHub Actions Cloud)",
   "runs": [
+    {
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T04:19:51.661Z",
+      "source": "GitHub Actions Auto-Discovery (Wikipedia — No API Key)",
+      "validation": "Completed (149 movies)",
+      "summary": "Automatically added 8 new movie(s) and updated 1 existing entry(ies) across Hindi, Gujarati, South & Hollywood.",
+      "addedMovies": [
+        {
+          "id": "golmaal-5-2027",
+          "title": "Golmaal 5",
+          "language": "Hindi",
+          "releaseDate": "2027-01-08",
+          "status": "In Theatres"
+        },
+        {
+          "id": "g2-2027",
+          "title": "G2",
+          "language": "South",
+          "releaseDate": "2027-12-01",
+          "status": "In Theatres"
+        },
+        {
+          "id": "navoria-2027",
+          "title": "Navoria",
+          "language": "South",
+          "releaseDate": "2027-12-01",
+          "status": "In Theatres"
+        },
+        {
+          "id": "dhruva-natchathiram-2027",
+          "title": "Dhruva Natchathiram",
+          "language": "South",
+          "releaseDate": "2027-12-01",
+          "status": "In Theatres"
+        },
+        {
+          "id": "billa-ranga-baasha-2027",
+          "title": "Billa Ranga Baasha",
+          "language": "South",
+          "releaseDate": "2027-12-01",
+          "status": "In Theatres"
+        },
+        {
+          "id": "a-minecraft-movie-squared-2027",
+          "title": "A Minecraft Movie Squared",
+          "language": "Hollywood",
+          "releaseDate": "2027-07-23",
+          "status": "In Theatres"
+        },
+        {
+          "id": "shrek-5-2027",
+          "title": "Shrek 5",
+          "language": "Hollywood",
+          "releaseDate": "2027-06-30",
+          "status": "In Theatres"
+        },
+        {
+          "id": "john-rambo-2027",
+          "title": "John Rambo",
+          "language": "Hollywood",
+          "releaseDate": "2027-06-04",
+          "status": "In Theatres"
+        }
+      ],
+      "updatedMovies": [
+        {
+          "id": "eetha-2026",
+          "title": "Eetha",
+          "change": "Refreshed budget / latest gross from Wikipedia"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "timestamp": "2027-01-01T04:30:39.569Z",

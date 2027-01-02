@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01",
+  "lastUpdated": "2027-01-02",
   "dataSources": [
     "Sacnilk Box Office Tracker",
     "Bollywood Hungama",
@@ -3151,7 +3151,7 @@
       "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg",
       "boxOffice": {
         "indiaNetCr": 0,
-        "worldwideGrossCr": 179.82,
+        "worldwideGrossCr": 183.9,
         "budget": "Not Disclosed",
         "verdict": "Reported Gross",
         "source": "Wikipedia Auto-Discovery",
@@ -3176,6 +3176,13 @@
             "label": "Running Total (2026-12-31)",
             "indiaNetCr": 179.82,
             "note": "Auto-refreshed gross: 179.82 crore",
+            "isAggregate": true
+          },
+          {
+            "day": 4,
+            "label": "Running Total (2027-01-02)",
+            "indiaNetCr": 183.9,
+            "note": "Auto-refreshed gross: 183.9 crore",
             "isAggregate": true
           }
         ]
@@ -9438,6 +9445,495 @@
       ],
       "addedBy": "auto",
       "addedAt": "2027-01-01"
+    },
+    {
+      "id": "golmaal-5-2027",
+      "title": "Golmaal 5",
+      "language": "Hindi",
+      "subLanguage": "Hindi",
+      "year": 2027,
+      "releaseDate": "2027-01-08",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "160 minutes",
+      "director": "Rohit Shetty",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Golmaal 5 is an upcoming Indian Hindi-language action comedy film directed by Rohit Shetty. It is the fifth installment in the Golmaal franchise and sequel to Golmaal Again. The film features an ensemble cast consisting of Ajay Devgn, Akshay Kumar, Arshad Warsi, Shreyas Talpade, Tusshar Kapoor, and Sharman Joshi, Kunal",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #431407 0%, #9a3412 50%, #d97706 100%)",
+        "accent": "#fbbf24",
+        "symbol": "✦",
+        "tagline": "NEW HINDI · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/43/Golmaal_5_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Golmaal%205%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Golmaal%205%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-02"
+    },
+    {
+      "id": "g2-2027",
+      "title": "G2",
+      "language": "South",
+      "subLanguage": "Telugu",
+      "year": 2027,
+      "releaseDate": "2027-12-01",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Vinay Kumar Sirigineedi",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "G2 is an upcoming Indian Telugu-language spy action thriller film directed by Vinay Kumar Sirigineedi in his directorial debut. It is a sequel to Goodachari (2018), with Adivi Sesh reprising his role. The film also stars Emraan Hashmi, Wamiqa Gabbi and Madhu Shalini.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/5/5a/G2_%28film%29_poster.jpeg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "₹80 crore",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=G2%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=G2%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-02"
+    },
+    {
+      "id": "navoria-2027",
+      "title": "Navoria",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2027,
+      "releaseDate": "2027-12-01",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Chimbu Deven",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "Navoria is an upcoming Indian Tamil-language fantasy comedy adventure film written and directed by Chimbu Deven. The film stars Vimal, Ann Sheetal and Aari Arujunan, with Bala Saravanan, Thambi Ramaiah, Appukutty, Vadivukkarasi, Nizhalgal Ravi, and Balaji Sakthivel in supporting roles.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/96/Navoria_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Navoria%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Navoria%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-02"
+    },
+    {
+      "id": "dhruva-natchathiram-2027",
+      "title": "Dhruva Natchathiram",
+      "language": "South",
+      "subLanguage": "Tamil",
+      "year": 2027,
+      "releaseDate": "2027-12-01",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "145 minutes",
+      "director": "Gautham Vasudev Menon",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Dhruva Natchathiram, also marketed with the subtitle Chapter One – Yuddha Kaandam, is an unreleased - delayed upcoming Indian Tamil-language spy action thriller film directed and produced by Gautham Vasudev Menon. The film stars Vikram, alongside an ensemble cast consisting of Ritu Varma, Aishwarya Rajesh, R. Parthiban",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/e1/Dhruva_Natchathiram.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "80 crore",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Dhruva%20Natchathiram%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Dhruva%20Natchathiram%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-02"
+    },
+    {
+      "id": "billa-ranga-baasha-2027",
+      "title": "Billa Ranga Baasha",
+      "language": "South",
+      "subLanguage": "Kannada",
+      "year": 2027,
+      "releaseDate": "2027-12-01",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "| country = India",
+      "director": "Anup Bhandari",
+      "cast": [
+        "Sudeepa"
+      ],
+      "synopsis": "Billa Ranga Baasha is an upcoming Indian Kannada-language science fiction action film written and directed by Anup Bhandari, starring Sudeepa. The film is produced by K. Niranjan Reddy and Chaitanya Reddy under Primeshow Entertainment. The film is set in a post-apocalyptic world in 2209 AD.",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #18181b 0%, #713f12 50%, #eab308 100%)",
+        "accent": "#fde047",
+        "symbol": "⚡",
+        "tagline": "NEW SOUTH · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/b3/Billa_Ranga_Baasha_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Billa%20Ranga%20Baasha%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Billa%20Ranga%20Baasha%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-02"
+    },
+    {
+      "id": "a-minecraft-movie-squared-2027",
+      "title": "A Minecraft Movie Squared",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2027,
+      "releaseDate": "2027-07-23",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Jared Hess",
+      "cast": [
+        "{{plainlist|"
+      ],
+      "synopsis": "A Minecraft Movie Squared is an upcoming adventure comedy film based on the 2011 video game Minecraft by Mojang Studios. The sequel to A Minecraft Movie (2025), it is directed by Jared Hess from a screenplay he co-wrote with Chris Galletta. Jason Momoa, Jack Black, Danielle Brooks, Matt Berry, and Jennifer Coolidge all",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/c/c9/A_Minecraft_Movie_Squared_logo.jpeg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=A%20Minecraft%20Movie%20Squared%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=A%20Minecraft%20Movie%20Squared%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-02"
+    },
+    {
+      "id": "shrek-5-2027",
+      "title": "Shrek 5",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2027,
+      "releaseDate": "2027-06-30",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "{{Plainlist|",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "Shrek 5 is an upcoming American animated fantasy comedy film based on characters from William Steig's 1990 children’s picture book Shrek!. Directed by Walt Dohrn and Conrad Vernon, and written by Michael McCullers, it is the sequel to Shrek Forever After (2010), the fifth main installment in the Shrek franchise, and th",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/b6/Shrek_5_film_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "budget": "Not Disclosed",
+        "verdict": "New / Tracking",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=Shrek%205%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=Shrek%205%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-02"
+    },
+    {
+      "id": "john-rambo-2027",
+      "title": "John Rambo",
+      "language": "Hollywood",
+      "subLanguage": "English",
+      "year": 2027,
+      "releaseDate": "2027-06-04",
+      "status": "In Theatres",
+      "genre": [
+        "Drama"
+      ],
+      "runtime": "TBA",
+      "director": "Jalmari Helander",
+      "cast": [
+        "{{Plainlist|"
+      ],
+      "synopsis": "John Rambo is an upcoming American war action film directed by Jalmari Helander and written by Rory Haines and Sohrab Noshirvani. It is a prequel to First Blood (1982), and the sixth installment in the Rambo film series, telling the origin story of John Rambo, portrayed by Noah Centineo. It also stars David Harbour, Ya",
+      "rating": {
+        "imdb": null,
+        "imdbLabel": "Auto-discovered (Verify on IMDb)",
+        "verdict": "New Release"
+      },
+      "posterTheme": {
+        "gradient": "linear-gradient(155deg, #0b1120 0%, #1d4ed8 50%, #dc2626 100%)",
+        "accent": "#60a5fa",
+        "symbol": "★",
+        "tagline": "NEW HOLLYWOOD · 2027"
+      },
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/82/JohnRambo_poster.jpg",
+      "boxOffice": {
+        "indiaNetCr": 0,
+        "worldwideGrossCr": 0,
+        "worldwideDisplay": "}}",
+        "budget": "| gross =",
+        "verdict": "Reported Gross",
+        "source": "Wikipedia Auto-Discovery",
+        "dayWiseNote": "Auto-discovered via keyless GitHub Actions (Wikipedia). Update verified day-wise ₹ Cr figures via Admin Panel.",
+        "dayWise": []
+      },
+      "platforms": [
+        {
+          "name": "BookMyShow (Theatres)",
+          "type": "Theatres",
+          "cost": "₹150–₹400 avg ticket (+ fees)",
+          "url": "https://in.bookmyshow.com/"
+        },
+        {
+          "name": "YouTube Official Trailer",
+          "type": "Trailer",
+          "cost": "Free (Official)",
+          "url": "https://www.youtube.com/results?search_query=John%20Rambo%202027%20official%20trailer"
+        },
+        {
+          "name": "IMDb Page",
+          "type": "Rating",
+          "cost": "Free",
+          "url": "https://www.imdb.com/find/?q=John%20Rambo%202027"
+        }
+      ],
+      "addedBy": "auto",
+      "addedAt": "2027-01-02"
     }
   ]
 }
